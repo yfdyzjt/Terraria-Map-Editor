@@ -5,9 +5,26 @@
     <OutputType>Exe</OutputType>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
+    <!-- Linked legacy sources use annotations without nullable flow analysis. -->
+    <Nullable Condition="'$(TEditRefactor)' == 'true'">annotations</Nullable>
     <LangVersion>latest</LangVersion>
     <IsPackable>false</IsPackable>
+    <EnableDefaultCompileItems Condition="'$(TEditRefactor)' == 'true'">false</EnableDefaultCompileItems>
   </PropertyGroup>
+
+  <ItemGroup Condition="'$(TEditRefactor)' == 'true'">
+    <Compile Include="**/Refactor.*.cs" Exclude="$(DefaultItemExcludes);$(DefaultExcludesInProjectFolder)" />
+    <!-- TEMPORARY: compile the original b145edd0 reader only into the parity test executable. -->
+    <Compile Include="../TEdit.Terraria/WorldConfiguration.cs" Link="Legacy/WorldConfiguration.cs" />
+    <Compile Include="../TEdit.Terraria/TerrariaDataStore.cs" Link="Legacy/TerrariaDataStore.cs" />
+    <Compile Include="../TEdit.Terraria/BestiaryConfiguration.cs" Link="Legacy/BestiaryConfiguration.cs" />
+    <Compile Include="../TEdit.Terraria/Loaders/TileDataLoader.cs" Link="Legacy/Loaders/TileDataLoader.cs" />
+    <Compile Include="../TEdit.Terraria/Objects/TileProperty.cs" Link="Legacy/Objects/TileProperty.cs" />
+    <Compile Include="../TEdit.Terraria/Objects/ChestProperty.cs" Link="Legacy/Objects/ChestProperty.cs" />
+    <Compile Include="../TEdit.Terraria/Objects/SignProperty.cs" Link="Legacy/Objects/SignProperty.cs" />
+    <Compile Include="../TEdit.Terraria/Objects/SpriteSheet.cs" Link="Legacy/Objects/SpriteSheet.cs" />
+    <Using Include="ReactiveUI" />
+  </ItemGroup>
 
   <ItemGroup>
     <PackageReference Include="TUnit" Version="1.95.1" />
@@ -19,7 +36,8 @@
     <ProjectReference Include="..\TEdit.Terraria\TEdit.Terraria.csproj" />
   </ItemGroup>
 
-  <ItemGroup>
+  <ItemGroup Condition="'$(TEditRefactor)' != 'true'">
+    <Compile Remove="**/Refactor.*.cs" />
     <Compile Include="..\TEdit.Tests\TestWorldArchives.cs" Link="TestWorldArchives.cs" />
     <Content Include="..\TEdit.Tests\WorldFiles\**\*.wld.zip">
       <Link>WorldFiles\%(RecursiveDir)%(Filename)%(Extension)</Link>

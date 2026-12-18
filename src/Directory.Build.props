@@ -1,5 +1,17 @@
 <Project>
   <PropertyGroup>
     <NoWarn>$(NoWarn);CS8632</NoWarn>
+    <TEditRefactor Condition="'$(TEditRefactor)' == ''">false</TEditRefactor>
+    <DefaultItemExcludes>$(DefaultItemExcludes);bin/**;obj/**</DefaultItemExcludes>
   </PropertyGroup>
+  <PropertyGroup Condition="'$(TEditRefactor)' == 'true'">
+    <DefineConstants>$(DefineConstants);TEDIT_REFACTOR</DefineConstants>
+    <BaseOutputPath>bin/Refactor/</BaseOutputPath>
+    <BaseIntermediateOutputPath>obj/Refactor/</BaseIntermediateOutputPath>
+    <MSBuildProjectExtensionsPath>$(BaseIntermediateOutputPath)</MSBuildProjectExtensionsPath>
+  </PropertyGroup>
+  <Target Name="ValidateTEditRefactor" BeforeTargets="PrepareForBuild"
+          Condition="'$(TEditRefactor)' != 'true' and '$(TEditRefactor)' != 'false'">
+    <Error Text="TEditRefactor must be true or false." />
+  </Target>
 </Project>
