@@ -4,12 +4,6 @@ using TEdit.Terraria.DataModel;
 
 namespace TEdit.Terraria;
 
-public sealed partial class Configuration
-{
-    // Build BestiaryConfiguration from store data
-    public BestiaryInfo Bestiary { get; } = new(Data.Bestiary);
-}
-
 public sealed class BestiaryInfo
 {
     public IReadOnlyList<BestiaryNpcInfo> Entries { get; }

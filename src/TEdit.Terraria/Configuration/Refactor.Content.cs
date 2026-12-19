@@ -29,7 +29,7 @@ public sealed record BiomeVariantInfo(string Name, Vector2Short UvOffset);
 /// </summary>
 public sealed record TextureWrapInfo(TextureWrapAxis Axis, short OffsetIncrement, short? ConditionalV, int WrapThreshold);
 
-public sealed partial record TileInfo : ContentDefinition
+public sealed record TileInfo : ContentDefinition
 {
     public TEditColor Color { get; }
     public Vector2Short TextureGrid { get; internal init; }
@@ -120,6 +120,138 @@ public sealed partial record TileInfo : ContentDefinition
         BuffRadius = source.BuffRadius;
         BuffName = source.BuffName;
         BuffColor = source.BuffColor;
+    }
+
+    internal (int Right, int Bottom) Bounds(FrameInfo frame)
+    {
+        var size = frame.Size.X > 0 && frame.Size.Y > 0 ? frame.Size : GetFrameSize(frame.UV.Y);
+        return (frame.UV.X + (TextureGrid.X + FrameGap.X) * size.X,
+                frame.UV.Y + (TextureGrid.Y + FrameGap.Y) * size.Y);
+    }
+
+    public int GetFrameSizeIndex(short v)
+    {
+        if (FrameSize == null || FrameSize.Count <= 1)
+            return 0;
+
+        int row = v / TextureGrid.Y;
+        int rowTest = 0;
+
+        for (int pos = 0; pos < FrameSize.Count; pos++)
+        {
+            if (row == rowTest)
+            {
+                return pos;
+            }
+
+            rowTest += FrameSize[pos].Y;
+        }
+        return FrameSize.Count - 1;
+    }
+
+    public Vector2Short GetFrameSize(short v) => FrameSize?[GetFrameSizeIndex(v)] ?? new Vector2Short(1, 1);
+
+    public bool IsOrigin(Vector2Short uv)
+    {
+        if (uv == Vector2Short.Zero) return true;
+        if (FrameSize == null) return false;
+
+        var renderUV = GetRenderUV(uv.X, uv.Y);
+        var frameSizeIx = GetFrameSizeIndex((short)renderUV.Y);
+        var frameSize = FrameSize[frameSizeIx];
+
+        if (frameSizeIx == 0)
+        {
+            return (renderUV.X % ((TextureGrid.X + FrameGap.X) * frameSize.X) == 0 &&
+                    renderUV.Y % ((TextureGrid.Y + FrameGap.Y) * frameSize.Y) == 0);
+        }
+        else
+        {
+            int y = 0;
+            for (int i = 0; i < frameSizeIx; i++)
+            {
+                y += FrameSize[i].Y * (TextureGrid.Y + FrameGap.Y);
+            }
+            return (renderUV.X % ((TextureGrid.X + FrameGap.X) * frameSize.X) == 0 && renderUV.Y == y);
+        }
+    }
+
+
+    public bool IsOrigin(Vector2Short uv, out FrameInfo? frame)
+    {
+        frame = Frames?.FirstOrDefault(f => f.UV == uv);
+
+        return frame != null;
+    }
+
+    public Vector2Short GetWorldUV(ushort U, ushort V)
+    {
+        int worldU = U;
+        int worldV = V;
+
+        var wrap = TextureWrap;
+
+        if (wrap != null && wrap.Axis != TextureWrapAxis.None && wrap.WrapThreshold > 0)
+        {
+            if (wrap.Axis == TextureWrapAxis.U)
+            {
+                // For conditional wraps, check against wrapped V value
+                if (wrap.ConditionalV.HasValue)
+                {
+                    int wrapCount = (V - wrap.ConditionalV.Value) / wrap.OffsetIncrement;
+                    if (wrapCount > 0)
+                    {
+                        worldU += wrap.WrapThreshold * wrapCount;
+                        worldV -= wrap.OffsetIncrement * wrapCount;
+                    }
+                }
+                else
+                {
+                    int wrapCount = V / wrap.OffsetIncrement;
+                    worldU += wrap.WrapThreshold * wrapCount;
+                    worldV -= wrap.OffsetIncrement * wrapCount;
+                }
+            }
+            else // TextureWrapAxis.V
+            {
+                int wrapCount = U / wrap.OffsetIncrement;
+                worldU -= wrap.OffsetIncrement * wrapCount;
+                worldV += wrap.WrapThreshold * wrapCount;
+            }
+        }
+
+        return new Vector2Short((short)worldU, (short)worldV);
+    }
+
+
+    public Vector2Short GetRenderUV(short U, short V)
+    {
+        int renderU = U;
+        int renderV = V;
+
+        var wrap = TextureWrap;
+
+        if (wrap != null && wrap.Axis != TextureWrapAxis.None && wrap.WrapThreshold > 0)
+        {
+            // Check conditional constraint (e.g., type 185 only when V == 18)
+            if (wrap.ConditionalV.HasValue && V != wrap.ConditionalV.Value)
+                return new Vector2Short((short)renderU, (short)renderV);
+
+            if (wrap.Axis == TextureWrapAxis.U)
+            {
+                int wrapCount = U / wrap.WrapThreshold;
+                renderU -= wrap.WrapThreshold * wrapCount;
+                renderV += wrap.OffsetIncrement * wrapCount;
+            }
+            else // TextureWrapAxis.V
+            {
+                int wrapCount = V / wrap.WrapThreshold;
+                renderU += wrap.OffsetIncrement * wrapCount;
+                renderV -= wrap.WrapThreshold * wrapCount;
+            }
+        }
+
+        return new Vector2Short((short)renderU, (short)renderV);
     }
 }
 
@@ -284,89 +416,4 @@ public sealed record PaintInfo(int Id, string? Key, string Name, TEditColor Colo
 public sealed record DyeInfo(int Id, string? Key, string Name, TEditColor Color) : ContentDefinition(Id, Key, Name)
 {
     internal DyeInfo(DyeProperty value, string? key) : this(value.ItemId, key, value.Name, value.Color) { }
-}
-
-public sealed partial class Configuration
-{
-    private readonly Dictionary<string, int> _npcIds;
-    private Dictionary<int, TileInfo> _tileById;
-    private readonly Dictionary<int, WallInfo> _wallById;
-    private readonly Dictionary<int, ItemInfo> _itemById;
-    private readonly Dictionary<int, NpcInfo> _npcById;
-    private readonly Dictionary<int, PrefixInfo> _prefixById;
-    private readonly Dictionary<int, PaintInfo> _paintById;
-    private readonly Dictionary<int, DyeInfo> _dyeById;
-
-    public IReadOnlyList<TileInfo> Tiles { get; private set; }
-    public IReadOnlyList<WallInfo> Walls { get; }
-    public IReadOnlyList<ItemInfo> Items { get; }
-    public IReadOnlyList<NpcInfo> Npcs { get; }
-    public IReadOnlyList<PrefixInfo> Prefixes { get; }
-    public IReadOnlyList<PaintInfo> Paints { get; }
-    public IReadOnlyList<DyeInfo> Dyes { get; }
-
-    public TileInfo? GetTile(int id) => _tileById.GetValueOrDefault(id);
-    public WallInfo? GetWall(int id) => _wallById.GetValueOrDefault(id);
-    public ItemInfo? GetItem(int id) => _itemById.GetValueOrDefault(id);
-    public NpcInfo? GetNpc(int id) => _npcById.GetValueOrDefault(id);
-    public PrefixInfo? GetPrefix(int id) => _prefixById.GetValueOrDefault(id);
-    public PaintInfo? GetPaint(int id) => _paintById.GetValueOrDefault(id);
-    public DyeInfo? GetDye(int id) => _dyeById.GetValueOrDefault(id);
-    public int? GetNpcId(string name) => _npcIds.TryGetValue(name, out var id) ? id : null;
-
-    public int? GetPlaceItem(ContentKind kind, int id) => kind switch
-    {
-        ContentKind.Tile when Data.TileItemLookup.TryGetValue(id, out var item) => item,
-        ContentKind.Wall when Data.WallItemLookup.TryGetValue(id, out var item) => item,
-        _ => null
-    };
-
-    public TEditColor? GetColor(ContentKind kind, int id, int style = 0) => Definition(kind, id) switch
-    {
-        TileInfo tile when tile.Frames != null && (uint)style < tile.Frames.Count &&
-            tile.Frames[style].Color.A != 0 => tile.Frames[style].Color,
-        TileInfo tile => tile.Color,
-        WallInfo wall => wall.Color,
-        PaintInfo paint => paint.Color,
-        DyeInfo dye => dye.Color,
-        ItemInfo item => item.RarityColor,
-        _ => null
-    };
-
-    private ContentDefinition? Definition(ContentKind kind, int id) => kind switch
-    {
-        ContentKind.Tile => GetTile(id),
-        ContentKind.Wall => GetWall(id),
-        ContentKind.Item => GetItem(id),
-        ContentKind.Npc => GetNpc(id),
-        ContentKind.Prefix => GetPrefix(id),
-        ContentKind.Paint => GetPaint(id),
-        ContentKind.Dye => GetDye(id),
-        _ => null
-    };
-
-    public ContentInfo? Get(ContentKind kind, int id) => Definition(kind, id) is { } value
-        ? new(kind, id, value.Key, LocalizedName(value, Locale)) : null;
-
-    public IEnumerable<ContentInfo> Search(ContentKind kind, string text, string? locale = null)
-    {
-        IEnumerable<ContentDefinition> entries = kind switch
-        {
-            ContentKind.Tile => Tiles,
-            ContentKind.Wall => Walls,
-            ContentKind.Item => Items,
-            ContentKind.Npc => Npcs,
-            ContentKind.Prefix => Prefixes,
-            ContentKind.Paint => Paints,
-            ContentKind.Dye => Dyes,
-            _ => []
-        };
-        foreach (var value in entries)
-        {
-            var name = LocalizedName(value, locale ?? Locale);
-            if (value.Key?.Contains(text, StringComparison.OrdinalIgnoreCase) == true ||
-                name.Contains(text, StringComparison.OrdinalIgnoreCase))
-                yield return new(kind, value.Id, value.Key, name);
-        }
-    }
 }

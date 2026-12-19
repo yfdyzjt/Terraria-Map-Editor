@@ -1,5 +1,4 @@
 using System;
-using System.Collections.Concurrent;
 using System.Collections.Generic;
 using System.Linq;
 using TEdit.Terraria.DataModel;
@@ -7,45 +6,6 @@ using TEdit.Terraria.Loaders;
 using TEdit.Terraria.Objects;
 
 namespace TEdit.Terraria;
-
-public sealed partial class Configuration
-{
-    private readonly ConcurrentDictionary<string, Lazy<ConfigurationNames>> _names = new();
-
-    private ConfigurationNames Names(string? locale)
-    {
-        locale ??= Locale;
-        if (!LocalizationLoader.GetSupportedLocales().Contains(locale)) locale = "en-US";
-        return _names.GetOrAdd(locale, key => new(() => new ConfigurationNames(Default, Data, key))).Value;
-    }
-
-    public string? GetLocalizedName(ContentKind kind, int id, string? locale = null) =>
-        Definition(kind, id) is { } value ? LocalizedName(value, locale ?? Locale) : null;
-
-    private string LocalizedName(ContentDefinition value, string locale)
-    {
-        var name = value.IsMod ? value.Name : Names(locale).GetName(value);
-        return string.IsNullOrEmpty(name) ? value.Key ?? value.Name : name;
-    }
-
-    // Apply bestiary NPC names
-    public string? GetLocalizedBestiaryName(string bestiaryId, string? locale = null) =>
-        Bestiary.NpcData.TryGetValue(bestiaryId, out var entry)
-            ? Names(locale).Localization?.Npcs.GetValueOrDefault(bestiaryId) ?? entry.Name : null;
-
-    /// <summary>Gets the localized frame-anchor name (e.g. "左") from localization data.</summary>
-    public string GetLocalizedAnchor(FrameAnchor anchor) => Names(Locale).GetLocalizedAnchor(anchor);
-
-    /// <summary>Resolves a supplemental sprite-style / biome-variant label from localization data, falling back to the key.</summary>
-    public string GetLocalizedSpriteStyle(string name, string? locale = null) => Names(locale).GetLocalizedSpriteStyle(name);
-
-    public string? GetLocalizedFrameName(ushort tileId, short u, short v, string? locale = null) =>
-        GetFrame(tileId, u, v) is { } frame ? GetLocalizedFrameName(GetTile(tileId)!, frame, locale) : null;
-
-    /// <summary>Gets the localized display name for a tile frame style.</summary>
-    public string GetLocalizedFrameName(TileInfo tile, FrameInfo frame, string? locale = null) =>
-        Names(locale).GetLocalizedFrameName(tile, frame, LocalizedName(tile, locale ?? Locale));
-}
 
 internal sealed class ConfigurationNames
 {

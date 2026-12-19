@@ -4,15 +4,6 @@ using TEdit.Terraria.DataModel;
 
 namespace TEdit.Terraria;
 
-public sealed partial class Configuration
-{
-    public MorphSettingsInfo MorphSettings { get; } = new(Data.Morphs);
-    public MorphSettingsInfo DestructiveMorphSettings { get; } = new(Data.DestructiveMorphs ?? Data.Morphs);
-
-    public MorphSettingsInfo GetMorphSettings(MorphMode mode) =>
-        mode == MorphMode.GenerateBiome ? DestructiveMorphSettings : MorphSettings;
-}
-
 public sealed class MorphSettingsInfo
 {
     /// <summary>

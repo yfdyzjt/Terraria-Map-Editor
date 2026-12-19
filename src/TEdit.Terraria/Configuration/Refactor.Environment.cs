@@ -1,29 +1,9 @@
 using System;
 using System.Collections.Generic;
 using System.Linq;
-using TEdit.Common;
 using TEdit.Terraria.DataModel;
 
 namespace TEdit.Terraria;
-
-public sealed partial class Configuration
-{
-    public IReadOnlyDictionary<string, TEditColor> GlobalColors { get; } = Data.GlobalColors.AsReadOnly();
-    public IReadOnlyDictionary<string, SecretSeedInfo> SecretSeedByCode { get; } = Data.SecretSeedByCode
-        .ToDictionary(x => x.Key, x => new SecretSeedInfo(x.Value.Id, x.Value.Code)).AsReadOnly();
-
-    public BackgroundStylesInfo BackgroundStyles { get; } = new(Data.BackgroundStyles);
-    public IReadOnlyList<AnglerQuestInfo> AnglerQuests { get; } =
-        Snapshot(Data.AnglerQuests.Select(q => new AnglerQuestInfo(q.QuestId, q.ItemId)));
-    public IReadOnlyList<XmasDecoInfo> XmasStarToppers { get; } =
-        Snapshot(Data.XmasStarToppers.Select(d => new XmasDecoInfo(d.Value, d.ItemId)));
-    public IReadOnlyList<XmasDecoInfo> XmasGarlands { get; } =
-        Snapshot(Data.XmasGarlands.Select(d => new XmasDecoInfo(d.Value, d.ItemId)));
-    public IReadOnlyList<XmasDecoInfo> XmasBulbs { get; } =
-        Snapshot(Data.XmasBulbs.Select(d => new XmasDecoInfo(d.Value, d.ItemId)));
-    public IReadOnlyList<XmasDecoInfo> XmasLights { get; } =
-        Snapshot(Data.XmasLights.Select(d => new XmasDecoInfo(d.Value, d.ItemId)));
-}
 
 public sealed record SecretSeedInfo(string Id, string Code);
 public sealed record AnglerQuestInfo(int QuestId, int ItemId);
