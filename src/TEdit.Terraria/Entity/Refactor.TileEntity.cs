@@ -49,38 +49,23 @@ public sealed partial record TileEntity(TileEntityType EntityType, Vector2Int32 
         }
     }
 
-    public static TileEntity CreateForTile(in Tile tile, Vector2Int32 position, int saveId = default)
+    public static TileEntity? CreateForTile(in Tile tile, Vector2Int32 position, int saveId = default)
     {
-        switch (tile.Block)
+        return (object)tile.Block switch
         {
-            case TileType.TargetDummy:
-                return new(TileEntityType.TrainingDummy, position, saveId) { Npc = -1 };
-            case TileType.ItemFrame:
-                return new(TileEntityType.ItemFrame, position, saveId);
-            case TileType.LogicSensor:
-                return new(TileEntityType.LogicSensor, position, saveId) { LogicCheck = (byte)(tile.V / 18 + 1) };
-            case TileType.Mannequin:
-            case TileType.Womannequin:
-            case TileType.DisplayDoll:
-                return new(TileEntityType.DisplayDoll, position, saveId);
-            case TileType.WeaponsRack:
-            case TileType.WeaponsRack2:
-                return new(TileEntityType.WeaponRack, position, saveId);
-            case TileType.HatRack:
-                return new(TileEntityType.HatRack, position, saveId);
-            case TileType.FoodPlatter:
-                return new(TileEntityType.FoodPlatter, position, saveId);
-            case TileType.TeleportationPylon:
-                return new(TileEntityType.TeleportationPylon, position, saveId);
-            case TileType.DeadCellsDisplayJar:
-                return new(TileEntityType.DeadCellsDisplayJar, position, saveId);
-            case TileType.CritterAnchor:
-                return new(TileEntityType.CritterAnchor, position, saveId) { SingleItem = new Item(ItemType.Bunny, 0) };
-            case TileType.KiteAnchor:
-                return new(TileEntityType.KiteAnchor, position, saveId) { SingleItem = new Item(ItemType.KiteBunny, 0) };
-            default:
-                return new(default, position, saveId);
-        }
+            TileType.TargetDummy => new(TileEntityType.TrainingDummy, position, saveId) { Npc = -1 },
+            TileType.ItemFrame => new(TileEntityType.ItemFrame, position, saveId),
+            TileType.LogicSensor => new(TileEntityType.LogicSensor, position, saveId) { LogicCheck = (byte)(tile.V / 18 + 1) },
+            TileType.Mannequin or TileType.Womannequin or TileType.DisplayDoll => new(TileEntityType.DisplayDoll, position, saveId),
+            TileType.WeaponsRack or TileType.WeaponsRack2 => new(TileEntityType.WeaponRack, position, saveId),
+            TileType.HatRack => new(TileEntityType.HatRack, position, saveId),
+            TileType.FoodPlatter => new(TileEntityType.FoodPlatter, position, saveId),
+            TileType.TeleportationPylon => new(TileEntityType.TeleportationPylon, position, saveId),
+            TileType.DeadCellsDisplayJar => new(TileEntityType.DeadCellsDisplayJar, position, saveId),
+            TileType.CritterAnchor => new(TileEntityType.CritterAnchor, position, saveId) { SingleItem = new Item(ItemType.Bunny, 0) },
+            TileType.KiteAnchor => new(TileEntityType.KiteAnchor, position, saveId) { SingleItem = new Item(ItemType.KiteBunny, 0) },
+            _ => null,
+        };
     }
 
     public void Save(BinaryWriter bw, uint version)
