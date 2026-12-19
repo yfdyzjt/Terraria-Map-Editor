@@ -6,19 +6,19 @@ using TEdit.Terraria.DataModel;
 namespace TEdit.Terraria;
 
 public sealed record SecretSeedInfo(string Id, string Code);
-public sealed record AnglerQuestInfo(int QuestId, int ItemId);
+public sealed record AnglerQuestInfo(AnglerQuestType QuestType, ItemType ItemType);
 
 /// <summary>
 /// One entry of a Christmas tree decoration list. <see cref="Value"/> is the
 /// bit-field value packed into the tree tile's V coordinate, not an item ID.
 /// </summary>
-public sealed record XmasDecoInfo(int Value, int ItemId);
+public sealed record XmasDecoInfo(int Value, ItemType ItemType);
 
 /// <summary>
 /// Describes a background texture that is a sprite sheet (multiple frames in one image).
 /// Terraria stores some backgrounds as 2x2 grids or 1x3 vertical strips.
 /// </summary>
-public sealed record SpriteSheetTextureInfo(int Id, int Columns, int Rows);
+public sealed record SpriteSheetTextureInfo(int Type, int Columns, int Rows);
 
 /// <summary>
 /// A single background style entry. All biome types use the same class
@@ -26,7 +26,7 @@ public sealed record SpriteSheetTextureInfo(int Id, int Columns, int Rows);
 /// </summary>
 public sealed class BackgroundStyleInfo
 {
-    public int Id { get; }
+    public int Type { get; }
     public string Name { get; }
 
     /// <summary>Localization resource key for the display name.</summary>
@@ -54,17 +54,17 @@ public sealed class BackgroundStyleInfo
 
     internal BackgroundStyleInfo(BackgroundStyle source)
     {
-        Id = source.Id;
+        Type = source.Id;
         Name = source.Name;
         Key = source.Key;
         Args = source.Args?.AsReadOnly();
-        Textures = source.Textures?.AsReadOnly();
-        SecondaryTextures = source.SecondaryTextures?.AsReadOnly();
+        Textures = source.Textures?.ToList().AsReadOnly();
+        SecondaryTextures = source.SecondaryTextures?.ToList().AsReadOnly();
         UndergroundIndex = source.UndergroundIndex;
         BottomTexture = source.BottomTexture;
-        CorruptTextures = source.CorruptTextures?.AsReadOnly();
-        HallowTextures = source.HallowTextures?.AsReadOnly();
-        CrimsonTextures = source.CrimsonTextures?.AsReadOnly();
+        CorruptTextures = source.CorruptTextures?.ToList().AsReadOnly();
+        HallowTextures = source.HallowTextures?.ToList().AsReadOnly();
+        CrimsonTextures = source.CrimsonTextures?.ToList().AsReadOnly();
     }
 }
 

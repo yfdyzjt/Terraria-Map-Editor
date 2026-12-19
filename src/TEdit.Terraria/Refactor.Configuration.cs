@@ -22,14 +22,14 @@ public sealed class Configuration
     private static readonly ConfigurationData Data = new();
     public static Configuration Default { get; } = new();
 
-    private readonly Dictionary<string, int> _npcIds;
-    private Dictionary<int, TileInfo> _tileById;
-    private readonly Dictionary<int, WallInfo> _wallById;
-    private readonly Dictionary<int, ItemInfo> _itemById;
-    private readonly Dictionary<int, NpcInfo> _npcById;
-    private readonly Dictionary<int, PrefixInfo> _prefixById;
-    private readonly Dictionary<int, PaintInfo> _paintById;
-    private readonly Dictionary<int, DyeInfo> _dyeById;
+    private readonly Dictionary<string, NpcType> _npcTypes;
+    private Dictionary<TileType, TileInfo> _tileByType;
+    private readonly Dictionary<WallType, WallInfo> _wallByType;
+    private readonly Dictionary<ItemType, ItemInfo> _itemByType;
+    private readonly Dictionary<NpcType, NpcInfo> _npcByType;
+    private readonly Dictionary<PrefixType, PrefixInfo> _prefixByType;
+    private readonly Dictionary<PaintType, PaintInfo> _paintByType;
+    private readonly Dictionary<ItemType, DyeInfo> _dyeByType;
     private readonly ConcurrentDictionary<string, Lazy<ConfigurationNames>> _names = new();
 
     public string Locale { get; private set; }
@@ -51,15 +51,15 @@ public sealed class Configuration
 
     public BackgroundStylesInfo BackgroundStyles { get; } = new(Data.BackgroundStyles);
     public IReadOnlyList<AnglerQuestInfo> AnglerQuests { get; } =
-        Snapshot(Data.AnglerQuests.Select(q => new AnglerQuestInfo(q.QuestId, q.ItemId)));
+        Snapshot(Data.AnglerQuests.Select(q => new AnglerQuestInfo((AnglerQuestType)q.QuestId, (ItemType)q.ItemId)));
     public IReadOnlyList<XmasDecoInfo> XmasStarToppers { get; } =
-        Snapshot(Data.XmasStarToppers.Select(d => new XmasDecoInfo(d.Value, d.ItemId)));
+        Snapshot(Data.XmasStarToppers.Select(d => new XmasDecoInfo(d.Value, (ItemType)d.ItemId)));
     public IReadOnlyList<XmasDecoInfo> XmasGarlands { get; } =
-        Snapshot(Data.XmasGarlands.Select(d => new XmasDecoInfo(d.Value, d.ItemId)));
+        Snapshot(Data.XmasGarlands.Select(d => new XmasDecoInfo(d.Value, (ItemType)d.ItemId)));
     public IReadOnlyList<XmasDecoInfo> XmasBulbs { get; } =
-        Snapshot(Data.XmasBulbs.Select(d => new XmasDecoInfo(d.Value, d.ItemId)));
+        Snapshot(Data.XmasBulbs.Select(d => new XmasDecoInfo(d.Value, (ItemType)d.ItemId)));
     public IReadOnlyList<XmasDecoInfo> XmasLights { get; } =
-        Snapshot(Data.XmasLights.Select(d => new XmasDecoInfo(d.Value, d.ItemId)));
+        Snapshot(Data.XmasLights.Select(d => new XmasDecoInfo(d.Value, (ItemType)d.ItemId)));
 
     // Build BestiaryConfiguration from store data
     public BestiaryInfo Bestiary { get; } = new(Data.Bestiary);
@@ -93,25 +93,25 @@ public sealed class Configuration
         Version = ResolveVersion(LatestSupportedVersion);
 
         Tiles = Snapshot(Data.Tiles.Select(x => new TileInfo(x)));
-        _tileById = Tiles.ToDictionary(x => x.Id);
+        _tileByType = Tiles.ToDictionary(x => x.Type!.Value);
         Walls = Snapshot(Data.Walls.Select(x => new WallInfo(x)));
-        _wallById = Walls.ToDictionary(x => x.Id);
+        _wallByType = Walls.ToDictionary(x => x.Type);
         Items = Snapshot(Data.Items.Select(x => new ItemInfo(x)));
-        _itemById = Items.ToDictionary(x => x.Id);
-        Npcs = Snapshot(Data.NpcById.Values.Select(x => new NpcInfo(x)));
-        _npcById = Npcs.ToDictionary(x => x.Id);
+        _itemByType = Items.ToDictionary(x => x.Type);
+        Npcs = Snapshot(Data.NpcByType.Values.Select(x => new NpcInfo(x)));
+        _npcByType = Npcs.ToDictionary(x => x.Type);
         Prefixes = Snapshot(Data.Prefixes.Select(x => new PrefixInfo(x)));
-        _prefixById = Prefixes.ToDictionary(x => x.Id);
+        _prefixByType = Prefixes.ToDictionary(x => x.Type);
         Paints = Snapshot(Data.Paints.Select(x => new PaintInfo(x)));
-        _paintById = Paints.ToDictionary(x => x.Id);
-        Dyes = Snapshot(Data.DyeColorById.Values.Select(x => new DyeInfo(x, GetItem(x.ItemId)?.Key)));
-        _dyeById = Dyes.ToDictionary(x => x.Id);
+        _paintByType = Paints.ToDictionary(x => x.Type);
+        Dyes = Snapshot(Data.DyeColorByType.Values.Select(x => new DyeInfo(x, GetItem((ItemType)x.ItemId)?.Key)));
+        _dyeByType = Dyes.ToDictionary(x => x.Type);
 
-        _npcIds = new(StringComparer.Ordinal);
+        _npcTypes = new(StringComparer.Ordinal);
         foreach (var npc in Npcs)
         {
-            _npcIds[npc.Name] = npc.Id;
-            if (npc.Key != null) _npcIds.TryAdd(npc.Key, npc.Id);
+            _npcTypes[npc.Name] = npc.Type;
+            if (npc.Key != null) _npcTypes.TryAdd(npc.Key, npc.Type);
         }
     }
 
@@ -151,21 +151,20 @@ public sealed class Configuration
         return new VersionProfile(manager.GetDataForGameVersion(key), version, key);
     }
 
-    public TileInfo? GetTile(int id) => _tileById.GetValueOrDefault(id);
-    public WallInfo? GetWall(int id) => _wallById.GetValueOrDefault(id);
-    public ItemInfo? GetItem(int id) => _itemById.GetValueOrDefault(id);
-    public NpcInfo? GetNpc(int id) => _npcById.GetValueOrDefault(id);
-    public PrefixInfo? GetPrefix(int id) => _prefixById.GetValueOrDefault(id);
-    public PaintInfo? GetPaint(int id) => _paintById.GetValueOrDefault(id);
-    public DyeInfo? GetDye(int id) => _dyeById.GetValueOrDefault(id);
-    public int? GetNpcId(string name) => _npcIds.TryGetValue(name, out var id) ? id : null;
+    public TileInfo? GetTile(TileType type) => _tileByType.GetValueOrDefault(type);
+    public WallInfo? GetWall(WallType type) => _wallByType.GetValueOrDefault(type);
+    public ItemInfo? GetItem(ItemType type) => _itemByType.GetValueOrDefault(type);
+    public NpcInfo? GetNpc(NpcType type) => _npcByType.GetValueOrDefault(type);
+    public PrefixInfo? GetPrefix(PrefixType type) => _prefixByType.GetValueOrDefault(type);
+    public PaintInfo? GetPaint(PaintType type) => _paintByType.GetValueOrDefault(type);
+    public DyeInfo? GetDye(ItemType type) => _dyeByType.GetValueOrDefault(type);
+    public NpcType? GetNpcType(string name) => _npcTypes.TryGetValue(name, out var type) ? type : null;
 
-    public int? GetPlaceItem(ContentKind kind, int id) => kind switch
-    {
-        ContentKind.Tile when Data.TileItemLookup.TryGetValue(id, out var item) => item,
-        ContentKind.Wall when Data.WallItemLookup.TryGetValue(id, out var item) => item,
-        _ => null
-    };
+    public ItemType? GetPlaceItem(TileType type) =>
+        Data.TileItemLookup.TryGetValue(type, out var item) ? item : null;
+
+    public ItemType? GetPlaceItem(WallType type) =>
+        Data.WallItemLookup.TryGetValue(type, out var item) ? item : null;
 
     public TEditColor? GetColor(ContentKind kind, int id, int style = 0) => Definition(kind, id) switch
     {
@@ -204,11 +203,11 @@ public sealed class Configuration
         }
     }
 
-    public IReadOnlyList<FrameInfo> GetFrames(ushort tileId) => GetTile(tileId)?.Frames ?? [];
+    public IReadOnlyList<FrameInfo> GetFrames(TileType tileType) => GetTile(tileType)?.Frames ?? [];
 
-    public FrameInfo? GetFrame(ushort tileId, short u, short v)
+    public FrameInfo? GetFrame(TileType tileType, short u, short v)
     {
-        var tile = GetTile(tileId);
+        var tile = GetTile(tileType);
         if (tile?.Frames == null) return null;
 
         // Compare in world UV space — SpriteItem.UV values from tiles.json
@@ -224,9 +223,9 @@ public sealed class Configuration
         return null;
     }
 
-    public Configuration WithFrames(ushort tileId, IReadOnlyList<FrameInfo> frames)
+    public Configuration WithFrames(TileType tileType, IReadOnlyList<FrameInfo> frames)
     {
-        var tile = GetTile(tileId) ?? throw new ArgumentOutOfRangeException(nameof(tileId));
+        var tile = GetTile(tileType) ?? throw new ArgumentOutOfRangeException(nameof(tileType));
         ArgumentNullException.ThrowIfNull(frames);
         if (frames.Count == 0) throw new ArgumentException("Expected at least one frame.", nameof(frames));
         for (int i = 0; i < frames.Count; i++)
@@ -246,19 +245,6 @@ public sealed class Configuration
         return Replace(tile with { Frames = CopyFrames(frames) });
     }
 
-    public Configuration WithSpriteOverride(ushort tileId, SpriteOverride value)
-    {
-        var source = GetTile(tileId) ?? throw new ArgumentOutOfRangeException(nameof(tileId));
-        ArgumentNullException.ThrowIfNull(value);
-        return Replace(source with
-        {
-            TreeMode = value.TreeMode, IsAnimated = value.IsAnimated,
-            TextureGrid = value.TextureGrid, FrameGap = value.FrameGap,
-            FrameSize = value.FrameSize is { Count: > 0 } ? Snapshot(value.FrameSize) : source.FrameSize,
-            Frames = value.Frames == null ? source.Frames : CopyFrames(value.Frames)
-        });
-    }
-
     public string? GetLocalizedName(ContentKind kind, int id, string? locale = null) =>
         Definition(kind, id) is { } value ? LocalizedName(value, locale ?? Locale) : null;
 
@@ -273,8 +259,8 @@ public sealed class Configuration
     /// <summary>Resolves a supplemental sprite-style / biome-variant label from localization data, falling back to the key.</summary>
     public string GetLocalizedSpriteStyle(string name, string? locale = null) => Names(locale).GetLocalizedSpriteStyle(name);
 
-    public string? GetLocalizedFrameName(ushort tileId, short u, short v, string? locale = null) =>
-        GetFrame(tileId, u, v) is { } frame ? GetLocalizedFrameName(GetTile(tileId)!, frame, locale) : null;
+    public string? GetLocalizedFrameName(TileType tileType, short u, short v, string? locale = null) =>
+        GetFrame(tileType, u, v) is { } frame ? GetLocalizedFrameName(GetTile(tileType)!, frame, locale) : null;
 
     /// <summary>Gets the localized display name for a tile frame style.</summary>
     public string GetLocalizedFrameName(TileInfo tile, FrameInfo frame, string? locale = null) =>
@@ -285,13 +271,13 @@ public sealed class Configuration
 
     private ContentDefinition? Definition(ContentKind kind, int id) => kind switch
     {
-        ContentKind.Tile => GetTile(id),
-        ContentKind.Wall => GetWall(id),
-        ContentKind.Item => GetItem(id),
-        ContentKind.Npc => GetNpc(id),
-        ContentKind.Prefix => GetPrefix(id),
-        ContentKind.Paint => GetPaint(id),
-        ContentKind.Dye => GetDye(id),
+        ContentKind.Tile when (uint)id <= ushort.MaxValue => GetTile((TileType)id),
+        ContentKind.Wall when (uint)id <= ushort.MaxValue => GetWall((WallType)id),
+        ContentKind.Item => GetItem((ItemType)id),
+        ContentKind.Npc => GetNpc((NpcType)id),
+        ContentKind.Prefix when (uint)id <= byte.MaxValue => GetPrefix((PrefixType)id),
+        ContentKind.Paint when (uint)id <= byte.MaxValue => GetPaint((PaintType)id),
+        ContentKind.Dye => GetDye((ItemType)id),
         _ => null
     };
 
@@ -304,7 +290,7 @@ public sealed class Configuration
 
     private string LocalizedName(ContentDefinition value, string locale)
     {
-        var name = value.IsMod ? value.Name : Names(locale).GetName(value);
+        var name = Names(locale).GetName(value);
         return string.IsNullOrEmpty(name) ? value.Key ?? value.Name : name;
     }
 
@@ -319,8 +305,8 @@ public sealed class Configuration
     private Configuration Replace(TileInfo tile)
     {
         var result = (Configuration)MemberwiseClone();
-        result.Tiles = Snapshot(Tiles.Select(x => x.Id == tile.Id ? tile : x));
-        result._tileById = new(_tileById) { [tile.Id] = tile };
+        result.Tiles = Snapshot(Tiles.Select(x => x.Type == tile.Type ? tile : x));
+        result._tileByType = new(_tileByType) { [tile.Type!.Value] = tile };
         return result;
     }
 

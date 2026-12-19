@@ -15,7 +15,7 @@ namespace TEdit.Terraria;
 internal sealed class ConfigurationData
 {
     public List<TileData> Tiles { get; } = [];
-    public List<WallProperty> Walls { get; } = [];
+    public List<WallData> Walls { get; } = [];
     public List<ItemProperty> Items { get; } = [];
     public List<PaintProperty> Paints { get; } = [];
 
@@ -23,17 +23,17 @@ internal sealed class ConfigurationData
     public List<PrefixData> Prefixes { get; private set; } = [];
 
     // Indexed lookups
-    public Dictionary<int, ItemProperty> ItemById { get; } = new();
-    public Dictionary<int, NpcData> NpcById { get; } = new();
+    public Dictionary<ItemType, ItemProperty> ItemByType { get; } = new();
+    public Dictionary<NpcType, NpcData> NpcByType { get; } = new();
     public Dictionary<string, TEditColor> GlobalColors { get; } = new();
     public Dictionary<string, SecretSeedProperty> SecretSeedByCode { get; } = new();
 
     // Reverse lookups: tile/wall ID → first item ID that places it
-    public Dictionary<int, int> TileItemLookup { get; } = new();
-    public Dictionary<int, int> WallItemLookup { get; } = new();
+    public Dictionary<TileType, ItemType> TileItemLookup { get; } = new();
+    public Dictionary<WallType, ItemType> WallItemLookup { get; } = new();
 
     // Dye color lookup (item ID → static tint color)
-    public Dictionary<int, DyeProperty> DyeColorById { get; } = new();
+    public Dictionary<ItemType, DyeProperty> DyeColorByType { get; } = new();
 
     // Angler Quest fish
     public List<AnglerQuestProperty> AnglerQuests { get; } = new();
@@ -69,7 +69,7 @@ internal sealed class ConfigurationData
         // Load walls directly to WallProperty
         try
         {
-            var walls = JsonDataLoader.LoadListFromResource<WallProperty>("walls.json", dataPath);
+            var walls = JsonDataLoader.LoadListFromResource<WallData>("walls.json", dataPath);
             Walls.AddRange(walls);
         }
         catch (FileNotFoundException) { }
@@ -189,20 +189,20 @@ internal sealed class ConfigurationData
     private void PopulateItems(List<ItemProperty> items)
     {
         Items.Clear();
-        ItemById.Clear();
+        ItemByType.Clear();
         TileItemLookup.Clear();
         WallItemLookup.Clear();
 
         foreach (var item in items)
         {
             Items.Add(item);
-            ItemById[item.Id] = item;
+            ItemByType[(ItemType)item.Id] = item;
 
             // Build reverse lookups: tile/wall → first item that places it
-            if (item.CreateTile.HasValue && !TileItemLookup.ContainsKey(item.CreateTile.Value))
-                TileItemLookup[item.CreateTile.Value] = item.Id;
-            if (item.CreateWall.HasValue && !WallItemLookup.ContainsKey(item.CreateWall.Value))
-                WallItemLookup[item.CreateWall.Value] = item.Id;
+            if (item.CreateTile.HasValue)
+                TileItemLookup.TryAdd(checked((TileType)item.CreateTile.Value), (ItemType)item.Id);
+            if (item.CreateWall.HasValue)
+                WallItemLookup.TryAdd(checked((WallType)item.CreateWall.Value), (ItemType)item.Id);
         }
         PopulateAnglerQuests();
         PopulateXmasDecorations();
@@ -210,9 +210,9 @@ internal sealed class ConfigurationData
 
     private void PopulateDyes(List<DyeProperty> dyes)
     {
-        DyeColorById.Clear();
+        DyeColorByType.Clear();
         foreach (var dye in dyes)
-            DyeColorById[dye.ItemId] = dye;
+            DyeColorByType[(ItemType)dye.ItemId] = dye;
     }
 
     private void PopulateSecretSeeds(List<SecretSeedProperty> secretSeeds)
@@ -225,19 +225,19 @@ internal sealed class ConfigurationData
     /// <summary>
     /// Item IDs for Angler quests, matching Terraria.Main.anglerQuestItemNetIDs (0..38: 2450..2488, 39: 4393, 40: 4394).
     /// </summary>
-    private static readonly int[] AnglerQuestItemIds = [.. Enumerable.Range(2450, 39), 4393, 4394];
+    private static readonly int[] AnglerQuestItemTypes = [.. Enumerable.Range(2450, 39), 4393, 4394];
 
     private void PopulateAnglerQuests()
     {
         AnglerQuests.Clear();
-        for (int i = 0; i < AnglerQuestItemIds.Length; i++)
+        for (int i = 0; i < AnglerQuestItemTypes.Length; i++)
         {
-            int itemId = AnglerQuestItemIds[i];
-            ItemById.TryGetValue(itemId, out var item);
+            int itemType = AnglerQuestItemTypes[i];
+            ItemByType.TryGetValue((ItemType)itemType, out var item);
             AnglerQuests.Add(new AnglerQuestProperty
             {
                 QuestId = i,
-                ItemId = itemId,
+                ItemId = itemType,
                 Item = item
             });
         }
@@ -265,12 +265,12 @@ internal sealed class ConfigurationData
             // so the data list only carries real decoration items.
             for (int value = 1; value <= maxValue; value++)
             {
-                int itemId = itemOffset + value;
-                ItemById.TryGetValue(itemId, out var item);
+                int itemType = itemOffset + value;
+                ItemByType.TryGetValue((ItemType)itemType, out var item);
                 list.Add(new XmasDecoProperty
                 {
                     Value = value,
-                    ItemId = itemId,
+                    ItemId = itemType,
                     Item = item
                 });
             }
@@ -280,7 +280,7 @@ internal sealed class ConfigurationData
     private void PopulateNpcs(List<NpcData> npcs)
     {
         foreach (var npc in npcs)
-            NpcById[npc.Id] = npc;
+            NpcByType[(NpcType)npc.Id] = npc;
     }
 
     private void PopulateGlobalColors(List<GlobalColorEntry> colors)
@@ -360,6 +360,28 @@ internal sealed class TextureWrap
     public int WrapThreshold { get; set; }
 }
 
+internal sealed class WallData
+{
+    [JsonPropertyOrder(0)]
+    [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
+    public int Id { get; set; } = -1;
+
+    [JsonPropertyOrder(1)]
+    public string Name { get; set; } = "UNKNOWN";
+
+    [JsonPropertyOrder(2)]
+    public string? Key { get; set; }
+
+    [JsonPropertyOrder(3)]
+    public TEditColor Color { get; set; } = TEditColor.Magenta;
+
+    [JsonPropertyOrder(4)]
+    public byte LargeFrameType { get; set; } = 0;
+
+    [JsonPropertyOrder(5)]
+    public int BlendType { get; set; } = -1;
+}
+
 internal sealed class TileData
 {
     public override string ToString() => LocalizedName;
@@ -403,14 +425,6 @@ internal sealed class TileData
 
     public List<FrameProperty>? Frames { get; set; }
     public Vector2Short[]? FrameSize { get; set; } = [new Vector2Short(1, 1)];
-
-    /// <summary>Mod name prefix (before ':') or empty for vanilla tiles.</summary>
-    [JsonIgnore]
-    public string ModName => Name.Contains(':') ? Name[..Name.IndexOf(':')] : string.Empty;
-
-    /// <summary>Short display name (after ':') or full Name for vanilla tiles.</summary>
-    [JsonIgnore]
-    public string ShortName => Name.Contains(':') ? Name[(Name.IndexOf(':') + 1)..] : Name;
 
     public bool IsFramed { get; set; }
     public bool IsGrass { get; set; }

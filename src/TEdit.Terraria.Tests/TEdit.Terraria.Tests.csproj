@@ -17,14 +17,30 @@
     <Compile Include="../TEdit.Terraria/WorldConfiguration.cs" Link="Legacy/WorldConfiguration.cs" />
     <Compile Include="../TEdit.Terraria/TerrariaDataStore.cs" Link="Legacy/TerrariaDataStore.cs" />
     <Compile Include="../TEdit.Terraria/Tile.cs" Link="Legacy/Tile.cs" />
+    <Compile Include="../TEdit.Terraria/Chest.cs" Link="Legacy/Chest.cs" />
+    <Compile Include="../TEdit.Terraria/Sign.cs" Link="Legacy/Sign.cs" />
+    <Compile Include="../TEdit.Terraria/NPC.cs" Link="Legacy/NPC.cs" />
+    <Compile Include="../TEdit.Terraria/TownManager.cs" Link="Legacy/TownManager.cs" />
+    <Compile Include="../TEdit.Terraria/PressurePlate.cs" Link="Legacy/PressurePlate.cs" />
+    <Compile Include="../TEdit.Terraria/Item.cs" Link="Legacy/Item.cs" />
+    <Compile Include="../TEdit.Terraria/TileEntityItem.cs" Link="Legacy/TileEntityItem.cs" />
+    <Compile Include="../TEdit.Terraria/TileEntity.cs" Link="Legacy/TileEntity.cs" />
+    <Compile Include="../TEdit.Terraria/TileEntityType.cs" Link="Legacy/TileEntityType.cs" />
+    <Compile Include="../TEdit.Terraria/Vector2Int32Observable.cs" Link="Legacy/Vector2Int32Observable.cs" />
+    <Compile Include="../TEdit.Terraria/Vector2FloatObservable.cs" Link="Legacy/Vector2FloatObservable.cs" />
+    <Compile Include="../TEdit.Terraria/ITileData.cs" Link="Legacy/ITileData.cs" />
     <Compile Include="../TEdit.Terraria/TileType.cs" Link="Legacy/TileType.cs" />
     <Compile Include="../TEdit.Terraria/BestiaryConfiguration.cs" Link="Legacy/BestiaryConfiguration.cs" />
     <Compile Include="../TEdit.Terraria/Loaders/TileDataLoader.cs" Link="Legacy/Loaders/TileDataLoader.cs" />
+    <Compile Include="../TEdit.Terraria/Objects/WallProperty.cs" Link="Legacy/Objects/WallProperty.cs" />
     <Compile Include="../TEdit.Terraria/Objects/TileProperty.cs" Link="Legacy/Objects/TileProperty.cs" />
     <Compile Include="../TEdit.Terraria/Objects/ChestProperty.cs" Link="Legacy/Objects/ChestProperty.cs" />
     <Compile Include="../TEdit.Terraria/Objects/SignProperty.cs" Link="Legacy/Objects/SignProperty.cs" />
     <Compile Include="../TEdit.Terraria/Objects/SpriteSheet.cs" Link="Legacy/Objects/SpriteSheet.cs" />
     <Using Include="ReactiveUI" />
+    <Using Include="ReactiveUI.SourceGenerators" />
+    <Using Include="TEdit.Terraria.ITileData" Alias="World" />
+    <PackageReference Include="ReactiveUI.SourceGenerators" Version="7.2.0" PrivateAssets="all" />
   </ItemGroup>
 
   <ItemGroup>

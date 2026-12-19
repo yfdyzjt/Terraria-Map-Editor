@@ -8,14 +8,14 @@ namespace TEdit.Terraria;
 public struct Tile : IEquatable<Tile>
 {
     [FieldOffset(0)] private readonly ulong _blockWallFrame;
-    [field: FieldOffset(0)] public ushort Block { get; set; }
-    [field: FieldOffset(2)] public ushort Wall { get; set; }
+    [field: FieldOffset(0)] public TileType Block { get; set; }
+    [field: FieldOffset(2)] public WallType Wall { get; set; }
     [field: FieldOffset(4)] public short U { get; set; }
     [field: FieldOffset(6)] public short V { get; set; }
 
     [FieldOffset(8)] private readonly uint _paintAndLiquid;
-    [field: FieldOffset(8)] public byte BlockPaint { get; set; }
-    [field: FieldOffset(9)] public byte WallPaint { get; set; }
+    [field: FieldOffset(8)] public PaintType BlockPaint { get; set; }
+    [field: FieldOffset(9)] public PaintType WallPaint { get; set; }
     [field: FieldOffset(10)] public LiquidType LiquidType { get; set; }
     [field: FieldOffset(11)] public byte LiquidAmount { get; set; }
     [field: FieldOffset(12)] public BrickStyle BrickStyle { get; set; }
@@ -89,16 +89,16 @@ public struct Tile : IEquatable<Tile>
 
         if ((layers & TileLayers.Block) != 0)
         {
-            Block = 0;
+            Block = TileType.Dirt;
             U = V = 0;
             BrickStyle = BrickStyle.Full;
-            BlockPaint = 0;
+            BlockPaint = PaintType.None;
             _flags &= ~(TileFlags.Foreground | TileFlags.Actuation);
         }
         if ((layers & TileLayers.Wall) != 0)
         {
             Wall = WallType.None;
-            WallPaint = 0;
+            WallPaint = PaintType.None;
             _flags &= ~TileFlags.Wall;
         }
         if ((layers & TileLayers.Liquid) != 0)
@@ -112,7 +112,7 @@ public struct Tile : IEquatable<Tile>
 
     public void Patch(in TilePatch patch)
     {
-        if (patch.Block is ushort block)
+        if (patch.Block is TileType block)
         {
             if (patch.Active == false)
                 throw new ArgumentException("Block cannot be combined with Active: false.", nameof(patch));

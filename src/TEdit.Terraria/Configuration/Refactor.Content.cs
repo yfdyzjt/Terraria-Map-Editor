@@ -10,9 +10,10 @@ namespace TEdit.Terraria;
 
 public enum ContentKind { Tile, Wall, Item, Npc, Prefix, Paint, Dye }
 
-public abstract record ContentDefinition(int Id, string? Key, string Name)
+public abstract record ContentDefinition(string? Key, string Name)
 {
-    public bool IsMod { get; internal init; }
+    public abstract ContentKind Kind { get; }
+    public abstract int Id { get; }
 }
 
 public sealed record ContentInfo(ContentKind Kind, int Id, string? Key, string LocalizedName);
@@ -31,17 +32,20 @@ public sealed record TextureWrapInfo(TextureWrapAxis Axis, short OffsetIncrement
 
 public sealed record TileInfo : ContentDefinition
 {
+    public TileType? Type { get; }
+    public override ContentKind Kind => ContentKind.Tile;
+    public override int Id => (int?)Type ?? -1;
     public TEditColor Color { get; }
-    public Vector2Short TextureGrid { get; internal init; }
-    public Vector2Short FrameGap { get; internal init; }
+    public Vector2Short TextureGrid { get; }
+    public Vector2Short FrameGap { get; }
     public FramePlacement Placement { get; }
-    public bool IsAnimated { get; internal init; }
+    public bool IsAnimated { get; }
     public bool IsLight { get; }
     public bool IsSolidTop { get; }
     public bool IsSolid { get; }
     public bool SaveSlope { get; }
     public IReadOnlyList<FrameInfo>? Frames { get; internal init; }
-    public IReadOnlyList<Vector2Short>? FrameSize { get; internal init; }
+    public IReadOnlyList<Vector2Short>? FrameSize { get; }
     public bool IsFramed { get; }
     public bool IsGrass { get; }
     public bool IsPlatform { get; }
@@ -52,7 +56,8 @@ public sealed record TileInfo : ContentDefinition
     public bool IsCactus { get; }
     public bool IsStone { get; }
     public bool CanBlend { get; }
-    public int? MergeWith { get; }
+    public TileType? MergeWith { get; }
+    public bool MergeWithAll { get; }
     public string? FrameNameSuffix { get; }
     public TextureWrapInfo? TextureWrap { get; }
     public byte LargeFrameType { get; }
@@ -62,7 +67,7 @@ public sealed record TileInfo : ContentDefinition
     /// When set, the preview system uses tree-specific texture assembly (tops, branches, trunks)
     /// instead of standard frame-based preview.
     /// </summary>
-    public TreeMode TreeMode { get; internal init; }
+    public TreeMode TreeMode { get; }
 
     /// <summary>
     /// Biome variants for tiles that automatically adapt based on biome (e.g., palm trees).
@@ -90,14 +95,9 @@ public sealed record TileInfo : ContentDefinition
     public static TileInfo Air { get; } = new(new TileData { Id = -1, Name = "Air", Color = TEditColor.Transparent });
     public bool HasSlopes => IsSolid || SaveSlope;
 
-    /// <summary>Mod name prefix (before ':') or empty for vanilla tiles.</summary>
-    public string ModName => Name.Contains(':') ? Name[..Name.IndexOf(':')] : string.Empty;
-
-    /// <summary>Short display name (after ':') or full Name for vanilla tiles.</summary>
-    public string ShortName => Name.Contains(':') ? Name[(Name.IndexOf(':') + 1)..] : Name;
-
-    internal TileInfo(TileData source) : base(source.Id, source.Key, source.Name)
+    internal TileInfo(TileData source) : base(source.Key, source.Name)
     {
+        Type = source.Id == -1 ? null : checked((TileType)source.Id);
         Color = source.Color;
         TextureGrid = source.TextureGrid;
         FrameGap = source.FrameGap;
@@ -119,7 +119,8 @@ public sealed record TileInfo : ContentDefinition
         IsCactus = source.IsCactus;
         IsStone = source.IsStone;
         CanBlend = source.CanBlend;
-        MergeWith = source.MergeWith;
+        MergeWithAll = source.MergeWith == -1;
+        MergeWith = MergeWithAll ? null : checked((TileType?)source.MergeWith);
         FrameNameSuffix = source.FrameNameSuffix;
         TextureWrap = source.TextureWrap is { } w ? new(w.Axis, w.OffsetIncrement, w.ConditionalV, w.WrapThreshold) : null;
         LargeFrameType = source.LargeFrameType;
@@ -265,26 +266,27 @@ public sealed record TileInfo : ContentDefinition
 
 public sealed record WallInfo : ContentDefinition
 {
+    public WallType Type { get; }
+    public override ContentKind Kind => ContentKind.Wall;
+    public override int Id => (int)Type;
     public TEditColor Color { get; }
     public byte LargeFrameType { get; }
-    public int BlendType { get; }
+    public WallType? BlendType { get; }
 
-    /// <summary>Mod name prefix (before ':') or empty for vanilla walls.</summary>
-    public string ModName => Name.Contains(':') ? Name[..Name.IndexOf(':')] : string.Empty;
-
-    /// <summary>Short display name (after ':') or full Name for vanilla walls.</summary>
-    public string ShortName => Name.Contains(':') ? Name[(Name.IndexOf(':') + 1)..] : Name;
-
-    internal WallInfo(WallProperty source) : base(source.Id, source.Key, source.Name)
+    internal WallInfo(WallData source) : base(source.Key, source.Name)
     {
+        Type = checked((WallType)source.Id);
         Color = source.Color;
         LargeFrameType = source.LargeFrameType;
-        BlendType = source.BlendType;
+        BlendType = source.BlendType == -1 ? null : checked((WallType)source.BlendType);
     }
 }
 
 public sealed record ItemInfo : ContentDefinition
 {
+    public ItemType Type { get; }
+    public override ContentKind Kind => ContentKind.Item;
+    public override int Id => (int)Type;
     public float Scale { get; }
     public int MaxStackSize { get; }
 
@@ -320,15 +322,15 @@ public sealed record ItemInfo : ContentDefinition
     public int? FrontSlot { get; }
 
     // Tile/wall placement: which tile or wall this item places (null = none)
-    public int? CreateTile { get; }
-    public int? CreateWall { get; }
+    public TileType? CreateTile { get; }
+    public WallType? CreateWall { get; }
 
     // Texture alias: when set, use Item_{TextureId}.xnb instead of Item_{Id}.xnb
     // From ItemID.Sets.TextureCopyLoad — trapped chests, etc.
-    public int? TextureId { get; }
+    public ItemType? TextureType { get; }
 
     // Kill tally index (0 = none)
-    public int Tally { get; }
+    public BannerType Tally { get; }
 
     // Item rarity name (Master, Expert, Quest, Gray, White, Blue, Green, etc.)
     public string Rarity { get; }
@@ -341,8 +343,9 @@ public sealed record ItemInfo : ContentDefinition
     public Vector2Short Size { get; }
     public TEditColor Color => TEditColor.Transparent;
 
-    internal ItemInfo(ItemProperty source) : base(source.Id, source.Key, source.Name)
+    internal ItemInfo(ItemProperty source) : base(source.Key, source.Name)
     {
+        Type = checked((ItemType)source.Id);
         Scale = source.Scale;
         MaxStackSize = source.MaxStackSize;
         IsFood = source.IsFood;
@@ -367,10 +370,10 @@ public sealed record ItemInfo : ContentDefinition
         HandOnSlot = source.HandOnSlot;
         HandOffSlot = source.HandOffSlot;
         FrontSlot = source.FrontSlot;
-        CreateTile = source.CreateTile;
-        CreateWall = source.CreateWall;
-        TextureId = source.TextureId;
-        Tally = source.Tally;
+        CreateTile = checked((TileType?)source.CreateTile);
+        CreateWall = checked((WallType?)source.CreateWall);
+        TextureType = (ItemType?)source.TextureId;
+        Tally = (BannerType)source.Tally;
         Rarity = source.Rarity;
         RarityColor = source.RarityColor;
         UV = source.UV;
@@ -380,6 +383,9 @@ public sealed record ItemInfo : ContentDefinition
 
 public sealed record NpcInfo : ContentDefinition
 {
+    public NpcType Type { get; }
+    public override ContentKind Kind => ContentKind.Npc;
+    public override int Id => (int)Type;
     /// <summary>
     /// Source rectangle for the first frame of the NPC sprite sheet.
     /// Format: [x, y, width, height]. If not specified, uses full texture.
@@ -402,8 +408,9 @@ public sealed record NpcInfo : ContentDefinition
     /// </summary>
     public bool CanShimmer { get; }
 
-    internal NpcInfo(NpcData source) : base(source.Id, source.Key, source.Name)
+    internal NpcInfo(NpcData source) : base(source.Key, source.Name)
     {
+        Type = checked((NpcType)source.Id);
         SourceRect = source.SourceRect;
         TileOffsetY = source.TileOffsetY;
         Variants = source.Variants?.AsReadOnly();
@@ -411,17 +418,26 @@ public sealed record NpcInfo : ContentDefinition
     }
 }
 
-public sealed record PrefixInfo(int Id, string? Key, string Name) : ContentDefinition(Id, Key, Name)
+public sealed record PrefixInfo(PrefixType Type, string? Key, string Name) : ContentDefinition(Key, Name)
 {
-    internal PrefixInfo(PrefixData value) : this(value.Id, value.Key, value.Name) { }
+    public override ContentKind Kind => ContentKind.Prefix;
+    public override int Id => (int)Type;
+
+    internal PrefixInfo(PrefixData value) : this(checked((PrefixType)value.Id), value.Key, value.Name) { }
 }
 
-public sealed record PaintInfo(int Id, string? Key, string Name, TEditColor Color) : ContentDefinition(Id, Key, Name)
+public sealed record PaintInfo(PaintType Type, string? Key, string Name, TEditColor Color) : ContentDefinition(Key, Name)
 {
-    internal PaintInfo(PaintProperty value) : this(value.Id, value.Key, value.Name, value.Color) { }
+    public override ContentKind Kind => ContentKind.Paint;
+    public override int Id => (int)Type;
+
+    internal PaintInfo(PaintProperty value) : this(checked((PaintType)value.Id), value.Key, value.Name, value.Color) { }
 }
 
-public sealed record DyeInfo(int Id, string? Key, string Name, TEditColor Color) : ContentDefinition(Id, Key, Name)
+public sealed record DyeInfo(ItemType Type, string? Key, string Name, TEditColor Color) : ContentDefinition(Key, Name)
 {
-    internal DyeInfo(DyeProperty value, string? key) : this(value.ItemId, key, value.Name, value.Color) { }
+    public override ContentKind Kind => ContentKind.Dye;
+    public override int Id => (int)Type;
+
+    internal DyeInfo(DyeProperty value, string? key) : this(checked((ItemType)value.ItemId), key, value.Name, value.Color) { }
 }

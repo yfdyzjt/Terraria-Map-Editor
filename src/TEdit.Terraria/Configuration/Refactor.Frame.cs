@@ -11,7 +11,7 @@ public sealed record FrameInfo
     public string? Variety { get; init; }
     public FrameAnchor Anchor { get; init; }
     public TEditColor Color { get; init; }
-    public int Id { get; init; }
+    public int Type { get; init; }
     public Vector2Short UV { get; init; }
     public Vector2Short Size { get; init; }  // Default to (0,0) so tile's FrameSize is used when not specified
     public string Name { get; init; } = "Default";
@@ -51,7 +51,7 @@ public sealed record FrameInfo
         Variety = source.Variety;
         Anchor = source.Anchor;
         Color = source.Color;
-        Id = source.Id;
+        Type = source.Id;
         UV = source.UV;
         Size = source.Size;
         Name = source.Name;
@@ -61,18 +61,4 @@ public sealed record FrameInfo
         BuffName = source.BuffName;
         BuffColor = source.BuffColor;
     }
-}
-
-/// <summary>
-/// Per-tile frame override matching TileProperty shape.
-/// Stores user-configured frame data for mod tiles.
-/// </summary>
-public sealed record SpriteOverride
-{
-    public Vector2Short TextureGrid { get; init; } = new(16, 16);
-    public Vector2Short FrameGap { get; init; } = new(2, 2);
-    public TreeMode TreeMode { get; init; }
-    public bool IsAnimated { get; init; }
-    public IReadOnlyList<Vector2Short>? FrameSize { get; init; }
-    public IReadOnlyList<FrameInfo>? Frames { get; init; }
 }

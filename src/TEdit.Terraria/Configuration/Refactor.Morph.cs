@@ -1,3 +1,4 @@
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using TEdit.Terraria.DataModel;
@@ -11,7 +12,7 @@ public sealed class MorphSettingsInfo
     /// </summary>
     public const short MossPlantColumnWidth = MorphConfiguration.MossPlantColumnWidth;
     public IReadOnlyDictionary<string, MorphBiomeInfo> Biomes { get; }
-    public IReadOnlyDictionary<string, int> MossTypes { get; }
+    public IReadOnlyDictionary<string, TileType> MossTypes { get; }
     public IReadOnlyList<MorphGroupInfo> MorphGroups { get; }
     private readonly MorphConfiguration _source;
 
@@ -19,42 +20,42 @@ public sealed class MorphSettingsInfo
     {
         _source = source;
         Biomes = source.Biomes.ToDictionary(x => x.Key, x => new MorphBiomeInfo(x.Value)).AsReadOnly();
-        MossTypes = source.MossTypes.AsReadOnly();
+        MossTypes = source.MossTypes.ToDictionary(x => x.Key, x => checked((TileType)x.Value)).AsReadOnly();
         MorphGroups = Configuration.Snapshot(source.MorphGroups.Select(x => new MorphGroupInfo(x)));
     }
 
-    public bool IsMoss(ushort type) => _source.IsMoss(type);
+    public bool IsMoss(TileType type) => _source.IsMoss((ushort)type);
 
     /// <summary>
     /// Get the sprite column index (0-based) for a moss tile type.
     /// Returns -1 if the type is not a known moss.
     /// </summary>
-    public int GetMossColumnIndex(int mossTileId) => _source.GetMossColumnIndex(mossTileId);
+    public int GetMossColumnIndex(TileType mossTileType) => _source.GetMossColumnIndex((int)mossTileType);
 }
 
 public sealed class MorphBiomeInfo
 {
     public string Name { get; }
-    public IReadOnlyList<MorphIdInfo> MorphTiles { get; }
-    public IReadOnlyList<MorphIdInfo> MorphWalls { get; }
+    public IReadOnlyList<MorphTypeInfo<TileType>> MorphTiles { get; }
+    public IReadOnlyList<MorphTypeInfo<WallType>> MorphWalls { get; }
 
     internal MorphBiomeInfo(MorphBiomeData source)
     {
         Name = source.Name;
-        MorphTiles = Configuration.Snapshot(source.MorphTiles.Select(x => new MorphIdInfo(x)));
-        MorphWalls = Configuration.Snapshot(source.MorphWalls.Select(x => new MorphIdInfo(x)));
+        MorphTiles = Configuration.Snapshot(source.MorphTiles.Select(x => new MorphTypeInfo<TileType>(x, static type => (TileType)type)));
+        MorphWalls = Configuration.Snapshot(source.MorphWalls.Select(x => new MorphTypeInfo<WallType>(x, static type => (WallType)type)));
     }
 }
 
-public sealed class MorphIdInfo
+public sealed class MorphTypeInfo<T> where T : struct, Enum
 {
     public string Name { get; }
     public bool Delete { get; }
     public bool UseMoss { get; }
-    public MorphIdLevelsInfo Default { get; }
-    public MorphIdLevelsInfo? TouchingAir { get; }
-    public MorphIdLevelsInfo? Gravity { get; }
-    public IReadOnlySet<ushort> SourceIds { get; }
+    public MorphTypeLevelsInfo<T> Default { get; }
+    public MorphTypeLevelsInfo<T>? TouchingAir { get; }
+    public MorphTypeLevelsInfo<T>? Gravity { get; }
+    public IReadOnlySet<T> SourceTypes { get; }
     public IReadOnlyList<MorphSpriteUvOffsetInfo> SpriteOffsets { get; }
 
     /// <summary>
@@ -63,68 +64,68 @@ public sealed class MorphIdInfo
     /// </summary>
     public MorphSpriteReplacementInfo? SpriteReplacement { get; }
 
-    internal MorphIdInfo(MorphId source)
+    internal MorphTypeInfo(MorphId source, Func<ushort, T> convert)
     {
         Name = source.Name;
         Delete = source.Delete;
         UseMoss = source.UseMoss;
-        Default = new(source.Default);
-        TouchingAir = source.TouchingAir == null ? null : new(source.TouchingAir);
-        Gravity = source.Gravity == null ? null : new(source.Gravity);
-        SourceIds = source.SourceIds.AsReadOnly();
+        Default = new(source.Default, convert);
+        TouchingAir = source.TouchingAir == null ? null : new(source.TouchingAir, convert);
+        Gravity = source.Gravity == null ? null : new(source.Gravity, convert);
+        SourceTypes = source.SourceIds.Select(convert).ToHashSet().AsReadOnly();
         SpriteOffsets = Configuration.Snapshot(source.SpriteOffsets.Select(x => new MorphSpriteUvOffsetInfo(x)));
         SpriteReplacement = source.SpriteReplacement == null ? null : new(source.SpriteReplacement);
     }
 }
 
-public sealed class MorphIdLevelsInfo
+public sealed class MorphTypeLevelsInfo<T> where T : struct, Enum
 {
-    public ushort? EvilId { get; }
-    public ushort? SkyId { get; }
-    public ushort? DirtId { get; }
-    public ushort? RockId { get; }
-    public ushort? DeepRockId { get; }
-    public ushort? HellId { get; }
+    public T? EvilType { get; }
+    public T? SkyType { get; }
+    public T? DirtType { get; }
+    public T? RockType { get; }
+    public T? DeepRockType { get; }
+    public T? HellType { get; }
 
-    internal MorphIdLevelsInfo(MorphIdLevels source)
+    internal MorphTypeLevelsInfo(MorphIdLevels source, Func<ushort, T> convert)
     {
-        EvilId = source.EvilId;
-        SkyId = source.SkyId;
-        DirtId = source.DirtId;
-        RockId = source.RockId;
-        DeepRockId = source.DeepRockId;
-        HellId = source.HellId;
+        EvilType = source.EvilId.HasValue ? convert(source.EvilId.Value) : null;
+        SkyType = source.SkyId.HasValue ? convert(source.SkyId.Value) : null;
+        DirtType = source.DirtId.HasValue ? convert(source.DirtId.Value) : null;
+        RockType = source.RockId.HasValue ? convert(source.RockId.Value) : null;
+        DeepRockType = source.DeepRockId.HasValue ? convert(source.DeepRockId.Value) : null;
+        HellType = source.HellId.HasValue ? convert(source.HellId.Value) : null;
     }
 
-    public ushort? GetId(MorphLevel level, bool useEvil)
+    public T? GetTargetType(MorphLevel level, bool useEvil)
     {
-        if (useEvil && EvilId != null)
+        if (useEvil && EvilType != null)
         {
-            return EvilId;
+            return EvilType;
         }
 
         if (level == MorphLevel.Dirt)
         {
-            return DirtId ?? SkyId;
+            return DirtType ?? SkyType;
         }
 
         if (level == MorphLevel.Rock)
         {
-            return RockId ?? DirtId ?? SkyId;
+            return RockType ?? DirtType ?? SkyType;
         }
 
         if (level == MorphLevel.DeepRock)
         {
-            return DeepRockId ?? RockId ?? DirtId ?? SkyId;
+            return DeepRockType ?? RockType ?? DirtType ?? SkyType;
         }
 
         if (level == MorphLevel.Hell)
         {
-            return HellId ?? DeepRockId ?? RockId ?? DirtId ?? SkyId;
+            return HellType ?? DeepRockType ?? RockType ?? DirtType ?? SkyType;
         }
 
         // default to sky
-        return SkyId;
+        return SkyType;
     }
 }
 
@@ -135,11 +136,11 @@ public sealed class MorphIdLevelsInfo
 /// </summary>
 public sealed class MorphSpriteReplacementInfo
 {
-    public ushort TargetTileId { get; }
+    public TileType TargetTileType { get; }
 
     internal MorphSpriteReplacementInfo(MorphSpriteReplacement source)
     {
-        TargetTileId = source.TargetTileId;
+        TargetTileType = (TileType)source.TargetTileId;
     }
 }
 
@@ -183,7 +184,7 @@ public sealed class MorphGroupInfo
 
 public sealed class MorphGroupVariantInfo
 {
-    public ushort? TileId { get; }
+    public TileType? TileType { get; }
     public short? FrameU { get; }
     public short? FrameV { get; }
     public short? FrameWidth { get; }
@@ -192,7 +193,7 @@ public sealed class MorphGroupVariantInfo
 
     internal MorphGroupVariantInfo(MorphGroupVariant source)
     {
-        TileId = source.TileId;
+        TileType = (TileType?)source.TileId;
         FrameU = source.FrameU;
         FrameV = source.FrameV;
         FrameWidth = source.FrameWidth;

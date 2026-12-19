@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using System.Linq;
 using TEdit.Terraria.DataModel;
 
 namespace TEdit.Terraria;
@@ -18,14 +19,14 @@ public sealed class VersionProfile
     public int TileCount { get; }
     public int WallCount { get; }
     public int NpcCount { get; }
-    public int MaxItemId { get; }
+    public ItemType MaxItemType { get; }
     public int MaxBannerTypes { get; }
-    public int MaxMoonId { get; }
+    public int MaxMoonType { get; }
     public int MaxChests => ConfigVersion >= 216 ? Configuration.DefaultMaxChests : 1000;
     public int MaxSigns => ConfigVersion >= 315 ? Configuration.DefaultMaxSigns : 1000;
     public int CavernLevelToBottomOfWorld => 478;
     public IReadOnlyList<bool> FrameImportantTiles { get; }
-    public IReadOnlyList<int> FramedTileIds { get; }
+    public IReadOnlyList<TileType> FramedTileTypes { get; }
 
     internal VersionProfile(SaveVersionData data, uint worldVersion, string gameVersion)
     {
@@ -36,10 +37,10 @@ public sealed class VersionProfile
         TileCount = data.MaxTileId + 1;
         WallCount = data.MaxWallId + 1;
         NpcCount = data.MaxNpcId + 1;
-        MaxItemId = data.MaxItemId;
+        MaxItemType = (ItemType)data.MaxItemId;
         MaxBannerTypes = data.MaxBannerTypes;
-        MaxMoonId = data.MaxMoonId;
+        MaxMoonType = data.MaxMoonId;
         FrameImportantTiles = Array.AsReadOnly(data.GetFrames());
-        FramedTileIds = Configuration.Snapshot(data.FramedTileIds);
+        FramedTileTypes = Configuration.Snapshot(data.FramedTileIds.Select(type => checked((TileType)type)));
     }
 }

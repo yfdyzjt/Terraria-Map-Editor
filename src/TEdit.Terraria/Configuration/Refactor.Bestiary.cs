@@ -9,7 +9,7 @@ public sealed class BestiaryInfo
     public IReadOnlyList<BestiaryNpcInfo> Entries { get; }
 
     // Bestiary-derived lookups
-    public IReadOnlyDictionary<int, BestiaryNpcInfo> NpcById { get; }
+    public IReadOnlyDictionary<NpcType, BestiaryNpcInfo> NpcByType { get; }
     public IReadOnlyDictionary<string, BestiaryNpcInfo> NpcData { get; }
     public IReadOnlyList<string> TalkedIds { get; }
     public IReadOnlyList<string> NearIds { get; }
@@ -18,20 +18,20 @@ public sealed class BestiaryInfo
     internal BestiaryInfo(BestiaryNpcConfiguration source)
     {
         Entries = Configuration.Snapshot(source.NpcData.Select(x => new BestiaryNpcInfo(x)));
-        var byId = new Dictionary<int, BestiaryNpcInfo>();
+        var byType = new Dictionary<NpcType, BestiaryNpcInfo>();
         var byKey = new Dictionary<string, BestiaryNpcInfo>();
         var talked = new List<string>();
         var near = new List<string>();
         var killed = new List<string>();
         foreach (var npc in Entries)
         {
-            byId[npc.Id] = npc;
+            byType[npc.Type] = npc;
             byKey[npc.BestiaryId] = npc;
             if (npc.CanTalk) talked.Add(npc.BestiaryId);
             if (npc.IsCritter) near.Add(npc.BestiaryId);
             if (npc.IsKillCredit) killed.Add(npc.BestiaryId);
         }
-        NpcById = byId.AsReadOnly();
+        NpcByType = byType.AsReadOnly();
         NpcData = byKey.AsReadOnly();
         TalkedIds = talked.AsReadOnly();
         NearIds = near.AsReadOnly();
@@ -41,8 +41,8 @@ public sealed class BestiaryInfo
 
 public sealed class BestiaryNpcInfo
 {
-    public int Id { get; }
-    public int BannerId { get; }
+    public NpcType Type { get; }
+    public BannerType BannerType { get; }
     public string FullName { get; }
     public string Name { get; }
     public string BestiaryId { get; }
@@ -56,8 +56,8 @@ public sealed class BestiaryNpcInfo
 
     internal BestiaryNpcInfo(BestiaryNpcData source)
     {
-        Id = source.Id;
-        BannerId = source.BannerId;
+        Type = (NpcType)source.Id;
+        BannerType = (BannerType)source.BannerId;
         FullName = source.FullName;
         Name = source.Name;
         BestiaryId = source.BestiaryId;

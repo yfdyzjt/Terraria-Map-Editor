@@ -5,13 +5,13 @@ public readonly record struct TilePatch
     internal readonly TileFlags Mask;
     internal readonly TileFlags Values;
 
-    public ushort? Block { get; init; }
-    public ushort? Wall { get; init; }
+    public TileType? Block { get; init; }
+    public WallType? Wall { get; init; }
     public short? U { get; init; }
     public short? V { get; init; }
     public BrickStyle? BrickStyle { get; init; }
-    public byte? BlockPaint { get; init; }
-    public byte? WallPaint { get; init; }
+    public PaintType? BlockPaint { get; init; }
+    public PaintType? WallPaint { get; init; }
     public LiquidType? LiquidType { get; init; }
     public byte? LiquidAmount { get; init; }
 
@@ -30,13 +30,13 @@ public readonly record struct TilePatch
 
     public TilePatch(
         bool? Active = null,
-        ushort? Block = null,
-        ushort? Wall = null,
+        TileType? Block = null,
+        WallType? Wall = null,
         short? U = null,
         short? V = null,
         BrickStyle? BrickStyle = null,
-        byte? BlockPaint = null,
-        byte? WallPaint = null,
+        PaintType? BlockPaint = null,
+        PaintType? WallPaint = null,
         LiquidType? LiquidType = null,
         byte? LiquidAmount = null,
         bool? WireRed = null,

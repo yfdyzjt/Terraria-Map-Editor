@@ -20,23 +20,23 @@ internal sealed class ConfigurationNames
     }
 
     private readonly Dictionary<string, string> _itemKeyByName = new(StringComparer.OrdinalIgnoreCase);
-    private readonly Dictionary<int, string> PrefixById = new();
-    private readonly Dictionary<int, Entry> TileById;
-    private readonly Dictionary<int, Entry> WallById;
-    private readonly Dictionary<int, Entry> ItemById;
-    private readonly Dictionary<int, Entry> NpcById;
-    private readonly Dictionary<int, Entry> PaintById;
+    private readonly Dictionary<PrefixType, string> PrefixByType = new();
+    private readonly Dictionary<TileType, Entry> TileByType;
+    private readonly Dictionary<WallType, Entry> WallByType;
+    private readonly Dictionary<ItemType, Entry> ItemByType;
+    private readonly Dictionary<NpcType, Entry> NpcByType;
+    private readonly Dictionary<PaintType, Entry> PaintByType;
 
     // Localization
     public LocalizationData? Localization { get; }
 
     public ConfigurationNames(Configuration source, ConfigurationData store, string locale)
     {
-        TileById = source.Tiles.ToDictionary(x => x.Id, x => new Entry(x));
-        WallById = source.Walls.ToDictionary(x => x.Id, x => new Entry(x));
-        ItemById = source.Items.ToDictionary(x => x.Id, x => new Entry(x));
-        NpcById = source.Npcs.ToDictionary(x => x.Id, x => new Entry(x));
-        PaintById = source.Paints.ToDictionary(x => x.Id, x => new Entry(x));
+        TileByType = source.Tiles.ToDictionary(x => x.Type!.Value, x => new Entry(x));
+        WallByType = source.Walls.ToDictionary(x => x.Type, x => new Entry(x));
+        ItemByType = source.Items.ToDictionary(x => x.Type, x => new Entry(x));
+        NpcByType = source.Npcs.ToDictionary(x => x.Type, x => new Entry(x));
+        PaintByType = source.Paints.ToDictionary(x => x.Type, x => new Entry(x));
         if (locale == "en-US") return;
         Localization = LocalizationLoader.LoadLocalization(locale);
         ApplyLocalization(Localization, store);
@@ -44,22 +44,22 @@ internal sealed class ConfigurationNames
 
     public string GetName(ContentDefinition value) => value switch
     {
-        TileInfo => TileById[value.Id].LocalizedName,
-        WallInfo => WallById[value.Id].LocalizedName,
-        ItemInfo => ItemById[value.Id].LocalizedName,
-        NpcInfo => NpcById[value.Id].LocalizedName,
-        PaintInfo => PaintById[value.Id].LocalizedName,
-        DyeInfo => ItemById.GetValueOrDefault(value.Id)?.LocalizedName ?? value.Name,
-        PrefixInfo => PrefixById.GetValueOrDefault(value.Id, value.Name),
+        TileInfo x => TileByType[x.Type!.Value].LocalizedName,
+        WallInfo x => WallByType[x.Type].LocalizedName,
+        ItemInfo x => ItemByType[x.Type].LocalizedName,
+        NpcInfo x => NpcByType[x.Type].LocalizedName,
+        PaintInfo x => PaintByType[x.Type].LocalizedName,
+        DyeInfo x => ItemByType.GetValueOrDefault(x.Type)?.LocalizedName ?? value.Name,
+        PrefixInfo x => PrefixByType.GetValueOrDefault(x.Type, value.Name),
         _ => value.Name
     };
 
     private void ApplyLocalization(LocalizationData data, ConfigurationData store)
     {
-        var Items = ItemById.Values;
-        var Tiles = TileById.Values;
-        var Walls = WallById.Values;
-        var Paints = PaintById.Values;
+        var Items = ItemByType.Values;
+        var Tiles = TileByType.Values;
+        var Walls = WallByType.Values;
+        var Paints = PaintByType.Values;
         var WallItemLookup = store.WallItemLookup;
         // Frame style / variant names arrive as display names; index item name -> key so they can resolve back.
         _itemKeyByName.Clear();
@@ -77,12 +77,12 @@ internal sealed class ConfigurationNames
         var wallsByKey = Walls
             .Where(w => w.Key != null)
             .ToDictionary(w => w.Key!);
-        var npcsByKey = NpcById.Values
+        var npcsByKey = NpcByType.Values
             .Where(n => n.Key != null)
             .ToDictionary(n => n.Key!);
-        var prefixKeyToId = store.Prefixes
+        var prefixKeyToType = store.Prefixes
             .Where(p => p.Key != null)
-            .ToDictionary(p => p.Key!, p => (byte)p.Id);
+            .ToDictionary(p => p.Key!, p => checked((PrefixType)p.Id));
 
         // Display only: Name stays the English identity.
         foreach (var kv in data.Items)
@@ -131,7 +131,7 @@ internal sealed class ConfigurationNames
                 wall.LocalizedName = sky;
             else if (wall.Key == "UnbreakableBlockWall" && LocalizationUiLabels.Get(LocalizationUiLabels.WallUnbreakable) is { } unbreakable)
                 wall.LocalizedName = unbreakable;
-            else if (GetPlacingItemName(WallItemLookup, wall.Id) is { } itemName)
+            else if (GetPlacingItemName(WallItemLookup, (WallType)wall.Id) is { } itemName)
                 wall.LocalizedName = itemName;
         }
 
@@ -183,13 +183,13 @@ internal sealed class ConfigurationNames
 
         // Apply prefix names
         foreach (var kv in data.Prefixes)
-            if (prefixKeyToId.TryGetValue(kv.Key, out var id))
-                PrefixById[id] = kv.Value;
+            if (prefixKeyToType.TryGetValue(kv.Key, out var type))
+                PrefixByType[type] = kv.Value;
     }
 
     /// <summary>Gets the display name of the item that places a tile or wall, if any.</summary>
-    private string? GetPlacingItemName(Dictionary<int, int> lookup, int tileOrWallId) =>
-        lookup.TryGetValue(tileOrWallId, out var itemId) && ItemById.TryGetValue(itemId, out var item)
+    private string? GetPlacingItemName(Dictionary<WallType, ItemType> lookup, WallType wallType) =>
+        lookup.TryGetValue(wallType, out var itemType) && ItemByType.TryGetValue(itemType, out var item)
             ? item.LocalizedName
             : null;
 

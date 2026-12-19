@@ -17,13 +17,13 @@ public class TileParityTests
         }
 
         Check(expected.IsActive, actual.Active, nameof(actual.Active));
-        Check(expected.Type, actual.Block, nameof(actual.Block));
-        Check(expected.Wall, actual.Wall, nameof(actual.Wall));
+        Check(expected.Type, (ushort)actual.Block, nameof(actual.Block));
+        Check(expected.Wall, (ushort)actual.Wall, nameof(actual.Wall));
         Check(expected.U, actual.U, nameof(actual.U));
         Check(expected.V, actual.V, nameof(actual.V));
         Check(expected.BrickStyle, actual.BrickStyle, nameof(actual.BrickStyle));
-        Check(expected.TileColor, actual.BlockPaint, nameof(actual.BlockPaint));
-        Check(expected.WallColor, actual.WallPaint, nameof(actual.WallPaint));
+        Check(expected.TileColor, (byte)actual.BlockPaint, nameof(actual.BlockPaint));
+        Check(expected.WallColor, (byte)actual.WallPaint, nameof(actual.WallPaint));
         Check(expected.LiquidType, actual.LiquidType, nameof(actual.LiquidType));
         Check(expected.LiquidAmount, actual.LiquidAmount, nameof(actual.LiquidAmount));
         Check(expected.WireRed, actual.WireRed, nameof(actual.WireRed));
