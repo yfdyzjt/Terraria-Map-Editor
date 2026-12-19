@@ -16,6 +16,7 @@
     <!-- TEMPORARY: compile the original b145edd0 reader only into the parity test executable. -->
     <Compile Include="../TEdit.Terraria/WorldConfiguration.cs" Link="Legacy/WorldConfiguration.cs" />
     <Compile Include="../TEdit.Terraria/TerrariaDataStore.cs" Link="Legacy/TerrariaDataStore.cs" />
+    <Compile Include="../TEdit.Terraria/TileType.cs" Link="Legacy/TileType.cs" />
     <Compile Include="../TEdit.Terraria/BestiaryConfiguration.cs" Link="Legacy/BestiaryConfiguration.cs" />
     <Compile Include="../TEdit.Terraria/Loaders/TileDataLoader.cs" Link="Legacy/Loaders/TileDataLoader.cs" />
     <Compile Include="../TEdit.Terraria/Objects/TileProperty.cs" Link="Legacy/Objects/TileProperty.cs" />

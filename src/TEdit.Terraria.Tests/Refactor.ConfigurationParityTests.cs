@@ -300,11 +300,11 @@ public class ConfigurationParityTests
             platforms.Select(f => (f.UV.Y / 18, f.Name, f.Color)), "Platforms");
         var frames = from tile in c.Tiles from f in c.GetFrames((ushort)tile.Id) select (tile, f);
         Same(Old.ChestProperties.Select(x => (x.ChestId, x.TileType, x.Name, x.UV, x.Size)),
-            frames.Where(x => TileTypes.IsChest(x.tile.Id)).Select((x, i) => (i, (ushort)x.tile.Id,
+            frames.Where(x => x.tile.IsChest).Select((x, i) => (i, (ushort)x.tile.Id,
                 x.f.Variety == null ? x.f.Name : x.tile.Name == "Dresser" ? $"{x.f.Variety} Dresser" : $"{x.f.Name} {x.f.Variety}",
                 x.f.UV, x.f.Size)), "Chests");
         Same(Old.SignProperties.Select(x => (x.SignId, x.TileType, x.Name, x.UV)),
-            frames.Where(x => TileTypes.IsSign(x.tile.Id)).Select((x, i) => (i, (ushort)x.tile.Id,
+            frames.Where(x => x.tile.IsSign).Select((x, i) => (i, (ushort)x.tile.Id,
                 $"{x.tile.Name} {x.f.Variety} {x.f.Anchor}", x.f.UV)), "Signs");
     }
 

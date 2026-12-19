@@ -405,6 +405,7 @@
   },
   {
     "id": 10,
+    "stopsWallsFloodFill": true,
     "isFramed": true,
     "isSolid": true,
     "canBlend": true,
@@ -627,6 +628,7 @@
   },
   {
     "id": 11,
+    "stopsWallsFloodFill": true,
     "isFramed": true,
     "textureGrid": [16, 16],
     "frameGap": [2, 2],
@@ -3082,6 +3084,7 @@
   },
   {
     "id": 21,
+    "isChest": true,
     "isFramed": true,
     "textureGrid": [16, 16],
     "frameGap": [2, 2],
@@ -4174,6 +4177,7 @@
   },
   {
     "id": 55,
+    "isSign": true,
     "isFramed": true,
     "textureGrid": [16, 16],
     "frameGap": [2, 2],
@@ -4803,6 +4807,7 @@
   },
   {
     "id": 85,
+    "isSign": true,
     "isFramed": true,
     "textureGrid": [16, 16],
     "frameGap": [2, 2],
@@ -4921,6 +4926,7 @@
   },
   {
     "id": 88,
+    "isChest": true,
     "isFramed": true,
     "isSolidTop": true,
     "textureGrid": [16, 16],
@@ -6627,6 +6633,7 @@
   },
   {
     "id": 128,
+    "isTileEntity": true,
     "isFramed": true,
     "textureGrid": [16, 16],
     "frameGap": [2, 2],
@@ -9848,6 +9855,7 @@
   },
   {
     "id": 269,
+    "isTileEntity": true,
     "isFramed": true,
     "textureGrid": [16, 16],
     "frameGap": [2, 2],
@@ -10755,6 +10763,7 @@
   },
   {
     "id": 334,
+    "isTileEntity": true,
     "isFramed": true,
     "textureGrid": [16, 16],
     "frameGap": [2, 2],
@@ -11405,6 +11414,7 @@
   },
   {
     "id": 378,
+    "isTileEntity": true,
     "isFramed": true,
     "textureGrid": [16, 16],
     "frameGap": [2, 2],
@@ -11534,6 +11544,7 @@
   },
   {
     "id": 386,
+    "stopsWallsFloodFill": true,
     "isFramed": true,
     "textureGrid": [16, 16],
     "frameGap": [2, 2],
@@ -11548,6 +11559,7 @@
   },
   {
     "id": 387,
+    "stopsWallsFloodFill": true,
     "isFramed": true,
     "isSolid": true,
     "canBlend": true,
@@ -11563,6 +11575,7 @@
   },
   {
     "id": 388,
+    "stopsWallsFloodFill": true,
     "isFramed": true,
     "isSolid": true,
     "canBlend": true,
@@ -11579,6 +11592,7 @@
   },
   {
     "id": 389,
+    "stopsWallsFloodFill": true,
     "isFramed": true,
     "textureGrid": [16, 18],
     "frameGap": [2, 2],
@@ -11669,6 +11683,7 @@
   },
   {
     "id": 395,
+    "isTileEntity": true,
     "isFramed": true,
     "textureGrid": [16, 16],
     "frameGap": [2, 2],
@@ -12049,6 +12064,7 @@
   },
   {
     "id": 423,
+    "isTileEntity": true,
     "isFramed": true,
     "textureGrid": [16, 16],
     "frameGap": [2, 2],
@@ -12090,6 +12106,7 @@
   },
   {
     "id": 425,
+    "isSign": true,
     "isFramed": true,
     "textureGrid": [16, 16],
     "frameGap": [2, 2],
@@ -12689,6 +12706,7 @@
   },
   {
     "id": 441,
+    "isChest": true,
     "isFramed": true,
     "textureGrid": [16, 16],
     "frameGap": [2, 2],
@@ -13089,6 +13107,7 @@
   },
   {
     "id": 467,
+    "isChest": true,
     "isFramed": true,
     "textureGrid": [16, 16],
     "frameGap": [2, 2],
@@ -13141,6 +13160,7 @@
   },
   {
     "id": 468,
+    "isChest": true,
     "isFramed": true,
     "textureGrid": [16, 16],
     "frameGap": [2, 2],
@@ -13238,6 +13258,7 @@
   },
   {
     "id": 470,
+    "isTileEntity": true,
     "isFramed": true,
     "textureGrid": [16, 16],
     "frameGap": [2, 2],
@@ -13258,6 +13279,7 @@
   },
   {
     "id": 471,
+    "isTileEntity": true,
     "isFramed": true,
     "textureGrid": [16, 16],
     "frameGap": [2, 2],
@@ -13305,6 +13327,7 @@
   },
   {
     "id": 475,
+    "isTileEntity": true,
     "isFramed": true,
     "textureGrid": [16, 16],
     "frameGap": [2, 2],
@@ -14277,6 +14300,7 @@
   },
   {
     "id": 520,
+    "isTileEntity": true,
     "isFramed": true,
     "textureGrid": [16, 16],
     "frameGap": [2, 2],
@@ -15179,6 +15203,7 @@
   },
   {
     "id": 573,
+    "isSign": true,
     "isFramed": true,
     "textureGrid": [16, 16],
     "frameGap": [2, 2],
@@ -16179,6 +16204,7 @@
   },
   {
     "id": 597,
+    "isTileEntity": true,
     "isFramed": true,
     "isLight": true,
     "textureGrid": [16, 16],
@@ -18241,6 +18267,7 @@
   },
   {
     "id": 698,
+    "isTileEntity": true,
     "isFramed": true,
     "textureGrid": [16, 16],
     "frameGap": [2, 2],
@@ -18654,6 +18681,7 @@
   },
   {
     "id": 723,
+    "isTileEntity": true,
     "isFramed": true,
     "textureGrid": [16, 16],
     "frameGap": [2, 2],
@@ -18671,6 +18699,7 @@
   },
   {
     "id": 724,
+    "isTileEntity": true,
     "isFramed": true,
     "textureGrid": [16, 16],
     "frameGap": [2, 2],

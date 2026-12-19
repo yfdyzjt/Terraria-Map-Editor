@@ -45,6 +45,10 @@ public sealed record TileInfo : ContentDefinition
     public bool IsFramed { get; }
     public bool IsGrass { get; }
     public bool IsPlatform { get; }
+    public bool IsChest { get; }
+    public bool IsSign { get; }
+    public bool IsTileEntity { get; }
+    public bool StopsWallsFloodFill { get; }
     public bool IsCactus { get; }
     public bool IsStone { get; }
     public bool CanBlend { get; }
@@ -108,6 +112,10 @@ public sealed record TileInfo : ContentDefinition
         IsFramed = source.IsFramed;
         IsGrass = source.IsGrass;
         IsPlatform = source.IsPlatform;
+        IsChest = source.IsChest;
+        IsSign = source.IsSign;
+        IsTileEntity = source.IsTileEntity;
+        StopsWallsFloodFill = source.StopsWallsFloodFill;
         IsCactus = source.IsCactus;
         IsStone = source.IsStone;
         CanBlend = source.CanBlend;
