@@ -1,4 +1,3 @@
-#nullable enable
 using System;
 using System.Collections.Generic;
 using System.IO;
@@ -13,15 +12,17 @@ using TEdit.Terraria.Objects;
 
 namespace TEdit.Terraria;
 
-// TerrariaDataStore.LoadAll and its population routines, without the UI collections
-// or process-wide Instance. Only the read-only snapshots escape Configuration.
 internal sealed class ConfigurationData
 {
     public List<TileData> Tiles { get; } = [];
     public List<WallProperty> Walls { get; } = [];
     public List<ItemProperty> Items { get; } = [];
     public List<PaintProperty> Paints { get; } = [];
+
+    // Prefix data for key resolution during localization
     public List<PrefixData> Prefixes { get; private set; } = [];
+
+    // Indexed lookups
     public Dictionary<int, ItemProperty> ItemById { get; } = new();
     public Dictionary<int, NpcData> NpcById { get; } = new();
     public Dictionary<string, TEditColor> GlobalColors { get; } = new();
@@ -50,11 +51,14 @@ internal sealed class ConfigurationData
     public DataModel.MorphConfiguration DestructiveMorphs { get; private set; } = null!;
     public DataModel.BackgroundStyleConfiguration BackgroundStyles { get; private set; } = null!;
 
+    /// <summary>
+    /// Initialize the data store from embedded resources or a filesystem data path.
+    /// </summary>
     public ConfigurationData() => LoadAll(null);
 
     private void LoadAll(string? dataPath)
     {
-        // Load tiles directly to TileData
+        // Load tiles directly to TileProperty
         try
         {
             var tiles = JsonDataLoader.LoadListFromResource<TileData>("tiles.json", dataPath);
@@ -287,8 +291,6 @@ internal sealed class ConfigurationData
     }
 }
 
-// Wire fields from Objects/TileProperty.cs. UV conversion lives on TileInfo,
-// not on a static reference to WorldConfiguration.
 /// <summary>
 /// Axis for texture UV wrapping when tile variants exceed texture dimensions.
 /// </summary>

@@ -1,4 +1,3 @@
-#nullable enable
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -17,7 +16,17 @@ public abstract record ContentDefinition(int Id, string? Key, string Name)
 }
 
 public sealed record ContentInfo(ContentKind Kind, int Id, string? Key, string LocalizedName);
+
+/// <summary>
+/// Biome variant for tiles that automatically adapt appearance based on biome.
+/// Used for preview rendering with biome dropdown selection.
+/// </summary>
 public sealed record BiomeVariantInfo(string Name, Vector2Short UvOffset);
+
+/// <summary>
+/// Configuration for texture UV wrapping when tile variants exceed texture dimensions.
+/// The WrapThreshold is computed at runtime from actual texture dimensions.
+/// </summary>
 public sealed record TextureWrapInfo(TextureWrapAxis Axis, short OffsetIncrement, short? ConditionalV, int WrapThreshold);
 
 public sealed partial record TileInfo : ContentDefinition
@@ -43,14 +52,44 @@ public sealed partial record TileInfo : ContentDefinition
     public string? FrameNameSuffix { get; }
     public TextureWrapInfo? TextureWrap { get; }
     public byte LargeFrameType { get; }
+
+    /// <summary>
+    /// Activates code-driven tree rendering pipeline for tree-type tiles.
+    /// When set, the preview system uses tree-specific texture assembly (tops, branches, trunks)
+    /// instead of standard frame-based preview.
+    /// </summary>
     public TreeMode TreeMode { get; internal init; }
+
+    /// <summary>
+    /// Biome variants for tiles that automatically adapt based on biome (e.g., palm trees).
+    /// When present, enables biome dropdown in sprite picker for preview selection.
+    /// </summary>
     public IReadOnlyList<BiomeVariantInfo>? BiomeVariants { get; }
+
+    /// <summary>
+    /// Half-width and half-height (in tiles) of the buff detection zone centered on this tile.
+    /// Null if the tile does not grant a passive buff.
+    /// </summary>
     public Vector2Short? BuffRadius { get; }
+
+    /// <summary>
+    /// Display name of the buff granted by this tile (e.g., "Cozy Fire", "Heart Lamp").
+    /// </summary>
     public string? BuffName { get; }
+
+    /// <summary>
+    /// RGBA overlay color used to render the buff radius visualisation.
+    /// </summary>
     public TEditColor? BuffColor { get; }
+
+    // Add air brick first
     public static TileInfo Air { get; } = new(new TileData { Id = -1, Name = "Air", Color = TEditColor.Transparent });
     public bool HasSlopes => IsSolid || SaveSlope;
+
+    /// <summary>Mod name prefix (before ':') or empty for vanilla tiles.</summary>
     public string ModName => Name.Contains(':') ? Name[..Name.IndexOf(':')] : string.Empty;
+
+    /// <summary>Short display name (after ':') or full Name for vanilla tiles.</summary>
     public string ShortName => Name.Contains(':') ? Name[(Name.IndexOf(':') + 1)..] : Name;
 
     internal TileInfo(TileData source) : base(source.Id, source.Key, source.Name)
@@ -89,7 +128,11 @@ public sealed record WallInfo : ContentDefinition
     public TEditColor Color { get; }
     public byte LargeFrameType { get; }
     public int BlendType { get; }
+
+    /// <summary>Mod name prefix (before ':') or empty for vanilla walls.</summary>
     public string ModName => Name.Contains(':') ? Name[..Name.IndexOf(':')] : string.Empty;
+
+    /// <summary>Short display name (after ':') or full Name for vanilla walls.</summary>
     public string ShortName => Name.Contains(':') ? Name[(Name.IndexOf(':') + 1)..] : Name;
 
     internal WallInfo(WallProperty source) : base(source.Id, source.Key, source.Name)
@@ -104,17 +147,26 @@ public sealed record ItemInfo : ContentDefinition
 {
     public float Scale { get; }
     public int MaxStackSize { get; }
+
+    // Category flags
     public bool IsFood { get; }
     public bool IsKite { get; }
     public bool IsCritter { get; }
     public bool IsAccessory { get; }
     public bool IsRackable { get; }
     public bool IsMount { get; }
+
+    // Armor slot indexes (null = not an armor piece)
     public int? Head { get; }
     public int? Body { get; }
     public int? Legs { get; }
+
+    // Head armor hair visibility flags (from ArmorIDs.Head.Sets)
+    // null = not a head item. When both are false/null, helmet fully covers hair.
     public bool? DrawFullHair { get; }
     public bool? DrawHatHair { get; }
+
+    // Accessory slot indexes (null = not this accessory type)
     public int? WingSlot { get; }
     public int? BackSlot { get; }
     public int? BalloonSlot { get; }
@@ -126,12 +178,25 @@ public sealed record ItemInfo : ContentDefinition
     public int? HandOnSlot { get; }
     public int? HandOffSlot { get; }
     public int? FrontSlot { get; }
+
+    // Tile/wall placement: which tile or wall this item places (null = none)
     public int? CreateTile { get; }
     public int? CreateWall { get; }
+
+    // Texture alias: when set, use Item_{TextureId}.xnb instead of Item_{Id}.xnb
+    // From ItemID.Sets.TextureCopyLoad — trapped chests, etc.
     public int? TextureId { get; }
+
+    // Kill tally index (0 = none)
     public int Tally { get; }
+
+    // Item rarity name (Master, Expert, Quest, Gray, White, Blue, Green, etc.)
     public string Rarity { get; }
+
+    // Resolved rarity color (set after data load from GlobalColors)
     public TEditColor RarityColor { get; }
+
+    // Legacy properties (for compatibility)
     public Vector2Short UV { get; }
     public Vector2Short Size { get; }
     public TEditColor Color => TEditColor.Transparent;
@@ -175,9 +240,26 @@ public sealed record ItemInfo : ContentDefinition
 
 public sealed record NpcInfo : ContentDefinition
 {
+    /// <summary>
+    /// Source rectangle for the first frame of the NPC sprite sheet.
+    /// Format: [x, y, width, height]. If not specified, uses full texture.
+    /// </summary>
     public RectangleInt32 SourceRect { get; }
+
+    /// <summary>
+    /// Vertical tile offset for positioning. Positive moves down, negative moves up.
+    /// </summary>
     public int TileOffsetY { get; }
+
+    /// <summary>
+    /// Ordered list of variant display names (index matches TownNpcVariationIndex).
+    /// Null if the NPC has no variants.
+    /// </summary>
     public IReadOnlyList<string>? Variants { get; }
+
+    /// <summary>
+    /// Whether this NPC supports shimmer transformation.
+    /// </summary>
     public bool CanShimmer { get; }
 
     internal NpcInfo(NpcData source) : base(source.Id, source.Key, source.Name)

@@ -12,12 +12,9 @@
   </ItemGroup>
   <ItemGroup Condition="'$(TEditRefactor)' == 'true'">
     <Compile Include="**/Refactor.*.cs" Exclude="$(DefaultItemExcludes);$(DefaultExcludesInProjectFolder)" />
-    <!-- Preserve existing save enums and the embedded JSON wire models. -->
     <Compile Include="LiquidType.cs;BrickStyle.cs;GlobalUsing.cs" />
     <Compile Include="TileType.cs;Objects/SecretSeedProperty.cs" />
-    <!-- Shared readers: checked against WorldConfiguration by ConfigurationParityTests. -->
     <Compile Include="Loaders/JsonDataLoader.cs;Loaders/LocalizationLoader.cs" />
-    <!-- Preserve the host label keys and the existing bundled/user sprite JSON format. -->
     <Compile Include="LocalizationUiLabels.cs;TModLoader/ModTileConfigStore.cs" />
     <Compile Include="DataModel/SaveVersionManager.cs;DataModel/SaveVersionData.cs;DataModel/LocalizationData.cs;DataModel/NpcData.cs;DataModel/PrefixData.cs" />
     <Compile Include="DataModel/MorphConfiguration.cs;DataModel/MorphBiomeData.cs;DataModel/MorphGroup.cs;DataModel/MorphMode.cs" />

@@ -1,4 +1,3 @@
-#nullable enable
 using System.Collections.Generic;
 using System.Linq;
 using TEdit.Terraria.DataModel;
@@ -16,6 +15,9 @@ public sealed partial class Configuration
 
 public sealed class MorphSettingsInfo
 {
+    /// <summary>
+    /// Column width for moss plant sprites (tile 184). Each moss type occupies one 22px column.
+    /// </summary>
     public const short MossPlantColumnWidth = MorphConfiguration.MossPlantColumnWidth;
     public IReadOnlyDictionary<string, MorphBiomeInfo> Biomes { get; }
     public IReadOnlyDictionary<string, int> MossTypes { get; }
@@ -31,6 +33,11 @@ public sealed class MorphSettingsInfo
     }
 
     public bool IsMoss(ushort type) => _source.IsMoss(type);
+
+    /// <summary>
+    /// Get the sprite column index (0-based) for a moss tile type.
+    /// Returns -1 if the type is not a known moss.
+    /// </summary>
     public int GetMossColumnIndex(int mossTileId) => _source.GetMossColumnIndex(mossTileId);
 }
 
@@ -58,6 +65,11 @@ public sealed class MorphIdInfo
     public MorphIdLevelsInfo? Gravity { get; }
     public IReadOnlySet<ushort> SourceIds { get; }
     public IReadOnlyList<MorphSpriteUvOffsetInfo> SpriteOffsets { get; }
+
+    /// <summary>
+    /// When set, this MorphId replaces a multi-tile sprite with a different tile type.
+    /// Populated by ExpandGroups() — not serialized in JSON.
+    /// </summary>
     public MorphSpriteReplacementInfo? SpriteReplacement { get; }
 
     internal MorphIdInfo(MorphId source)
@@ -125,6 +137,11 @@ public sealed class MorphIdLevelsInfo
     }
 }
 
+/// <summary>
+/// Flags a MorphId as a cross-tile-ID multi-tile sprite replacement.
+/// At morph time, source and target SpriteItems are resolved from WorldConfiguration.Sprites2.
+/// Populated by MorphConfiguration.ExpandGroups() — not serialized.
+/// </summary>
 public sealed class MorphSpriteReplacementInfo
 {
     public ushort TargetTileId { get; }

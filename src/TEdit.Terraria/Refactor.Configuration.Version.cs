@@ -1,4 +1,3 @@
-#nullable enable
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -28,7 +27,7 @@ public sealed partial class Configuration
         return new VersionProfile(manager.GetDataForGameVersion(key), version, key);
     }
 
-    // The editor defaults and its padded settings table are separate from the save format limits.
+    // Baseline fallbacks ONLY (used if config files are missing/broken).
     public const int DefaultMaxChests = 8000;
     public const int DefaultMaxSigns = 32767;
     public const byte DefaultMaxMoons = 9;
@@ -37,7 +36,11 @@ public sealed partial class Configuration
     {
         get
         {
+            // Rebuild to match TileCount and avoid out-of-range.
             var arr = new bool[Version.TileCount + 1];
+
+            // TileProperties must already be loaded from settings.xml for this to be useful.
+            // Clamp to what we actually have.
             var limit = Math.Min(Version.TileCount, Tiles.Count - 1);
             for (int i = 0; i <= limit; i++)
                 arr[i] = Tiles[i].IsFramed;
@@ -49,11 +52,14 @@ public sealed partial class Configuration
 public sealed class VersionProfile
 {
     public string GameVersion { get; }
-    /// <summary>Original saveVersions entry, including its optional v prefix, before alias resolution.</summary>
     public string ConfigGameVersion { get; }
+
+    // Tracks what we actually applied (handy for UI / warnings).
     public uint WorldVersion { get; }
     public uint ConfigVersion { get; }
     public bool IsExactMatch => WorldVersion == ConfigVersion;
+
+    // Version-dependent limits
     public int TileCount { get; }
     public int WallCount { get; }
     public int NpcCount { get; }

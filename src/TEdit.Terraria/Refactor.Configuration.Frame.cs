@@ -1,4 +1,3 @@
-#nullable enable
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -16,12 +15,34 @@ public sealed record FrameInfo
     public TEditColor Color { get; init; }
     public int Id { get; init; }
     public Vector2Short UV { get; init; }
-    public Vector2Short Size { get; init; }
+    public Vector2Short Size { get; init; }  // Default to (0,0) so tile's FrameSize is used when not specified
     public string Name { get; init; } = "Default";
+
+    /// <summary>
+    /// Custom source rectangle [x, y, width, height] within the texture.
+    /// When set, preview reads from this region instead of UV-based grid calculation.
+    /// </summary>
     public IReadOnlyList<int>? SourceRect { get; init; }
+
+    /// <summary>
+    /// Pixel offset [x, y] for preview positioning relative to the tile anchor.
+    /// </summary>
     public IReadOnlyList<short>? OffsetPx { get; init; }
+
+    /// <summary>
+    /// Half-width and half-height (in tiles) of the buff detection zone for this specific frame.
+    /// Overrides tile-level BuffRadius when present.
+    /// </summary>
     public Vector2Short? BuffRadius { get; init; }
+
+    /// <summary>
+    /// Display name of the buff granted by this frame variant.
+    /// </summary>
     public string? BuffName { get; init; }
+
+    /// <summary>
+    /// RGBA overlay color used to render the buff radius visualisation.
+    /// </summary>
     public TEditColor? BuffColor { get; init; }
 
     public FrameInfo() { }
@@ -44,6 +65,10 @@ public sealed record FrameInfo
     }
 }
 
+/// <summary>
+/// Per-tile frame override matching TileProperty shape.
+/// Stores user-configured frame data for mod tiles.
+/// </summary>
 public sealed record SpriteOverride
 {
     public Vector2Short TextureGrid { get; init; } = new(16, 16);
@@ -62,6 +87,11 @@ public sealed partial class Configuration
     {
         var tile = GetTile(tileId);
         if (tile?.Frames == null) return null;
+
+        // Compare in world UV space — SpriteItem.UV values from tiles.json
+        // are world UVs, and the incoming uv from tile data is also world UV.
+        // Converting to render UV here would break wrapped sprites where
+        // V > WrapThreshold (e.g., tile 93 lamps).
         foreach (var frame in tile.Frames)
         {
             var bounds = tile.Bounds(frame);
@@ -132,7 +162,6 @@ public sealed partial record TileInfo
                 frame.UV.Y + (TextureGrid.Y + FrameGap.Y) * size.Y);
     }
 
-    // Copied from TileProperty; use this definition rather than a global tile table.
     public int GetFrameSizeIndex(short v)
     {
         if (FrameSize == null || FrameSize.Count <= 1)

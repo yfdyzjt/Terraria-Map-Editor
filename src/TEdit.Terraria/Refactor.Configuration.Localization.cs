@@ -1,4 +1,3 @@
-#nullable enable
 using System;
 using System.Collections.Concurrent;
 using System.Collections.Generic;
@@ -29,21 +28,25 @@ public sealed partial class Configuration
         return string.IsNullOrEmpty(name) ? value.Key ?? value.Name : name;
     }
 
+    // Apply bestiary NPC names
     public string? GetLocalizedBestiaryName(string bestiaryId, string? locale = null) =>
         Bestiary.NpcData.TryGetValue(bestiaryId, out var entry)
             ? Names(locale).Localization?.Npcs.GetValueOrDefault(bestiaryId) ?? entry.Name : null;
 
+    /// <summary>Gets the localized frame-anchor name (e.g. "左") from localization data.</summary>
     public string GetLocalizedAnchor(FrameAnchor anchor) => Names(Locale).GetLocalizedAnchor(anchor);
+
+    /// <summary>Resolves a supplemental sprite-style / biome-variant label from localization data, falling back to the key.</summary>
     public string GetLocalizedSpriteStyle(string name, string? locale = null) => Names(locale).GetLocalizedSpriteStyle(name);
 
     public string? GetLocalizedFrameName(ushort tileId, short u, short v, string? locale = null) =>
         GetFrame(tileId, u, v) is { } frame ? GetLocalizedFrameName(GetTile(tileId)!, frame, locale) : null;
 
+    /// <summary>Gets the localized display name for a tile frame style.</summary>
     public string GetLocalizedFrameName(TileInfo tile, FrameInfo frame, string? locale = null) =>
         Names(locale).GetLocalizedFrameName(tile, frame, LocalizedName(tile, locale ?? Locale));
 }
 
-// Apply the original TerrariaDataStore translations to private name slots, never to the shared definitions.
 internal sealed class ConfigurationNames
 {
     private sealed class Entry(ContentDefinition value)
@@ -51,6 +54,8 @@ internal sealed class ConfigurationNames
         public int Id => value.Id;
         public string Name => value.Name;
         public string? Key => value.Key;
+
+        /// <summary>Localized display name; falls back to <see cref="Name"/>.</summary>
         public string LocalizedName { get; set; } = value.Name;
     }
 
@@ -61,6 +66,8 @@ internal sealed class ConfigurationNames
     private readonly Dictionary<int, Entry> ItemById;
     private readonly Dictionary<int, Entry> NpcById;
     private readonly Dictionary<int, Entry> PaintById;
+
+    // Localization
     public LocalizationData? Localization { get; }
 
     public ConfigurationNames(Configuration source, ConfigurationData store, string locale)

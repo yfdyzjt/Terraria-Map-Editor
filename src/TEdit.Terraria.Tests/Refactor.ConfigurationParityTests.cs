@@ -20,11 +20,8 @@ public class ConfigurationParityTests
         return Configuration.Default.WithLocale(locale);
     }
 
-    // Walk each legacy field (including JsonIgnore properties) and every nested entry.
-    // ReactiveObject infrastructure is inherited, not part of the JSON model.
     private static void Same(object? expected, object? actual, string path)
     {
-        // The old tile enums live in Objects; the new ones live in the root namespace.
         if (expected is Enum left && actual is Enum right)
         {
             Same(left.ToString(), right.ToString(), path + ".Name");
@@ -62,7 +59,6 @@ public class ConfigurationParityTests
         }
         foreach (var property in expected.GetType().GetProperties(BindingFlags.Public | BindingFlags.Instance | BindingFlags.DeclaredOnly))
         {
-            // Translations are checked for all locales below; background indexes derive from the lists.
             if (property.Name == "LocalizedName" || expected is BackgroundStyleConfiguration && property.Name.EndsWith("ById")) continue;
             var target = actual.GetType().GetProperty(property.Name)
                 ?? throw new InvalidOperationException($"{path}: missing {property.Name}");
@@ -166,7 +162,6 @@ public class ConfigurationParityTests
             var current = c.WithVersion(version);
             Check(manager.GetData(version), current.Version);
             Same(Old.ActiveWorldVersion, current.Version.WorldVersion, "ActiveWorldVersion");
-            // Old.ActiveConfigVersion reports the clamped request, not the row selected by GetData.
             Same(Old.ActiveConfigVersion, Math.Min(current.Version.WorldVersion, c.LatestSupportedVersion), "ActiveConfigVersion");
             Same((int)Old.TileCount, current.Version.TileCount, "TileCount");
             Same((int)Old.WallCount, current.Version.WallCount, "WallCount");

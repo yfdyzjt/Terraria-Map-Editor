@@ -1,4 +1,3 @@
-#nullable enable
 using System.Collections.Generic;
 using System.Linq;
 using TEdit.Terraria.DataModel;
@@ -7,12 +6,15 @@ namespace TEdit.Terraria;
 
 public sealed partial class Configuration
 {
+    // Build BestiaryConfiguration from store data
     public BestiaryInfo Bestiary { get; } = new(Data.Bestiary);
 }
 
 public sealed class BestiaryInfo
 {
     public IReadOnlyList<BestiaryNpcInfo> Entries { get; }
+
+    // Bestiary-derived lookups
     public IReadOnlyDictionary<int, BestiaryNpcInfo> NpcById { get; }
     public IReadOnlyDictionary<string, BestiaryNpcInfo> NpcData { get; }
     public IReadOnlyList<string> TalkedIds { get; }

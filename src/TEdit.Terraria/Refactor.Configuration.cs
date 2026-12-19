@@ -1,4 +1,3 @@
-#nullable enable
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -19,8 +18,11 @@ public sealed partial class Configuration
 
     private Configuration()
     {
+        // Load data from TerrariaDataStore with locale from explicit parameter or current UI culture
         Locale = LocalizationLoader.GetLocaleFromCurrentCulture();
         Versions = Snapshot(Data.VersionManager.GameVersionToSaveVersion.Keys.Select(ResolveGameVersion));
+
+        // Apply MAX config version at startup
         Version = ResolveVersion(LatestSupportedVersion);
 
         Tiles = Snapshot(Data.Tiles.Select(x => new TileInfo(x)));
@@ -46,7 +48,10 @@ public sealed partial class Configuration
         }
     }
 
-    /// <summary>Bind a version without changing the shared vanilla definitions.</summary>
+    /// <summary>
+    /// Update limits for a specific WORLD version, clamping to the max config version if needed.
+    /// Call this when a world is being loaded (optional).
+    /// </summary>
     public Configuration WithVersion(uint worldVersion)
     {
         var result = (Configuration)MemberwiseClone();

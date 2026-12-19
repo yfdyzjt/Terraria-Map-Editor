@@ -1,4 +1,3 @@
-#nullable enable
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -28,19 +27,47 @@ public sealed partial class Configuration
 
 public sealed record SecretSeedInfo(string Id, string Code);
 public sealed record AnglerQuestInfo(int QuestId, int ItemId);
+
+/// <summary>
+/// One entry of a Christmas tree decoration list. <see cref="Value"/> is the
+/// bit-field value packed into the tree tile's V coordinate, not an item ID.
+/// </summary>
 public sealed record XmasDecoInfo(int Value, int ItemId);
+
+/// <summary>
+/// Describes a background texture that is a sprite sheet (multiple frames in one image).
+/// Terraria stores some backgrounds as 2x2 grids or 1x3 vertical strips.
+/// </summary>
 public sealed record SpriteSheetTextureInfo(int Id, int Columns, int Rows);
 
+/// <summary>
+/// A single background style entry. All biome types use the same class
+/// with optional properties for biome-specific data.
+/// </summary>
 public sealed class BackgroundStyleInfo
 {
     public int Id { get; }
     public string Name { get; }
+
+    /// <summary>Localization resource key for the display name.</summary>
     public string? Key { get; }
+
+    /// <summary>Arguments for format-string keys (e.g. "Variant {0}").</summary>
     public IReadOnlyList<string>? Args { get; }
+
+    /// <summary>Primary texture indices.</summary>
     public IReadOnlyList<int>? Textures { get; }
+
+    /// <summary>Secondary textures (e.g., mountain layer for forest/snow).</summary>
     public IReadOnlyList<int>? SecondaryTextures { get; }
+
+    /// <summary>Cave underground background index offset.</summary>
     public int? UndergroundIndex { get; }
+
+    /// <summary>Hell bottom layer texture.</summary>
     public int? BottomTexture { get; }
+
+    // Desert biome variants
     public IReadOnlyList<int>? CorruptTextures { get; }
     public IReadOnlyList<int>? HallowTextures { get; }
     public IReadOnlyList<int>? CrimsonTextures { get; }
@@ -61,9 +88,14 @@ public sealed class BackgroundStyleInfo
     }
 }
 
+/// <summary>
+/// Root configuration for background style mappings from backgroundStyles.json.
+/// </summary>
 public sealed class BackgroundStylesInfo
 {
     public string Version { get; }
+
+    // Surface backgrounds
     public IReadOnlyList<BackgroundStyleInfo> TreeStyles { get; }
     public IReadOnlyList<BackgroundStyleInfo> ForestBackgrounds { get; }
     public IReadOnlyList<BackgroundStyleInfo> CorruptionBackgrounds { get; }
@@ -74,11 +106,18 @@ public sealed class BackgroundStylesInfo
     public IReadOnlyList<BackgroundStyleInfo> DesertBackgrounds { get; }
     public IReadOnlyList<BackgroundStyleInfo> OceanBackgrounds { get; }
     public IReadOnlyList<BackgroundStyleInfo> MushroomBackgrounds { get; }
+
+    // Underground backgrounds
     public IReadOnlyList<BackgroundStyleInfo> UnderworldBackgrounds { get; }
     public IReadOnlyList<BackgroundStyleInfo> CaveBackgrounds { get; }
     public IReadOnlyList<BackgroundStyleInfo> IceBackgrounds { get; }
     public IReadOnlyList<BackgroundStyleInfo> JungleUndergroundBackgrounds { get; }
     public IReadOnlyList<BackgroundStyleInfo> HellBackgrounds { get; }
+
+    /// <summary>
+    /// Background textures that are sprite sheets (multiple frames in one image).
+    /// Used to determine the correct source rectangle for rendering and previews.
+    /// </summary>
     public IReadOnlyList<SpriteSheetTextureInfo> SpriteSheetTextures { get; }
 
     internal BackgroundStylesInfo(BackgroundStyleConfiguration source)
