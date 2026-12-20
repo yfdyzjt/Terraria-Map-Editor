@@ -5,7 +5,7 @@ using New = Refactor::TEdit.Terraria;
 
 namespace TEdit.Terraria.Tests;
 
-internal static class TileEntityParityTests
+internal static class EntityParityTests
 {
     private static void Check<T>(T expected, T actual, string path)
     {
@@ -16,7 +16,7 @@ internal static class TileEntityParityTests
     internal static void AssertEqual(Chest expected, New.Chest actual, int style, ushort block)
     {
         string path = $"Chest[{expected.X},{expected.Y}]";
-        Check(New.TileEntityType.Chest, actual.Type, path + ".Type");
+        Check(New.EntityType.Chest, actual.Type, path + ".Type");
         Check(block, (ushort)actual.Block, path + ".Block");
         Check(new Vector2Int32(expected.X, expected.Y), actual.Position, path + ".Position");
         Check(expected.Name, actual.Name, path + ".Name");
@@ -33,7 +33,7 @@ internal static class TileEntityParityTests
     internal static void AssertEqual(Sign expected, New.Sign actual, ushort block)
     {
         string path = $"Sign[{expected.X},{expected.Y}]";
-        Check(New.TileEntityType.Sign, actual.Type, path + ".Type");
+        Check(New.EntityType.Sign, actual.Type, path + ".Type");
         Check(block, (ushort)actual.Block, path + ".Block");
         Check(new Vector2Int32(expected.X, expected.Y), actual.Position, path + ".Position");
         Check(expected.Name, actual.Name, path + ".Name");
@@ -43,17 +43,17 @@ internal static class TileEntityParityTests
     internal static void AssertEqual(PressurePlate expected, New.PressurePlate actual)
     {
         string path = $"PressurePlate[{expected.PosX},{expected.PosY}]";
-        Check(New.TileEntityType.PressurePlate, actual.Type, path + ".Type");
+        Check(New.EntityType.PressurePlate, actual.Type, path + ".Type");
         Check(New.TileType.WeightedPressurePlate, actual.Block, path + ".Block");
         Check(new Vector2Int32(expected.PosX, expected.PosY), actual.Position, path + ".Position");
     }
 
-    internal static void AssertEqual(TileEntity expected, New.TileEntity actual)
+    internal static void AssertEqual(TileEntity expected, New.Entity actual)
     {
-        string path = $"TileEntity[{expected.Id},{expected.PosX},{expected.PosY}]";
+        string path = $"Entity[{expected.Id},{expected.PosX},{expected.PosY}]";
         Check(expected.Id, actual.SaveId, path + ".SaveId");
         Check(new Vector2Int32(expected.PosX, expected.PosY), actual.Position, path + ".Position");
-        Check((New.TileEntityType)expected.Type, actual.Type, path + ".Type");
+        Check((New.EntityType)expected.Type, actual.Type, path + ".Type");
         Check((ushort)expected.TileType, (ushort)actual.Block, path + ".Block");
         var sensor = actual as New.LogicSensor;
         var doll = actual as New.DisplayDoll;

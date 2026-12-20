@@ -1,6 +1,6 @@
 namespace TEdit.Terraria;
 
-public enum TileEntityType : short
+public enum EntityType : short
 {
     Chest = -1,
     Sign = -2,

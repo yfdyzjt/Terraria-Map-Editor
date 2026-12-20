@@ -7,7 +7,7 @@ using TEdit.Geometry;
 namespace TEdit.Terraria;
 
 public sealed record HatRack(Vector2Int32 Position, int SaveId = default)
-    : TileEntity(TileEntityType.HatRack, Position, TileType.HatRack, SaveId)
+    : Entity(EntityType.HatRack, Position, TileType.HatRack, SaveId)
 {
     public ImmutableArray<Item> Items { get; init; } = HatSlots;
     public ImmutableArray<Item> Dyes { get; init; } = HatSlots;

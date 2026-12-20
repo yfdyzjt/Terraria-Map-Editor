@@ -7,7 +7,7 @@ using TEdit.Geometry;
 namespace TEdit.Terraria;
 
 public sealed record DisplayDoll(Vector2Int32 Position, int SaveId = default)
-    : TileEntity(TileEntityType.DisplayDoll, Position, TileType.DisplayDoll, SaveId)
+    : Entity(EntityType.DisplayDoll, Position, TileType.DisplayDoll, SaveId)
 {
     public ImmutableArray<Item> Items { get; init; } = DollSlots;
     public ImmutableArray<Item> Dyes { get; init; } = DollSlots;

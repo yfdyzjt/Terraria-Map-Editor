@@ -3,9 +3,9 @@ using TEdit.Geometry;
 
 namespace TEdit.Terraria;
 
-public abstract record TileEntity
+public abstract record Entity
 {
-    private protected TileEntity(TileEntityType type, Vector2Int32 position, TileType block, int saveId = default)
+    private protected Entity(EntityType type, Vector2Int32 position, TileType block, int saveId = default)
     {
         Type = type;
         Position = position;
@@ -14,12 +14,12 @@ public abstract record TileEntity
     }
 
     public int Id { get; init; }
-    public TileEntityType Type { get; }
+    public EntityType Type { get; }
     public Vector2Int32 Position { get; init; }
     public TileType Block { get; internal init; }
     public int SaveId { get; init; }
 
-    public static TileEntity? CreateForTile(in Tile tile, Vector2Int32 position, int saveId = default,
+    public static Entity? CreateForTile(in Tile tile, Vector2Int32 position, int saveId = default,
         Configuration? configuration = null)
     {
         if (!tile.Active) return null;
@@ -29,7 +29,7 @@ public abstract record TileEntity
         if (info is { IsChest: true }) return new Chest(position, Block: block);
         if (info is { IsSign: true }) return new Sign(position, Block: block);
         if (block == TileType.WeightedPressurePlate) return new PressurePlate(position);
-        if (info is not { IsTileEntity: true }) return null;
+        if (info is not { IsEntity: true }) return null;
 
         return block switch
         {
@@ -48,24 +48,24 @@ public abstract record TileEntity
         };
     }
 
-    public static TileEntity Load(BinaryReader r, uint version)
+    public static Entity Load(BinaryReader r, uint version)
     {
-        var type = (TileEntityType)r.ReadByte();
+        var type = (EntityType)r.ReadByte();
         int saveId = r.ReadInt32();
         var position = new Vector2Int32(r.ReadInt16(), r.ReadInt16());
         return type switch
         {
-            TileEntityType.TrainingDummy => TrainingDummy.LoadPayload(r, position, saveId), //it is a dummy
-            TileEntityType.ItemFrame => ItemFrame.LoadPayload(r, position, saveId), //it is a item frame
-            TileEntityType.LogicSensor => LogicSensor.LoadPayload(r, position, saveId), //it is a logic sensor
-            TileEntityType.DisplayDoll => DisplayDoll.LoadPayload(r, position, saveId, version), // display doll
-            TileEntityType.WeaponRack => WeaponRack.LoadPayload(r, position, saveId), // weapons rack
-            TileEntityType.HatRack => HatRack.LoadPayload(r, position, saveId), // hat rack
-            TileEntityType.FoodPlatter => FoodPlatter.LoadPayload(r, position, saveId), // food platter
-            TileEntityType.TeleportationPylon => TeleportationPylon.LoadPayload(r, position, saveId), // teleportation pylon
-            TileEntityType.DeadCellsDisplayJar => DeadCellsDisplayJar.LoadPayload(r, position, saveId),
-            TileEntityType.KiteAnchor => KiteAnchor.LoadPayload(r, position, saveId),
-            TileEntityType.CritterAnchor => CritterAnchor.LoadPayload(r, position, saveId),
+            EntityType.TrainingDummy => TrainingDummy.LoadPayload(r, position, saveId), //it is a dummy
+            EntityType.ItemFrame => ItemFrame.LoadPayload(r, position, saveId), //it is a item frame
+            EntityType.LogicSensor => LogicSensor.LoadPayload(r, position, saveId), //it is a logic sensor
+            EntityType.DisplayDoll => DisplayDoll.LoadPayload(r, position, saveId, version), // display doll
+            EntityType.WeaponRack => WeaponRack.LoadPayload(r, position, saveId), // weapons rack
+            EntityType.HatRack => HatRack.LoadPayload(r, position, saveId), // hat rack
+            EntityType.FoodPlatter => FoodPlatter.LoadPayload(r, position, saveId), // food platter
+            EntityType.TeleportationPylon => TeleportationPylon.LoadPayload(r, position, saveId), // teleportation pylon
+            EntityType.DeadCellsDisplayJar => DeadCellsDisplayJar.LoadPayload(r, position, saveId),
+            EntityType.KiteAnchor => KiteAnchor.LoadPayload(r, position, saveId),
+            EntityType.CritterAnchor => CritterAnchor.LoadPayload(r, position, saveId),
             _ => new Unknown(type, position, saveId)
         };
     }
@@ -81,8 +81,8 @@ public abstract record TileEntity
 
     private protected virtual void SavePayload(BinaryWriter bw, uint version) { }
 
-    private sealed record Unknown(TileEntityType Type, Vector2Int32 Position, int SaveId)
-        : TileEntity(Type, Position, default, SaveId);
+    private sealed record Unknown(EntityType Type, Vector2Int32 Position, int SaveId)
+        : Entity(Type, Position, default, SaveId);
 
     private protected static void SaveItem(BinaryWriter w, Item item)
     {

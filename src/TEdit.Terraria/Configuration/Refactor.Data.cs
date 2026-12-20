@@ -431,7 +431,8 @@ internal sealed class TileData
     public bool IsPlatform { get; set; }
     public bool IsChest { get; set; }
     public bool IsSign { get; set; }
-    public bool IsTileEntity { get; set; }
+    [JsonPropertyName("isTileEntity")]
+    public bool IsEntity { get; set; }
     public bool StopsWallsFloodFill { get; set; }
     public bool IsCactus { get; set; }
     public bool IsStone { get; set; }

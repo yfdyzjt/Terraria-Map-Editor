@@ -6,7 +6,7 @@ using TEdit.Geometry;
 namespace TEdit.Terraria;
 
 public sealed partial record Chest(Vector2Int32 Position, string Name = "", TileType Block = TileType.Containers)
-    : TileEntity(TileEntityType.Chest, Position, Block)
+    : Entity(EntityType.Chest, Position, Block)
 {
     public const int LegacyMaxItems = 40;
     public const int LegacyLimit = 1000;
