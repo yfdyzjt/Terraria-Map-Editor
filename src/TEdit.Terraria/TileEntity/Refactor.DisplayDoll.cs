@@ -2,28 +2,33 @@
 using System.Collections.Immutable;
 using System.IO;
 using System.Linq;
+using TEdit.Geometry;
 
 namespace TEdit.Terraria;
 
-public sealed partial record TileEntity
+public sealed record DisplayDoll(Vector2Int32 Position, int SaveId = default)
+    : TileEntity(TileEntityType.DisplayDoll, Position, TileType.DisplayDoll, SaveId)
 {
+    public ImmutableArray<Item> Items { get; init; } = DollSlots;
+    public ImmutableArray<Item> Dyes { get; init; } = DollSlots;
+
     private static readonly ImmutableArray<Item> DollSlots = [.. Enumerable.Repeat(Item.Empty, 9)];
     private static readonly ImmutableArray<Item> WeaponSlot = [Item.Empty];
 
     // display doll
-    public ImmutableArray<Item> Misc { get; init; } = EntityType == TileEntityType.DisplayDoll ? WeaponSlot : [];
+    public ImmutableArray<Item> Misc { get; init; } = WeaponSlot;
     public DisplayDollPoseType Pose { get; init; }
 
     public Item? WeaponDye => Dyes.Length > 8 ? Dyes[8] : null;
     public Item? Weapon => Misc.Length > 0 ? Misc[0] : null;
     public Item? Mount => Items.Length > 8 ? Items[8] : null;
 
-    private TileEntity LoadDisplayDoll(BinaryReader r, uint version)
+    internal static DisplayDoll LoadPayload(BinaryReader r, Vector2Int32 position, int saveId, uint version)
     {
         var itemSlots = (BitsByte)r.ReadByte();
         var dyeSlots = (BitsByte)r.ReadByte();
 
-        var pose = Pose;
+        var pose = default(DisplayDollPoseType);
         if (version >= 307)
             pose = (DisplayDollPoseType)r.ReadByte();
 
@@ -79,10 +84,10 @@ public sealed partial record TileEntity
         {
             items[8] = LoadSlot(r);
         }
-        return this with { Pose = pose, Items = [.. items], Dyes = [.. dyes], Misc = [.. misc] };
+        return new DisplayDoll(position, saveId) { Pose = pose, Items = [.. items], Dyes = [.. dyes], Misc = [.. misc] };
     }
 
-    private void SaveDisplayDoll(BinaryWriter w, uint gameVersion)
+    private protected override void SavePayload(BinaryWriter w, uint gameVersion) // display doll
     {
         var itemSlots = new BitsByte();
         var dyeSlots = new BitsByte();
@@ -128,9 +133,7 @@ public sealed partial record TileEntity
         {
             if (Items[i]?.IsValid ?? false)
             {
-                w.Write((short)Items[i].Type);
-                w.Write((byte)Items[i].Prefix);
-                w.Write((short)Items[i].Stack);
+                SaveItem(w, Items[i]);
             }
         }
 
@@ -139,9 +142,7 @@ public sealed partial record TileEntity
         {
             if (Dyes[i]?.IsValid ?? false)
             {
-                w.Write((short)Dyes[i].Type);
-                w.Write((byte)Dyes[i].Prefix);
-                w.Write((short)Dyes[i].Stack);
+                SaveItem(w, Dyes[i]);
             }
         }
 
@@ -152,9 +153,7 @@ public sealed partial record TileEntity
             {
                 if (Misc[i]?.IsValid ?? false)
                 {
-                    w.Write((short)Misc[i].Type);
-                    w.Write((byte)Misc[i].Prefix);
-                    w.Write((short)Misc[i].Stack);
+                    SaveItem(w, Misc[i]);
                 }
             }
         }

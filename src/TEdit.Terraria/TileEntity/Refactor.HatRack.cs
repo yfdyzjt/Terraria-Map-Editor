@@ -2,14 +2,19 @@
 using System.Collections.Immutable;
 using System.IO;
 using System.Linq;
+using TEdit.Geometry;
 
 namespace TEdit.Terraria;
 
-public sealed partial record TileEntity
+public sealed record HatRack(Vector2Int32 Position, int SaveId = default)
+    : TileEntity(TileEntityType.HatRack, Position, TileType.HatRack, SaveId)
 {
+    public ImmutableArray<Item> Items { get; init; } = HatSlots;
+    public ImmutableArray<Item> Dyes { get; init; } = HatSlots;
+
     private static readonly ImmutableArray<Item> HatSlots = [Item.Empty, Item.Empty];
 
-    private TileEntity LoadHatRack(BinaryReader r)
+    internal static HatRack LoadPayload(BinaryReader r, Vector2Int32 position, int saveId)
     {
         byte numSlots = 2;
         var slots = (BitsByte)r.ReadByte();
@@ -29,10 +34,10 @@ public sealed partial record TileEntity
                 dyes[i] = LoadSlot(r);
             }
         }
-        return this with { Items = [.. items], Dyes = [.. dyes] };
+        return new HatRack(position, saveId) { Items = [.. items], Dyes = [.. dyes] };
     }
 
-    private void SaveHatRack(BinaryWriter w)
+    private protected override void SavePayload(BinaryWriter w, uint gameVersion) // hat rack
     {
         byte numSlots = 2;
         var slots = new BitsByte();
@@ -51,18 +56,14 @@ public sealed partial record TileEntity
         {
             if (slots[i])
             {
-                w.Write((short)Items[i].Type);
-                w.Write((byte)Items[i].Prefix);
-                w.Write((short)Items[i].Stack);
+                SaveItem(w, Items[i]);
             }
         }
         for (int i = 0; i < numSlots; i++)
         {
             if (slots[i + 2])
             {
-                w.Write((short)Dyes[i].Type);
-                w.Write((byte)Dyes[i].Prefix);
-                w.Write((short)Dyes[i].Stack);
+                SaveItem(w, Dyes[i]);
             }
         }
     }

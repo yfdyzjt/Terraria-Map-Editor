@@ -1,17 +1,10 @@
 namespace TEdit.Terraria;
 
-public enum EntityType
+public enum TileEntityType : short
 {
-    Chest,
-    Sign,
-    TileEntity,
-    Npc,
-    PressurePlate,
-    Room
-}
-
-public enum TileEntityType : byte
-{
+    Chest = -1,
+    Sign = -2,
+    PressurePlate = -3,
     TrainingDummy = 0,
     ItemFrame = 1,
     LogicSensor = 2,

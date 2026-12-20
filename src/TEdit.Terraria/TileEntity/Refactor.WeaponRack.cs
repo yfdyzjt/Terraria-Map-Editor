@@ -1,0 +1,18 @@
+using System.IO;
+using TEdit.Geometry;
+
+namespace TEdit.Terraria;
+
+public sealed record WeaponRack(Vector2Int32 Position, int SaveId = default)
+    : TileEntity(TileEntityType.WeaponRack, Position, TileType.WeaponsRack2, SaveId)
+{
+    public Item SingleItem { get; init; } = Item.Empty;
+
+    internal static WeaponRack LoadPayload(BinaryReader r, Vector2Int32 position, int saveId) =>
+        new(position, saveId) { SingleItem = LoadItem(r) };
+
+    private protected override void SavePayload(BinaryWriter bw, uint version) // weapons rack
+    {
+        SaveItem(bw, SingleItem);
+    }
+}
