@@ -1,4 +1,3 @@
-using System.IO;
 using TEdit.Geometry;
 
 namespace TEdit.Terraria;
@@ -46,62 +45,5 @@ public abstract record Entity
             TileType.KiteAnchor => new KiteAnchor(position, saveId),
             _ => null,
         };
-    }
-
-    public static Entity Load(BinaryReader r, uint version)
-    {
-        var type = (EntityType)r.ReadByte();
-        int saveId = r.ReadInt32();
-        var position = new Vector2Int32(r.ReadInt16(), r.ReadInt16());
-        return type switch
-        {
-            EntityType.TrainingDummy => TrainingDummy.LoadPayload(r, position, saveId), //it is a dummy
-            EntityType.ItemFrame => ItemFrame.LoadPayload(r, position, saveId), //it is a item frame
-            EntityType.LogicSensor => LogicSensor.LoadPayload(r, position, saveId), //it is a logic sensor
-            EntityType.DisplayDoll => DisplayDoll.LoadPayload(r, position, saveId, version), // display doll
-            EntityType.WeaponRack => WeaponRack.LoadPayload(r, position, saveId), // weapons rack
-            EntityType.HatRack => HatRack.LoadPayload(r, position, saveId), // hat rack
-            EntityType.FoodPlatter => FoodPlatter.LoadPayload(r, position, saveId), // food platter
-            EntityType.TeleportationPylon => TeleportationPylon.LoadPayload(r, position, saveId), // teleportation pylon
-            EntityType.DeadCellsDisplayJar => DeadCellsDisplayJar.LoadPayload(r, position, saveId),
-            EntityType.KiteAnchor => KiteAnchor.LoadPayload(r, position, saveId),
-            EntityType.CritterAnchor => CritterAnchor.LoadPayload(r, position, saveId),
-            _ => new Unknown(type, position, saveId)
-        };
-    }
-
-    public virtual void Save(BinaryWriter bw, uint version)
-    {
-        bw.Write((byte)Type);
-        bw.Write(SaveId);
-        bw.Write((short)Position.X);
-        bw.Write((short)Position.Y);
-        SavePayload(bw, version);
-    }
-
-    private protected virtual void SavePayload(BinaryWriter bw, uint version) { }
-
-    private sealed record Unknown(EntityType Type, Vector2Int32 Position, int SaveId)
-        : Entity(Type, Position, default, SaveId);
-
-    private protected static void SaveItem(BinaryWriter w, Item item)
-    {
-        w.Write((short)item.Type);
-        w.Write((byte)item.Prefix);
-        w.Write((short)item.Stack);
-    }
-
-    private protected static Item LoadItem(BinaryReader r)
-    {
-        var type = (ItemType)r.ReadInt16();
-        var prefix = (PrefixType)r.ReadByte();
-        short stack = r.ReadInt16();
-        return new Item(type, stack, prefix);
-    }
-
-    private protected static Item LoadSlot(BinaryReader r)
-    {
-        var item = LoadItem(r);
-        return item.Stack == 0 && item.Type != ItemType.None ? Item.Empty : item;
     }
 }
