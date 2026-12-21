@@ -17,6 +17,9 @@
     <Compile Include="../TEdit.Terraria/WorldConfiguration.cs" Link="Legacy/WorldConfiguration.cs" />
     <Compile Include="../TEdit.Terraria/TerrariaDataStore.cs" Link="Legacy/TerrariaDataStore.cs" />
     <Compile Include="../TEdit.Terraria/Tile.cs" Link="Legacy/Tile.cs" />
+    <Compile Include="../TEdit.Terraria/NPC.cs" Link="Legacy/NPC.cs" />
+    <Compile Include="../TEdit.Terraria/Vector2FloatObservable.cs" Link="Legacy/Vector2FloatObservable.cs" />
+    <Compile Include="../TEdit.Terraria/Vector2Int32Observable.cs" Link="Legacy/Vector2Int32Observable.cs" />
     <Compile Include="../TEdit.Terraria/Chest.cs" Link="Legacy/Chest.cs" />
     <Compile Include="../TEdit.Terraria/Sign.cs" Link="Legacy/Sign.cs" />
     <Compile Include="../TEdit.Terraria/PressurePlate.cs" Link="Legacy/PressurePlate.cs" />
