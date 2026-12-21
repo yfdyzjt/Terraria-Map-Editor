@@ -30,6 +30,7 @@
     <Compile Include="../TEdit.Terraria/ITileData.cs" Link="Legacy/ITileData.cs" />
     <Compile Include="../TEdit.Terraria/TileType.cs" Link="Legacy/TileType.cs" />
     <Compile Include="../TEdit.Terraria/Bestiary.cs" Link="Legacy/Bestiary.cs" />
+    <Compile Include="../TEdit.Terraria/CreativePowers.cs" Link="Legacy/CreativePowers.cs" />
     <Compile Include="../TEdit.Terraria/BestiaryConfiguration.cs" Link="Legacy/BestiaryConfiguration.cs" />
     <Compile Include="../TEdit.Terraria/Loaders/TileDataLoader.cs" Link="Legacy/Loaders/TileDataLoader.cs" />
     <Compile Include="../TEdit.Terraria/Objects/WallProperty.cs" Link="Legacy/Objects/WallProperty.cs" />
