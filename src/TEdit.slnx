@@ -14,6 +14,8 @@
   <Project Path="TEdit.Mcp/TEdit.Mcp.csproj" />
   <Project Path="TEdit.Scripting/TEdit.Scripting.csproj" />
   <Project Path="TEdit.Editor/TEdit.Editor.csproj" />
+  <Project Path="TEdit.Refactor.Terraria/TEdit.Refactor.Terraria.csproj" />
+  <Project Path="TEdit.Refactor.Terraria.Test/TEdit.Refactor.Terraria.Test.csproj" />
   <Project Path="TEdit.Terraria/TEdit.Terraria.csproj" />
   <Project Path="TEdit.Terraria.Tests/TEdit.Terraria.Tests.csproj" />
   <Project Path="TEdit.Tests/TEdit.Tests.csproj" />
