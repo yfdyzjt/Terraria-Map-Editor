@@ -1,6 +1,5 @@
 namespace TEdit.Refactor.Terraria.Types;
 
-/// <summary>Known item prefix IDs. Availability depends on the selected version.</summary>
 public enum PrefixType : byte
 {
     None = 0,

@@ -1,6 +1,5 @@
 namespace TEdit.Refactor.Terraria.Types;
 
-/// <summary>Known paint IDs. Availability depends on the selected version.</summary>
 public enum PaintType : byte
 {
     None = 0,

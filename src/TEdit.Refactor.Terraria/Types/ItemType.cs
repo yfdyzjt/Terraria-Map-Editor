@@ -1,6 +1,5 @@
 namespace TEdit.Refactor.Terraria.Types;
 
-/// <summary>Known item IDs, including negative legacy IDs. Availability depends on the selected version.</summary>
 public enum ItemType : int
 {
     PlatinumBowOld = -48,

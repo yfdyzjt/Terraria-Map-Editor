@@ -1,6 +1,5 @@
 namespace TEdit.Refactor.Terraria.Types;
 
-/// <summary>Known wall IDs. Availability depends on the selected version.</summary>
 public enum WallType : ushort
 {
     None = 0,

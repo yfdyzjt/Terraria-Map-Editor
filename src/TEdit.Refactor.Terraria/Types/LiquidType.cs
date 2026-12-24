@@ -1,6 +1,5 @@
 namespace TEdit.Refactor.Terraria.Types;
 
-/// <summary>Liquid identity independent of the amount.</summary>
 public enum LiquidType : byte
 {
     None = 0,

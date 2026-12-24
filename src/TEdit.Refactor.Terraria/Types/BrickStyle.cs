@@ -1,6 +1,5 @@
 namespace TEdit.Refactor.Terraria.Types;
 
-/// <summary>Combined block shape, including half blocks and slopes.</summary>
 public enum BrickStyle : byte
 {
     Full = 0,

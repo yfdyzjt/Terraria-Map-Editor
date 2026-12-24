@@ -1,6 +1,5 @@
 namespace TEdit.Refactor.Terraria.Types;
 
-/// <summary>Known tile IDs. Availability depends on the selected version.</summary>
 public enum TileType : ushort
 {
     Dirt = 0,

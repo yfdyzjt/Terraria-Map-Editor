@@ -1,6 +1,5 @@
 namespace TEdit.Refactor.Terraria;
 
-/// <summary>A fixed-size grid of tiles stored in contiguous columns.</summary>
 public sealed class TileMap
 {
     private readonly Tile[] _tiles;
@@ -19,7 +18,6 @@ public sealed class TileMap
         _tiles = new Tile[checked(width * height)];
     }
 
-    /// <summary>Returns a writable reference to the tile at zero-based coordinates.</summary>
     public ref Tile this[int x, int y]
     {
         get
@@ -31,7 +29,6 @@ public sealed class TileMap
         }
     }
 
-    /// <summary>Returns a writable view of one column, ordered from top to bottom.</summary>
     public Span<Tile> GetColumn(int x)
     {
         if ((uint)x >= (uint)Width)
