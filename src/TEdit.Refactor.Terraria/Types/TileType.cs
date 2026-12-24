@@ -1,4 +1,4 @@
-namespace TEdit.Refactor.Terraria.Types;
+namespace TEdit.Refactor.Terraria;
 
 public enum TileType : ushort
 {
