@@ -1,0 +1,42 @@
+{
+  "starToppers": [
+    { "value": 1, "itemId": 1874 },
+    { "value": 2, "itemId": 1875 },
+    { "value": 3, "itemId": 1876 },
+    { "value": 4, "itemId": 1877 }
+  ],
+  "garlands": [
+    { "value": 1, "itemId": 1878 },
+    { "value": 2, "itemId": 1879 },
+    { "value": 3, "itemId": 1880 },
+    { "value": 4, "itemId": 1881 },
+    { "value": 5, "itemId": 1882 },
+    { "value": 6, "itemId": 1883 }
+  ],
+  "bulbs": [
+    { "value": 1, "itemId": 1884 },
+    { "value": 2, "itemId": 1885 },
+    { "value": 3, "itemId": 1886 },
+    { "value": 4, "itemId": 1887 },
+    { "value": 5, "itemId": 1888 },
+    { "value": 6, "itemId": 1889 },
+    { "value": 7, "itemId": 1890 },
+    { "value": 8, "itemId": 1891 },
+    { "value": 9, "itemId": 1892 },
+    { "value": 10, "itemId": 1893 },
+    { "value": 11, "itemId": 1894 }
+  ],
+  "lights": [
+    { "value": 1, "itemId": 1895 },
+    { "value": 2, "itemId": 1896 },
+    { "value": 3, "itemId": 1897 },
+    { "value": 4, "itemId": 1898 },
+    { "value": 5, "itemId": 1899 },
+    { "value": 6, "itemId": 1900 },
+    { "value": 7, "itemId": 1901 },
+    { "value": 8, "itemId": 1902 },
+    { "value": 9, "itemId": 1903 },
+    { "value": 10, "itemId": 1904 },
+    { "value": 11, "itemId": 1905 }
+  ]
+}
