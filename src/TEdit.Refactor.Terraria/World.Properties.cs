@@ -117,8 +117,7 @@ public sealed partial class World
     public bool DownedMechBoss1TheDestroyer { get; set; }
     public bool DownedMechBoss2TheTwins { get; set; }
     public bool DownedMechBoss3SkeletronPrime { get; set; }
-    public bool DownedMechBossAny =>
-        DownedMechBoss1TheDestroyer || DownedMechBoss2TheTwins || DownedMechBoss3SkeletronPrime;
+    public bool DownedMechBossAny { get; set; }
 
     public bool DownedPlantBoss { get; set; }
     public bool DownedGolemBoss { get; set; }
@@ -216,8 +215,7 @@ public sealed partial class World
     public byte MushroomBg { get; set; }
     public byte UnderworldBg { get; set; }
 
-    public int JungleTreeTop { get; set; }
-    internal int[] ExtraTreeTopVariations { get; set; } = [];
+    public int[] TreeTopVariations { get; internal set; } = new int[13];
 
     #endregion
 

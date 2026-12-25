@@ -15,6 +15,7 @@ public sealed class Npc(int id, NpcType type, Vector2Float position)
     public bool HomelessDespawn { get; set; }
     public int VariationIndex { get; set; }
     public bool IsMob { get; set; }
+    public bool IsPartying { get; set; }
 }
 
 public sealed class TownNpc(NpcType type)
@@ -23,7 +24,6 @@ public sealed class TownNpc(NpcType type)
     public Vector2Int32? Home { get; set; }
     public string? Name { get; set; }
     public int VariationIndex { get; set; }
-    public bool IsPartying { get; set; }
     public bool IsShimmered { get; set; }
 }
 
