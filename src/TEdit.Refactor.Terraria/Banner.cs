@@ -13,7 +13,7 @@ public sealed class BannerCollection : IReadOnlyCollection<Banner>
 {
     private readonly Banner[] _banners;
 
-    internal BannerCollection(int count)
+    internal BannerCollection(int count = 0)
     {
         _banners = new Banner[count];
 
