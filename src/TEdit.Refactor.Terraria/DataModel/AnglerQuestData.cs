@@ -1,10 +1,9 @@
 using System.Text.Json.Serialization;
 
-namespace TEdit.Refactor.Terraria;
+namespace TEdit.Refactor.Terraria.DataModel;
 
-internal readonly record struct AnglerQuestInfo
+internal readonly record struct AnglerQuestData
 {
-    [JsonIgnore(Condition = JsonIgnoreCondition.Never)]
     public required AnglerQuestType QuestId { get; init; }
     public required ItemType ItemId { get; init; }
 }
