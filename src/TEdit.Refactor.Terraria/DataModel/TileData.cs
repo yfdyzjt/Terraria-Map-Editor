@@ -37,7 +37,6 @@ public sealed class TileData
     public bool IsStone { get; init; }
     public bool CanBlend { get; init; }
     public int? MergeWith { get; init; }
-    public string? FrameNameSuffix { get; init; }
     public TextureWrapData? TextureWrap { get; init; }
     public byte LargeFrameType { get; init; } = 0;
 

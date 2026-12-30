@@ -5,8 +5,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Iron Pickaxe",
-    "key": "IronPickaxe",
-    "rack": "True"
+    "key": "IronPickaxe"
   },
   {
     "id": 2,
@@ -30,8 +29,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Iron Broadsword",
-    "key": "IronBroadsword",
-    "rack": "True"
+    "key": "IronBroadsword"
   },
   {
     "id": 5,
@@ -46,8 +44,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Iron Shortsword",
-    "key": "IronShortsword",
-    "rack": "True"
+    "key": "IronShortsword"
   },
   {
     "id": 7,
@@ -55,8 +52,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Iron Hammer",
-    "key": "IronHammer",
-    "rack": "True"
+    "key": "IronHammer"
   },
   {
     "id": 8,
@@ -80,8 +76,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Iron Axe",
-    "key": "IronAxe",
-    "rack": "True"
+    "key": "IronAxe"
   },
   {
     "id": 11,
@@ -197,8 +192,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Wooden Sword",
-    "key": "WoodenSword",
-    "rack": "True"
+    "key": "WoodenSword"
   },
   {
     "id": 25,
@@ -317,8 +311,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Wooden Bow",
-    "key": "WoodenBow",
-    "rack": "True"
+    "key": "WoodenBow"
   },
   {
     "id": 40,
@@ -340,8 +333,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Shuriken",
-    "key": "Shuriken",
-    "rack": "True"
+    "key": "Shuriken"
   },
   {
     "id": 43,
@@ -358,8 +350,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Demon Bow",
-    "key": "DemonBow",
-    "rack": "True"
+    "key": "DemonBow"
   },
   {
     "id": 45,
@@ -368,8 +359,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "War Axe of the Night",
-    "key": "WarAxeoftheNight",
-    "rack": "True"
+    "key": "WarAxeoftheNight"
   },
   {
     "id": 46,
@@ -378,8 +368,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Light\u0027s Bane",
-    "key": "LightsBane",
-    "rack": "True"
+    "key": "LightsBane"
   },
   {
     "id": 47,
@@ -458,8 +447,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Enchanted Boomerang",
-    "key": "EnchantedBoomerang",
-    "rack": "True"
+    "key": "EnchantedBoomerang"
   },
   {
     "id": 56,
@@ -532,8 +520,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Vilethorn",
-    "key": "Vilethorn",
-    "rack": "True"
+    "key": "Vilethorn"
   },
   {
     "id": 65,
@@ -542,8 +529,7 @@
     "isRackable": true,
     "rarity": "Green",
     "name": "Starfury",
-    "key": "Starfury",
-    "rack": "True"
+    "key": "Starfury"
   },
   {
     "id": 66,
@@ -588,7 +574,6 @@
     "isRackable": true,
     "name": "Copper Coin",
     "key": "CopperCoin",
-    "rack": "True",
     "createTile": 330
   },
   {
@@ -598,7 +583,6 @@
     "isRackable": true,
     "name": "Silver Coin",
     "key": "SilverCoin",
-    "rack": "True",
     "createTile": 331
   },
   {
@@ -608,7 +592,6 @@
     "isRackable": true,
     "name": "Gold Coin",
     "key": "GoldCoin",
-    "rack": "True",
     "createTile": 332
   },
   {
@@ -618,7 +601,6 @@
     "isRackable": true,
     "name": "Platinum Coin",
     "key": "PlatinumCoin",
-    "rack": "True",
     "createTile": 333
   },
   {
@@ -789,8 +771,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Flintlock Pistol",
-    "key": "FlintlockPistol",
-    "rack": "True"
+    "key": "FlintlockPistol"
   },
   {
     "id": 96,
@@ -799,8 +780,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Musket",
-    "key": "Musket",
-    "rack": "True"
+    "key": "Musket"
   },
   {
     "id": 97,
@@ -816,8 +796,7 @@
     "isRackable": true,
     "rarity": "Green",
     "name": "Minishark",
-    "key": "Minishark",
-    "rack": "True"
+    "key": "Minishark"
   },
   {
     "id": 99,
@@ -825,8 +804,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Iron Bow",
-    "key": "IronBow",
-    "rack": "True"
+    "key": "IronBow"
   },
   {
     "id": 100,
@@ -862,8 +840,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Nightmare Pickaxe",
-    "key": "NightmarePickaxe",
-    "rack": "True"
+    "key": "NightmarePickaxe"
   },
   {
     "id": 104,
@@ -872,8 +849,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "The Breaker",
-    "key": "TheBreaker",
-    "rack": "True"
+    "key": "TheBreaker"
   },
   {
     "id": 105,
@@ -939,8 +915,7 @@
     "isRackable": true,
     "rarity": "Orange",
     "name": "Flower of Fire",
-    "key": "FlowerofFire",
-    "rack": "True"
+    "key": "FlowerofFire"
   },
   {
     "id": 113,
@@ -949,8 +924,7 @@
     "isRackable": true,
     "rarity": "Green",
     "name": "Magic Missile",
-    "key": "MagicMissile",
-    "rack": "True"
+    "key": "MagicMissile"
   },
   {
     "id": 114,
@@ -999,8 +973,7 @@
     "isRackable": true,
     "rarity": "Orange",
     "name": "Flamarang",
-    "key": "Flamarang",
-    "rack": "True"
+    "key": "Flamarang"
   },
   {
     "id": 120,
@@ -1009,8 +982,7 @@
     "isRackable": true,
     "rarity": "Orange",
     "name": "Molten Fury",
-    "key": "MoltenFury",
-    "rack": "True"
+    "key": "MoltenFury"
   },
   {
     "id": 121,
@@ -1019,8 +991,7 @@
     "isRackable": true,
     "rarity": "Orange",
     "name": "Volcano",
-    "key": "FieryGreatsword",
-    "rack": "True"
+    "key": "FieryGreatsword"
   },
   {
     "id": 122,
@@ -1029,8 +1000,7 @@
     "isRackable": true,
     "rarity": "Orange",
     "name": "Molten Pickaxe",
-    "key": "MoltenPickaxe",
-    "rack": "True"
+    "key": "MoltenPickaxe"
   },
   {
     "id": 123,
@@ -1073,8 +1043,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Space Gun",
-    "key": "SpaceGun",
-    "rack": "True"
+    "key": "SpaceGun"
   },
   {
     "id": 128,
@@ -1296,8 +1265,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Bone",
-    "key": "Bone",
-    "rack": "True"
+    "key": "Bone"
   },
   {
     "id": 155,
@@ -1306,8 +1274,7 @@
     "isRackable": true,
     "rarity": "Green",
     "name": "Muramasa",
-    "key": "Muramasa",
-    "rack": "True"
+    "key": "Muramasa"
   },
   {
     "id": 156,
@@ -1326,8 +1293,7 @@
     "isRackable": true,
     "rarity": "Green",
     "name": "Aqua Scepter",
-    "key": "AquaScepter",
-    "rack": "True"
+    "key": "AquaScepter"
   },
   {
     "id": 158,
@@ -1355,8 +1321,7 @@
     "isRackable": true,
     "rarity": "Green",
     "name": "Harpoon",
-    "key": "Harpoon",
-    "rack": "True"
+    "key": "Harpoon"
   },
   {
     "id": 161,
@@ -1364,8 +1329,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Spiky Ball",
-    "key": "SpikyBall",
-    "rack": "True"
+    "key": "SpikyBall"
   },
   {
     "id": 162,
@@ -1374,8 +1338,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Ball O\u0027 Hurt",
-    "key": "BallOHurt",
-    "rack": "True"
+    "key": "BallOHurt"
   },
   {
     "id": 163,
@@ -1384,8 +1347,7 @@
     "isRackable": true,
     "rarity": "Green",
     "name": "Blue Moon",
-    "key": "BlueMoon",
-    "rack": "True"
+    "key": "BlueMoon"
   },
   {
     "id": 164,
@@ -1394,8 +1356,7 @@
     "isRackable": true,
     "rarity": "Green",
     "name": "Handgun",
-    "key": "Handgun",
-    "rack": "True"
+    "key": "Handgun"
   },
   {
     "id": 165,
@@ -1404,8 +1365,7 @@
     "isRackable": true,
     "rarity": "Green",
     "name": "Water Bolt",
-    "key": "WaterBolt",
-    "rack": "True"
+    "key": "WaterBolt"
   },
   {
     "id": 166,
@@ -1413,8 +1373,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Bomb",
-    "key": "Bomb",
-    "rack": "True"
+    "key": "Bomb"
   },
   {
     "id": 167,
@@ -1423,8 +1382,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Dynamite",
-    "key": "Dynamite",
-    "rack": "True"
+    "key": "Dynamite"
   },
   {
     "id": 168,
@@ -1432,8 +1390,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Grenade",
-    "key": "Grenade",
-    "rack": "True"
+    "key": "Grenade"
   },
   {
     "id": 169,
@@ -1579,8 +1536,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Breathing Reed",
-    "key": "BreathingReed",
-    "rack": "True"
+    "key": "BreathingReed"
   },
   {
     "id": 187,
@@ -1615,8 +1571,7 @@
     "isRackable": true,
     "rarity": "Orange",
     "name": "Blade of Grass",
-    "key": "BladeofGrass",
-    "rack": "True"
+    "key": "BladeofGrass"
   },
   {
     "id": 191,
@@ -1625,8 +1580,7 @@
     "isRackable": true,
     "rarity": "Orange",
     "name": "Thorn Chakram",
-    "key": "ThornChakram",
-    "rack": "True"
+    "key": "ThornChakram"
   },
   {
     "id": 192,
@@ -1668,8 +1622,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Wooden Hammer",
-    "key": "WoodenHammer",
-    "rack": "True"
+    "key": "WoodenHammer"
   },
   {
     "id": 197,
@@ -1678,8 +1631,7 @@
     "isRackable": true,
     "rarity": "Green",
     "name": "Star Cannon",
-    "key": "StarCannon",
-    "rack": "True"
+    "key": "StarCannon"
   },
   {
     "id": 198,
@@ -1688,8 +1640,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Blue Phaseblade",
-    "key": "BluePhaseblade",
-    "rack": "True"
+    "key": "BluePhaseblade"
   },
   {
     "id": 199,
@@ -1698,8 +1649,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Red Phaseblade",
-    "key": "RedPhaseblade",
-    "rack": "True"
+    "key": "RedPhaseblade"
   },
   {
     "id": 200,
@@ -1708,8 +1658,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Green Phaseblade",
-    "key": "GreenPhaseblade",
-    "rack": "True"
+    "key": "GreenPhaseblade"
   },
   {
     "id": 201,
@@ -1718,8 +1667,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Purple Phaseblade",
-    "key": "PurplePhaseblade",
-    "rack": "True"
+    "key": "PurplePhaseblade"
   },
   {
     "id": 202,
@@ -1728,8 +1676,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "White Phaseblade",
-    "key": "WhitePhaseblade",
-    "rack": "True"
+    "key": "WhitePhaseblade"
   },
   {
     "id": 203,
@@ -1738,8 +1685,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Yellow Phaseblade",
-    "key": "YellowPhaseblade",
-    "rack": "True"
+    "key": "YellowPhaseblade"
   },
   {
     "id": 204,
@@ -1748,8 +1694,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Meteor Hamaxe",
-    "key": "MeteorHamaxe",
-    "rack": "True"
+    "key": "MeteorHamaxe"
   },
   {
     "id": 205,
@@ -1825,7 +1770,6 @@
     "rarity": "Orange",
     "name": "Staff of Regrowth",
     "key": "StaffofRegrowth",
-    "rack": "True",
     "createTile": 2
   },
   {
@@ -1863,8 +1807,7 @@
     "isRackable": true,
     "rarity": "Orange",
     "name": "Molten Hamaxe",
-    "key": "MoltenHamaxe",
-    "rack": "True"
+    "key": "MoltenHamaxe"
   },
   {
     "id": 218,
@@ -1873,8 +1816,7 @@
     "isRackable": true,
     "rarity": "Orange",
     "name": "Flamelash",
-    "key": "Flamelash",
-    "rack": "True"
+    "key": "Flamelash"
   },
   {
     "id": 219,
@@ -1883,8 +1825,7 @@
     "isRackable": true,
     "rarity": "Orange",
     "name": "Phoenix Blaster",
-    "key": "PhoenixBlaster",
-    "rack": "True"
+    "key": "PhoenixBlaster"
   },
   {
     "id": 220,
@@ -1893,8 +1834,7 @@
     "isRackable": true,
     "rarity": "Orange",
     "name": "Sunfury",
-    "key": "Sunfury",
-    "rack": "True"
+    "key": "Sunfury"
   },
   {
     "id": 221,
@@ -2021,8 +1961,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Sticky Bomb",
-    "key": "StickyBomb",
-    "rack": "True"
+    "key": "StickyBomb"
   },
   {
     "id": 236,
@@ -2283,8 +2222,7 @@
     "isRackable": true,
     "rarity": "Green",
     "name": "Sandgun",
-    "key": "Sandgun",
-    "rack": "True"
+    "key": "Sandgun"
   },
   {
     "id": 267,
@@ -2331,8 +2269,7 @@
     "isRackable": true,
     "rarity": "Orange",
     "name": "Demon Scythe",
-    "key": "DemonScythe",
-    "rack": "True"
+    "key": "DemonScythe"
   },
   {
     "id": 273,
@@ -2341,8 +2278,7 @@
     "isRackable": true,
     "rarity": "Orange",
     "name": "Night\u0027s Edge",
-    "key": "NightsEdge",
-    "rack": "True"
+    "key": "NightsEdge"
   },
   {
     "id": 274,
@@ -2351,8 +2287,7 @@
     "isRackable": true,
     "rarity": "Orange",
     "name": "Dark Lance",
-    "key": "DarkLance",
-    "rack": "True"
+    "key": "DarkLance"
   },
   {
     "id": 275,
@@ -2377,8 +2312,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Trident",
-    "key": "Trident",
-    "rack": "True"
+    "key": "Trident"
   },
   {
     "id": 278,
@@ -2393,8 +2327,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Throwing Knife",
-    "key": "ThrowingKnife",
-    "rack": "True"
+    "key": "ThrowingKnife"
   },
   {
     "id": 280,
@@ -2402,8 +2335,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Spear",
-    "key": "Spear",
-    "rack": "True"
+    "key": "Spear"
   },
   {
     "id": 281,
@@ -2411,8 +2343,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Blowpipe",
-    "key": "Blowpipe",
-    "rack": "True"
+    "key": "Blowpipe"
   },
   {
     "id": 282,
@@ -2435,8 +2366,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Wooden Boomerang",
-    "key": "WoodenBoomerang",
-    "rack": "True"
+    "key": "WoodenBoomerang"
   },
   {
     "id": 285,
@@ -2460,8 +2390,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Poisoned Knife",
-    "key": "PoisonedKnife",
-    "rack": "True"
+    "key": "PoisonedKnife"
   },
   {
     "id": 288,
@@ -3092,8 +3021,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Pwnhammer",
-    "key": "Pwnhammer",
-    "rack": "True"
+    "key": "Pwnhammer"
   },
   {
     "id": 368,
@@ -3102,8 +3030,7 @@
     "isRackable": true,
     "rarity": "Pink",
     "name": "Excalibur",
-    "key": "Excalibur",
-    "rack": "True"
+    "key": "Excalibur"
   },
   {
     "id": 369,
@@ -3238,8 +3165,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Cobalt Chainsaw",
-    "key": "CobaltChainsaw",
-    "rack": "True"
+    "key": "CobaltChainsaw"
   },
   {
     "id": 384,
@@ -3248,8 +3174,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Mythril Chainsaw",
-    "key": "MythrilChainsaw",
-    "rack": "True"
+    "key": "MythrilChainsaw"
   },
   {
     "id": 385,
@@ -3258,8 +3183,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Cobalt Drill",
-    "key": "CobaltDrill",
-    "rack": "True"
+    "key": "CobaltDrill"
   },
   {
     "id": 386,
@@ -3268,8 +3192,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Mythril Drill",
-    "key": "MythrilDrill",
-    "rack": "True"
+    "key": "MythrilDrill"
   },
   {
     "id": 387,
@@ -3278,8 +3201,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Adamantite Chainsaw",
-    "key": "AdamantiteChainsaw",
-    "rack": "True"
+    "key": "AdamantiteChainsaw"
   },
   {
     "id": 388,
@@ -3288,8 +3210,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Adamantite Drill",
-    "key": "AdamantiteDrill",
-    "rack": "True"
+    "key": "AdamantiteDrill"
   },
   {
     "id": 389,
@@ -3298,8 +3219,7 @@
     "isRackable": true,
     "rarity": "Pink",
     "name": "Dao of Pow",
-    "key": "DaoofPow",
-    "rack": "True"
+    "key": "DaoofPow"
   },
   {
     "id": 390,
@@ -3308,8 +3228,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Mythril Halberd",
-    "key": "MythrilHalberd",
-    "rack": "True"
+    "key": "MythrilHalberd"
   },
   {
     "id": 391,
@@ -3455,8 +3374,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Adamantite Glaive",
-    "key": "AdamantiteGlaive",
-    "rack": "True"
+    "key": "AdamantiteGlaive"
   },
   {
     "id": 407,
@@ -3589,8 +3507,7 @@
     "isRackable": true,
     "rarity": "Orange",
     "name": "Holy Water",
-    "key": "HolyWater",
-    "rack": "True"
+    "key": "HolyWater"
   },
   {
     "id": 423,
@@ -3599,8 +3516,7 @@
     "isRackable": true,
     "rarity": "Orange",
     "name": "Unholy Water",
-    "key": "UnholyWater",
-    "rack": "True"
+    "key": "UnholyWater"
   },
   {
     "id": 424,
@@ -3625,8 +3541,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Breaker Blade",
-    "key": "BreakerBlade",
-    "rack": "True"
+    "key": "BreakerBlade"
   },
   {
     "id": 427,
@@ -3691,8 +3606,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Clockwork Assault Rifle",
-    "key": "ClockworkAssaultRifle",
-    "rack": "True"
+    "key": "ClockworkAssaultRifle"
   },
   {
     "id": 435,
@@ -3701,8 +3615,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Cobalt Repeater",
-    "key": "CobaltRepeater",
-    "rack": "True"
+    "key": "CobaltRepeater"
   },
   {
     "id": 436,
@@ -3711,8 +3624,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Mythril Repeater",
-    "key": "MythrilRepeater",
-    "rack": "True"
+    "key": "MythrilRepeater"
   },
   {
     "id": 437,
@@ -4073,8 +3985,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Adamantite Repeater",
-    "key": "AdamantiteRepeater",
-    "rack": "True"
+    "key": "AdamantiteRepeater"
   },
   {
     "id": 482,
@@ -4083,8 +3994,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Adamantite Sword",
-    "key": "AdamantiteSword",
-    "rack": "True"
+    "key": "AdamantiteSword"
   },
   {
     "id": 483,
@@ -4093,8 +4003,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Cobalt Sword",
-    "key": "CobaltSword",
-    "rack": "True"
+    "key": "CobaltSword"
   },
   {
     "id": 484,
@@ -4103,8 +4012,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Mythril Sword",
-    "key": "MythrilSword",
-    "rack": "True"
+    "key": "MythrilSword"
   },
   {
     "id": 485,
@@ -4122,8 +4030,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Ruler",
-    "key": "Ruler",
-    "rack": "True"
+    "key": "Ruler"
   },
   {
     "id": 487,
@@ -4196,8 +4103,7 @@
     "isRackable": true,
     "rarity": "Pink",
     "name": "Magical Harp",
-    "key": "MagicalHarp",
-    "rack": "True"
+    "key": "MagicalHarp"
   },
   {
     "id": 495,
@@ -4206,8 +4112,7 @@
     "isRackable": true,
     "rarity": "Pink",
     "name": "Rainbow Rod",
-    "key": "RainbowRod",
-    "rack": "True"
+    "key": "RainbowRod"
   },
   {
     "id": 496,
@@ -4216,8 +4121,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Ice Rod",
-    "key": "IceRod",
-    "rack": "True"
+    "key": "IceRod"
   },
   {
     "id": 497,
@@ -4304,8 +4208,7 @@
     "isRackable": true,
     "rarity": "Pink",
     "name": "Flamethrower",
-    "key": "Flamethrower",
-    "rack": "True"
+    "key": "Flamethrower"
   },
   {
     "id": 507,
@@ -4370,8 +4273,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Laser Rifle",
-    "key": "LaserRifle",
-    "rack": "True"
+    "key": "LaserRifle"
   },
   {
     "id": 515,
@@ -4396,8 +4298,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Magic Dagger",
-    "key": "MagicDagger",
-    "rack": "True"
+    "key": "MagicDagger"
   },
   {
     "id": 518,
@@ -4406,8 +4307,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Crystal Storm",
-    "key": "CrystalStorm",
-    "rack": "True"
+    "key": "CrystalStorm"
   },
   {
     "id": 519,
@@ -4416,8 +4316,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Cursed Flames",
-    "key": "CursedFlames",
-    "rack": "True"
+    "key": "CursedFlames"
   },
   {
     "id": 520,
@@ -4534,8 +4433,7 @@
     "isRackable": true,
     "rarity": "Pink",
     "name": "Megashark",
-    "key": "Megashark",
-    "rack": "True"
+    "key": "Megashark"
   },
   {
     "id": 534,
@@ -4544,8 +4442,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Shotgun",
-    "key": "Shotgun",
-    "rack": "True"
+    "key": "Shotgun"
   },
   {
     "id": 535,
@@ -4574,8 +4471,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Cobalt Naginata",
-    "key": "CobaltNaginata",
-    "rack": "True"
+    "key": "CobaltNaginata"
   },
   {
     "id": 538,
@@ -4680,8 +4576,7 @@
     "isRackable": true,
     "rarity": "Pink",
     "name": "Gungnir",
-    "key": "Gungnir",
-    "rack": "True"
+    "key": "Gungnir"
   },
   {
     "id": 551,
@@ -4780,8 +4675,7 @@
     "isRackable": true,
     "rarity": "Pink",
     "name": "Light Disc",
-    "key": "LightDisc",
-    "rack": "True"
+    "key": "LightDisc"
   },
   {
     "id": 562,
@@ -4945,8 +4839,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Hallowed Repeater",
-    "key": "HallowedRepeater",
-    "rack": "True"
+    "key": "HallowedRepeater"
   },
   {
     "id": 579,
@@ -4955,8 +4848,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Drax",
-    "key": "Drax",
-    "rack": "True"
+    "key": "Drax"
   },
   {
     "id": 580,
@@ -4965,7 +4857,6 @@
     "isRackable": true,
     "name": "Explosives",
     "key": "Explosives",
-    "rack": "True",
     "createTile": 141
   },
   {
@@ -5551,8 +5442,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Ebonwood Sword",
-    "key": "EbonwoodSword",
-    "rack": "True"
+    "key": "EbonwoodSword"
   },
   {
     "id": 654,
@@ -5560,8 +5450,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Ebonwood Hammer",
-    "key": "EbonwoodHammer",
-    "rack": "True"
+    "key": "EbonwoodHammer"
   },
   {
     "id": 655,
@@ -5569,8 +5458,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Ebonwood Bow",
-    "key": "EbonwoodBow",
-    "rack": "True"
+    "key": "EbonwoodBow"
   },
   {
     "id": 656,
@@ -5578,8 +5466,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Rich Mahogany Sword",
-    "key": "RichMahoganySword",
-    "rack": "True"
+    "key": "RichMahoganySword"
   },
   {
     "id": 657,
@@ -5587,8 +5474,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Rich Mahogany Hammer",
-    "key": "RichMahoganyHammer",
-    "rack": "True"
+    "key": "RichMahoganyHammer"
   },
   {
     "id": 658,
@@ -5596,8 +5482,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Rich Mahogany Bow",
-    "key": "RichMahoganyBow",
-    "rack": "True"
+    "key": "RichMahoganyBow"
   },
   {
     "id": 659,
@@ -5605,8 +5490,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Pearlwood Sword",
-    "key": "PearlwoodSword",
-    "rack": "True"
+    "key": "PearlwoodSword"
   },
   {
     "id": 660,
@@ -5614,8 +5498,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Pearlwood Hammer",
-    "key": "PearlwoodHammer",
-    "rack": "True"
+    "key": "PearlwoodHammer"
   },
   {
     "id": 661,
@@ -5623,8 +5506,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Pearlwood Bow",
-    "key": "PearlwoodBow",
-    "rack": "True"
+    "key": "PearlwoodBow"
   },
   {
     "id": 662,
@@ -5704,8 +5586,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Ice Boomerang",
-    "key": "IceBoomerang",
-    "rack": "True"
+    "key": "IceBoomerang"
   },
   {
     "id": 671,
@@ -5714,8 +5595,7 @@
     "isRackable": true,
     "rarity": "Yellow",
     "name": "Keybrand",
-    "key": "Keybrand",
-    "rack": "True"
+    "key": "Keybrand"
   },
   {
     "id": 672,
@@ -5724,8 +5604,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Cutlass",
-    "key": "Cutlass",
-    "rack": "True"
+    "key": "Cutlass"
   },
   {
     "id": 673,
@@ -5742,8 +5621,7 @@
     "isRackable": true,
     "rarity": "Yellow",
     "name": "True Excalibur",
-    "key": "TrueExcalibur",
-    "rack": "True"
+    "key": "TrueExcalibur"
   },
   {
     "id": 675,
@@ -5752,8 +5630,7 @@
     "isRackable": true,
     "rarity": "Yellow",
     "name": "True Night\u0027s Edge",
-    "key": "TrueNightsEdge",
-    "rack": "True"
+    "key": "TrueNightsEdge"
   },
   {
     "id": 676,
@@ -5762,8 +5639,7 @@
     "isRackable": true,
     "rarity": "Pink",
     "name": "Frostbrand",
-    "key": "Frostbrand",
-    "rack": "True"
+    "key": "Frostbrand"
   },
   {
     "id": 677,
@@ -5788,8 +5664,7 @@
     "isRackable": true,
     "rarity": "Yellow",
     "name": "Tactical Shotgun",
-    "key": "TacticalShotgun",
-    "rack": "True"
+    "key": "TacticalShotgun"
   },
   {
     "id": 680,
@@ -5814,8 +5689,7 @@
     "isRackable": true,
     "rarity": "Pink",
     "name": "Marrow",
-    "key": "Marrow",
-    "rack": "True"
+    "key": "Marrow"
   },
   {
     "id": 683,
@@ -5824,8 +5698,7 @@
     "isRackable": true,
     "rarity": "LightPurple",
     "name": "Unholy Trident",
-    "key": "UnholyTrident",
-    "rack": "True"
+    "key": "UnholyTrident"
   },
   {
     "id": 684,
@@ -6154,8 +6027,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Beam Sword",
-    "key": "BeamSword",
-    "rack": "True"
+    "key": "BeamSword"
   },
   {
     "id": 724,
@@ -6164,8 +6036,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Ice Blade",
-    "key": "IceBlade",
-    "rack": "True"
+    "key": "IceBlade"
   },
   {
     "id": 725,
@@ -6174,8 +6045,7 @@
     "isRackable": true,
     "rarity": "Pink",
     "name": "Ice Bow",
-    "key": "IceBow",
-    "rack": "True"
+    "key": "IceBow"
   },
   {
     "id": 726,
@@ -6184,8 +6054,7 @@
     "isRackable": true,
     "rarity": "Pink",
     "name": "Frost Staff",
-    "key": "FrostStaff",
-    "rack": "True"
+    "key": "FrostStaff"
   },
   {
     "id": 727,
@@ -6289,8 +6158,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Amethyst Staff",
-    "key": "AmethystStaff",
-    "rack": "True"
+    "key": "AmethystStaff"
   },
   {
     "id": 740,
@@ -6298,8 +6166,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Topaz Staff",
-    "key": "TopazStaff",
-    "rack": "True"
+    "key": "TopazStaff"
   },
   {
     "id": 741,
@@ -6308,8 +6175,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Sapphire Staff",
-    "key": "SapphireStaff",
-    "rack": "True"
+    "key": "SapphireStaff"
   },
   {
     "id": 742,
@@ -6318,8 +6184,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Emerald Staff",
-    "key": "EmeraldStaff",
-    "rack": "True"
+    "key": "EmeraldStaff"
   },
   {
     "id": 743,
@@ -6328,8 +6193,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Ruby Staff",
-    "key": "RubyStaff",
-    "rack": "True"
+    "key": "RubyStaff"
   },
   {
     "id": 744,
@@ -6338,8 +6202,7 @@
     "isRackable": true,
     "rarity": "Green",
     "name": "Diamond Staff",
-    "key": "DiamondStaff",
-    "rack": "True"
+    "key": "DiamondStaff"
   },
   {
     "id": 745,
@@ -6443,8 +6306,7 @@
     "isRackable": true,
     "rarity": "Lime",
     "name": "Mushroom Spear",
-    "key": "MushroomSpear",
-    "rack": "True"
+    "key": "MushroomSpear"
   },
   {
     "id": 757,
@@ -6453,8 +6315,7 @@
     "isRackable": true,
     "rarity": "Yellow",
     "name": "Terra Blade",
-    "key": "TerraBlade",
-    "rack": "True"
+    "key": "TerraBlade"
   },
   {
     "id": 758,
@@ -6463,8 +6324,7 @@
     "isRackable": true,
     "rarity": "Yellow",
     "name": "Grenade Launcher",
-    "key": "GrenadeLauncher",
-    "rack": "True"
+    "key": "GrenadeLauncher"
   },
   {
     "id": 759,
@@ -6473,8 +6333,7 @@
     "isRackable": true,
     "rarity": "Yellow",
     "name": "Rocket Launcher",
-    "key": "RocketLauncher",
-    "rack": "True"
+    "key": "RocketLauncher"
   },
   {
     "id": 760,
@@ -6483,8 +6342,7 @@
     "isRackable": true,
     "rarity": "Yellow",
     "name": "Proximity Mine Launcher",
-    "key": "ProximityMineLauncher",
-    "rack": "True"
+    "key": "ProximityMineLauncher"
   },
   {
     "id": 761,
@@ -6614,8 +6472,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Cobalt Pickaxe",
-    "key": "CobaltPickaxe",
-    "rack": "True"
+    "key": "CobaltPickaxe"
   },
   {
     "id": 777,
@@ -6624,8 +6481,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Mythril Pickaxe",
-    "key": "MythrilPickaxe",
-    "rack": "True"
+    "key": "MythrilPickaxe"
   },
   {
     "id": 778,
@@ -6634,8 +6490,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Adamantite Pickaxe",
-    "key": "AdamantitePickaxe",
-    "rack": "True"
+    "key": "AdamantitePickaxe"
   },
   {
     "id": 779,
@@ -6712,8 +6567,7 @@
     "isRackable": true,
     "rarity": "Lime",
     "name": "Hammush",
-    "key": "Hammush",
-    "rack": "True"
+    "key": "Hammush"
   },
   {
     "id": 788,
@@ -6722,8 +6576,7 @@
     "isRackable": true,
     "rarity": "Lime",
     "name": "Nettle Burst",
-    "key": "NettleBurst",
-    "rack": "True"
+    "key": "NettleBurst"
   },
   {
     "id": 789,
@@ -6783,8 +6636,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Blood Butcherer",
-    "key": "BloodButcherer",
-    "rack": "True"
+    "key": "BloodButcherer"
   },
   {
     "id": 796,
@@ -6793,8 +6645,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Tendon Bow",
-    "key": "TendonBow",
-    "rack": "True"
+    "key": "TendonBow"
   },
   {
     "id": 797,
@@ -6803,8 +6654,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Flesh Grinder",
-    "key": "FleshGrinder",
-    "rack": "True"
+    "key": "FleshGrinder"
   },
   {
     "id": 798,
@@ -6813,8 +6663,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Deathbringer Pickaxe",
-    "key": "DeathbringerPickaxe",
-    "rack": "True"
+    "key": "DeathbringerPickaxe"
   },
   {
     "id": 799,
@@ -6823,8 +6672,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Blood Lust Cluster",
-    "key": "BloodLustCluster",
-    "rack": "True"
+    "key": "BloodLustCluster"
   },
   {
     "id": 800,
@@ -6833,8 +6681,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "The Undertaker",
-    "key": "TheUndertaker",
-    "rack": "True"
+    "key": "TheUndertaker"
   },
   {
     "id": 801,
@@ -6843,8 +6690,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "The Meatball",
-    "key": "TheMeatball",
-    "rack": "True"
+    "key": "TheMeatball"
   },
   {
     "id": 802,
@@ -6853,8 +6699,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "The Rotted Fork",
-    "key": "TheRottedFork",
-    "rack": "True"
+    "key": "TheRottedFork"
   },
   {
     "id": 803,
@@ -7535,8 +7380,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Cactus Sword",
-    "key": "CactusSword",
-    "rack": "True"
+    "key": "CactusSword"
   },
   {
     "id": 882,
@@ -7544,8 +7388,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Cactus Pickaxe",
-    "key": "CactusPickaxe",
-    "rack": "True"
+    "key": "CactusPickaxe"
   },
   {
     "id": 883,
@@ -7753,8 +7596,7 @@
     "isRackable": true,
     "rarity": "LightPurple",
     "name": "Coin Gun",
-    "key": "CoinGun",
-    "rack": "True"
+    "key": "CoinGun"
   },
   {
     "id": 906,
@@ -7890,8 +7732,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Shadewood Sword",
-    "key": "ShadewoodSword",
-    "rack": "True"
+    "key": "ShadewoodSword"
   },
   {
     "id": 922,
@@ -7899,8 +7740,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Shadewood Hammer",
-    "key": "ShadewoodHammer",
-    "rack": "True"
+    "key": "ShadewoodHammer"
   },
   {
     "id": 923,
@@ -7908,8 +7748,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Shadewood Bow",
-    "key": "ShadewoodBow",
-    "rack": "True"
+    "key": "ShadewoodBow"
   },
   {
     "id": 924,
@@ -7967,8 +7806,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Flare Gun",
-    "key": "FlareGun",
-    "rack": "True"
+    "key": "FlareGun"
   },
   {
     "id": 931,
@@ -8031,7 +7869,6 @@
     "isRackable": true,
     "name": "Land Mine",
     "key": "LandMine",
-    "rack": "True",
     "createTile": 210
   },
   {
@@ -8113,8 +7950,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Umbrella",
-    "key": "Umbrella",
-    "rack": "True"
+    "key": "Umbrella"
   },
   {
     "id": 947,
@@ -8141,8 +7977,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Snowball",
-    "key": "Snowball",
-    "rack": "True"
+    "key": "Snowball"
   },
   {
     "id": 950,
@@ -8278,8 +8113,7 @@
     "isRackable": true,
     "rarity": "Green",
     "name": "Boomstick",
-    "key": "Boomstick",
-    "rack": "True"
+    "key": "Boomstick"
   },
   {
     "id": 965,
@@ -8471,8 +8305,7 @@
     "isRackable": true,
     "rarity": "Orange",
     "name": "Blowgun",
-    "key": "Blowgun",
-    "rack": "True"
+    "key": "Blowgun"
   },
   {
     "id": 987,
@@ -8498,8 +8331,7 @@
     "isRackable": true,
     "rarity": "Green",
     "name": "Enchanted Sword",
-    "key": "EnchantedSword",
-    "rack": "True"
+    "key": "EnchantedSword"
   },
   {
     "id": 990,
@@ -8508,8 +8340,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Pickaxe Axe",
-    "key": "PickaxeAxe",
-    "rack": "True"
+    "key": "PickaxeAxe"
   },
   {
     "id": 991,
@@ -8518,8 +8349,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Cobalt Waraxe",
-    "key": "CobaltWaraxe",
-    "rack": "True"
+    "key": "CobaltWaraxe"
   },
   {
     "id": 992,
@@ -8528,8 +8358,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Mythril Waraxe",
-    "key": "MythrilWaraxe",
-    "rack": "True"
+    "key": "MythrilWaraxe"
   },
   {
     "id": 993,
@@ -8538,8 +8367,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Adamantite Waraxe",
-    "key": "AdamantiteWaraxe",
-    "rack": "True"
+    "key": "AdamantiteWaraxe"
   },
   {
     "id": 994,
@@ -9549,8 +9377,7 @@
     "isRackable": true,
     "rarity": "Green",
     "name": "Bee Gun",
-    "key": "BeeGun",
-    "rack": "True"
+    "key": "BeeGun"
   },
   {
     "id": 1122,
@@ -9559,8 +9386,7 @@
     "isRackable": true,
     "rarity": "Lime",
     "name": "Possessed Hatchet",
-    "key": "PossessedHatchet",
-    "rack": "True"
+    "key": "PossessedHatchet"
   },
   {
     "id": 1123,
@@ -9569,8 +9395,7 @@
     "isRackable": true,
     "rarity": "Orange",
     "name": "Bee Keeper",
-    "key": "BeeKeeper",
-    "rack": "True"
+    "key": "BeeKeeper"
   },
   {
     "id": 1124,
@@ -9625,8 +9450,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Beenade",
-    "key": "Beenade",
-    "rack": "True"
+    "key": "Beenade"
   },
   {
     "id": 1131,
@@ -9829,8 +9653,7 @@
     "isRackable": true,
     "rarity": "Yellow",
     "name": "Wasp Gun",
-    "key": "WaspGun",
-    "rack": "True"
+    "key": "WaspGun"
   },
   {
     "id": 1156,
@@ -9839,8 +9662,7 @@
     "isRackable": true,
     "rarity": "Yellow",
     "name": "Piranha Gun",
-    "key": "PiranhaGun",
-    "rack": "True"
+    "key": "PiranhaGun"
   },
   {
     "id": 1157,
@@ -9849,8 +9671,7 @@
     "isRackable": true,
     "rarity": "Lime",
     "name": "Pygmy Staff",
-    "key": "PygmyStaff",
-    "rack": "True"
+    "key": "PygmyStaff"
   },
   {
     "id": 1158,
@@ -9936,8 +9757,7 @@
     "isRackable": true,
     "rarity": "Orange",
     "name": "Bone Sword",
-    "key": "BoneSword",
-    "rack": "True"
+    "key": "BoneSword"
   },
   {
     "id": 1167,
@@ -10034,8 +9854,7 @@
     "isRackable": true,
     "rarity": "Lime",
     "name": "Leaf Blower",
-    "key": "LeafBlower",
-    "rack": "True"
+    "key": "LeafBlower"
   },
   {
     "id": 1179,
@@ -10093,8 +9912,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Palladium Sword",
-    "key": "PalladiumSword",
-    "rack": "True"
+    "key": "PalladiumSword"
   },
   {
     "id": 1186,
@@ -10103,8 +9921,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Palladium Pike",
-    "key": "PalladiumPike",
-    "rack": "True"
+    "key": "PalladiumPike"
   },
   {
     "id": 1187,
@@ -10113,8 +9930,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Palladium Repeater",
-    "key": "PalladiumRepeater",
-    "rack": "True"
+    "key": "PalladiumRepeater"
   },
   {
     "id": 1188,
@@ -10123,8 +9939,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Palladium Pickaxe",
-    "key": "PalladiumPickaxe",
-    "rack": "True"
+    "key": "PalladiumPickaxe"
   },
   {
     "id": 1189,
@@ -10133,8 +9948,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Palladium Drill",
-    "key": "PalladiumDrill",
-    "rack": "True"
+    "key": "PalladiumDrill"
   },
   {
     "id": 1190,
@@ -10143,8 +9957,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Palladium Chainsaw",
-    "key": "PalladiumChainsaw",
-    "rack": "True"
+    "key": "PalladiumChainsaw"
   },
   {
     "id": 1191,
@@ -10162,8 +9975,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Orichalcum Sword",
-    "key": "OrichalcumSword",
-    "rack": "True"
+    "key": "OrichalcumSword"
   },
   {
     "id": 1193,
@@ -10172,8 +9984,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Orichalcum Halberd",
-    "key": "OrichalcumHalberd",
-    "rack": "True"
+    "key": "OrichalcumHalberd"
   },
   {
     "id": 1194,
@@ -10182,8 +9993,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Orichalcum Repeater",
-    "key": "OrichalcumRepeater",
-    "rack": "True"
+    "key": "OrichalcumRepeater"
   },
   {
     "id": 1195,
@@ -10192,8 +10002,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Orichalcum Pickaxe",
-    "key": "OrichalcumPickaxe",
-    "rack": "True"
+    "key": "OrichalcumPickaxe"
   },
   {
     "id": 1196,
@@ -10202,8 +10011,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Orichalcum Drill",
-    "key": "OrichalcumDrill",
-    "rack": "True"
+    "key": "OrichalcumDrill"
   },
   {
     "id": 1197,
@@ -10212,8 +10020,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Orichalcum Chainsaw",
-    "key": "OrichalcumChainsaw",
-    "rack": "True"
+    "key": "OrichalcumChainsaw"
   },
   {
     "id": 1198,
@@ -10231,8 +10038,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Titanium Sword",
-    "key": "TitaniumSword",
-    "rack": "True"
+    "key": "TitaniumSword"
   },
   {
     "id": 1200,
@@ -10241,8 +10047,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Titanium Trident",
-    "key": "TitaniumTrident",
-    "rack": "True"
+    "key": "TitaniumTrident"
   },
   {
     "id": 1201,
@@ -10251,8 +10056,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Titanium Repeater",
-    "key": "TitaniumRepeater",
-    "rack": "True"
+    "key": "TitaniumRepeater"
   },
   {
     "id": 1202,
@@ -10261,8 +10065,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Titanium Pickaxe",
-    "key": "TitaniumPickaxe",
-    "rack": "True"
+    "key": "TitaniumPickaxe"
   },
   {
     "id": 1203,
@@ -10271,8 +10074,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Titanium Drill",
-    "key": "TitaniumDrill",
-    "rack": "True"
+    "key": "TitaniumDrill"
   },
   {
     "id": 1204,
@@ -10281,8 +10083,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Titanium Chainsaw",
-    "key": "TitaniumChainsaw",
-    "rack": "True"
+    "key": "TitaniumChainsaw"
   },
   {
     "id": 1205,
@@ -10444,8 +10245,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Palladium Waraxe",
-    "key": "PalladiumWaraxe",
-    "rack": "True"
+    "key": "PalladiumWaraxe"
   },
   {
     "id": 1223,
@@ -10454,8 +10254,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Orichalcum Waraxe",
-    "key": "OrichalcumWaraxe",
-    "rack": "True"
+    "key": "OrichalcumWaraxe"
   },
   {
     "id": 1224,
@@ -10464,8 +10263,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Titanium Waraxe",
-    "key": "TitaniumWaraxe",
-    "rack": "True"
+    "key": "TitaniumWaraxe"
   },
   {
     "id": 1225,
@@ -10483,8 +10281,7 @@
     "isRackable": true,
     "rarity": "Lime",
     "name": "Chlorophyte Claymore",
-    "key": "ChlorophyteClaymore",
-    "rack": "True"
+    "key": "ChlorophyteClaymore"
   },
   {
     "id": 1227,
@@ -10493,8 +10290,7 @@
     "isRackable": true,
     "rarity": "Lime",
     "name": "Chlorophyte Saber",
-    "key": "ChlorophyteSaber",
-    "rack": "True"
+    "key": "ChlorophyteSaber"
   },
   {
     "id": 1228,
@@ -10503,8 +10299,7 @@
     "isRackable": true,
     "rarity": "Lime",
     "name": "Chlorophyte Partisan",
-    "key": "ChlorophytePartisan",
-    "rack": "True"
+    "key": "ChlorophytePartisan"
   },
   {
     "id": 1229,
@@ -10513,8 +10308,7 @@
     "isRackable": true,
     "rarity": "Lime",
     "name": "Chlorophyte Shotbow",
-    "key": "ChlorophyteShotbow",
-    "rack": "True"
+    "key": "ChlorophyteShotbow"
   },
   {
     "id": 1230,
@@ -10523,8 +10317,7 @@
     "isRackable": true,
     "rarity": "Lime",
     "name": "Chlorophyte Pickaxe",
-    "key": "ChlorophytePickaxe",
-    "rack": "True"
+    "key": "ChlorophytePickaxe"
   },
   {
     "id": 1231,
@@ -10533,8 +10326,7 @@
     "isRackable": true,
     "rarity": "Lime",
     "name": "Chlorophyte Drill",
-    "key": "ChlorophyteDrill",
-    "rack": "True"
+    "key": "ChlorophyteDrill"
   },
   {
     "id": 1232,
@@ -10543,8 +10335,7 @@
     "isRackable": true,
     "rarity": "Lime",
     "name": "Chlorophyte Chainsaw",
-    "key": "ChlorophyteChainsaw",
-    "rack": "True"
+    "key": "ChlorophyteChainsaw"
   },
   {
     "id": 1233,
@@ -10553,8 +10344,7 @@
     "isRackable": true,
     "rarity": "Lime",
     "name": "Chlorophyte Greataxe",
-    "key": "ChlorophyteGreataxe",
-    "rack": "True"
+    "key": "ChlorophyteGreataxe"
   },
   {
     "id": 1234,
@@ -10563,8 +10353,7 @@
     "isRackable": true,
     "rarity": "Lime",
     "name": "Chlorophyte Warhammer",
-    "key": "ChlorophyteWarhammer",
-    "rack": "True"
+    "key": "ChlorophyteWarhammer"
   },
   {
     "id": 1235,
@@ -10647,8 +10436,7 @@
     "isRackable": true,
     "rarity": "LightPurple",
     "name": "Nimbus Rod",
-    "key": "NimbusRod",
-    "rack": "True"
+    "key": "NimbusRod"
   },
   {
     "id": 1245,
@@ -10741,8 +10529,7 @@
     "isRackable": true,
     "rarity": "Yellow",
     "name": "Sniper Rifle",
-    "key": "SniperRifle",
-    "rack": "True"
+    "key": "SniperRifle"
   },
   {
     "id": 1255,
@@ -10751,8 +10538,7 @@
     "isRackable": true,
     "rarity": "Lime",
     "name": "Venus Magnum",
-    "key": "VenusMagnum",
-    "rack": "True"
+    "key": "VenusMagnum"
   },
   {
     "id": 1256,
@@ -10761,8 +10547,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Crimson Rod",
-    "key": "CrimsonRod",
-    "rack": "True"
+    "key": "CrimsonRod"
   },
   {
     "id": 1257,
@@ -10780,8 +10565,7 @@
     "isRackable": true,
     "rarity": "Lime",
     "name": "Stynger",
-    "key": "Stynger",
-    "rack": "True"
+    "key": "Stynger"
   },
   {
     "id": 1259,
@@ -10790,8 +10574,7 @@
     "isRackable": true,
     "rarity": "Lime",
     "name": "Flower Pow",
-    "key": "FlowerPow",
-    "rack": "True"
+    "key": "FlowerPow"
   },
   {
     "id": 1260,
@@ -10800,8 +10583,7 @@
     "isRackable": true,
     "rarity": "Yellow",
     "name": "Rainbow Gun",
-    "key": "RainbowGun",
-    "rack": "True"
+    "key": "RainbowGun"
   },
   {
     "id": 1261,
@@ -10818,8 +10600,7 @@
     "isRackable": true,
     "rarity": "Lime",
     "name": "Chlorophyte Jackhammer",
-    "key": "ChlorophyteJackhammer",
-    "rack": "True"
+    "key": "ChlorophyteJackhammer"
   },
   {
     "id": 1263,
@@ -10836,8 +10617,7 @@
     "isRackable": true,
     "rarity": "Pink",
     "name": "Flower of Frost",
-    "key": "FlowerofFrost",
-    "rack": "True"
+    "key": "FlowerofFrost"
   },
   {
     "id": 1265,
@@ -10846,8 +10626,7 @@
     "isRackable": true,
     "rarity": "Lime",
     "name": "Uzi",
-    "key": "Uzi",
-    "rack": "True"
+    "key": "Uzi"
   },
   {
     "id": 1266,
@@ -10856,8 +10635,7 @@
     "isRackable": true,
     "rarity": "Yellow",
     "name": "Magnet Sphere",
-    "key": "MagnetSphere",
-    "rack": "True"
+    "key": "MagnetSphere"
   },
   {
     "id": 1267,
@@ -11100,8 +10878,7 @@
     "isRackable": true,
     "rarity": "Lime",
     "name": "Picksaw",
-    "key": "Picksaw",
-    "rack": "True"
+    "key": "Picksaw"
   },
   {
     "id": 1295,
@@ -11110,8 +10887,7 @@
     "isRackable": true,
     "rarity": "Lime",
     "name": "Heat Ray",
-    "key": "HeatRay",
-    "rack": "True"
+    "key": "HeatRay"
   },
   {
     "id": 1296,
@@ -11120,8 +10896,7 @@
     "isRackable": true,
     "rarity": "Lime",
     "name": "Staff of Earth",
-    "key": "StaffofEarth",
-    "rack": "True"
+    "key": "StaffofEarth"
   },
   {
     "id": 1297,
@@ -11130,8 +10905,7 @@
     "isRackable": true,
     "rarity": "Lime",
     "name": "Golem Fist",
-    "key": "GolemFist",
-    "rack": "True"
+    "key": "GolemFist"
   },
   {
     "id": 1298,
@@ -11191,8 +10965,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Zombie Arm",
-    "key": "ZombieArm",
-    "rack": "True"
+    "key": "ZombieArm"
   },
   {
     "id": 1305,
@@ -11201,8 +10974,7 @@
     "isRackable": true,
     "rarity": "Yellow",
     "name": "The Axe",
-    "key": "TheAxe",
-    "rack": "True"
+    "key": "TheAxe"
   },
   {
     "id": 1306,
@@ -11211,8 +10983,7 @@
     "isRackable": true,
     "rarity": "Pink",
     "name": "Ice Sickle",
-    "key": "IceSickle",
-    "rack": "True"
+    "key": "IceSickle"
   },
   {
     "id": 1307,
@@ -11230,8 +11001,7 @@
     "isRackable": true,
     "rarity": "LightPurple",
     "name": "Poison Staff",
-    "key": "PoisonStaff",
-    "rack": "True"
+    "key": "PoisonStaff"
   },
   {
     "id": 1309,
@@ -11240,8 +11010,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Slime Staff",
-    "key": "SlimeStaff",
-    "rack": "True"
+    "key": "SlimeStaff"
   },
   {
     "id": 1310,
@@ -11274,8 +11043,7 @@
     "isRackable": true,
     "rarity": "Green",
     "name": "Book of Skulls",
-    "key": "BookofSkulls",
-    "rack": "True"
+    "key": "BookofSkulls"
   },
   {
     "id": 1314,
@@ -11284,8 +11052,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "KO Cannon",
-    "key": "KOCannon",
-    "rack": "True"
+    "key": "KOCannon"
   },
   {
     "id": 1315,
@@ -11328,8 +11095,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Snowball Cannon",
-    "key": "SnowballCannon",
-    "rack": "True"
+    "key": "SnowballCannon"
   },
   {
     "id": 1320,
@@ -11338,8 +11104,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Bone Pickaxe",
-    "key": "BonePickaxe",
-    "rack": "True"
+    "key": "BonePickaxe"
   },
   {
     "id": 1321,
@@ -11377,8 +11142,7 @@
     "isRackable": true,
     "rarity": "Pink",
     "name": "Bananarang",
-    "key": "Bananarang",
-    "rack": "True"
+    "key": "Bananarang"
   },
   {
     "id": 1325,
@@ -11387,8 +11151,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Chain Knife",
-    "key": "ChainKnife",
-    "rack": "True"
+    "key": "ChainKnife"
   },
   {
     "id": 1326,
@@ -11397,8 +11160,7 @@
     "isRackable": true,
     "rarity": "Lime",
     "name": "Rod of Discord",
-    "key": "RodofDiscord",
-    "rack": "True"
+    "key": "RodofDiscord"
   },
   {
     "id": 1327,
@@ -11407,8 +11169,7 @@
     "isRackable": true,
     "rarity": "LightPurple",
     "name": "Death Sickle",
-    "key": "DeathSickle",
-    "rack": "True"
+    "key": "DeathSickle"
   },
   {
     "id": 1328,
@@ -11481,8 +11242,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Golden Shower",
-    "key": "GoldenShower",
-    "rack": "True"
+    "key": "GoldenShower"
   },
   {
     "id": 1337,
@@ -12359,8 +12119,7 @@
     "isRackable": true,
     "rarity": "Yellow",
     "name": "Shadowbeam Staff",
-    "key": "ShadowbeamStaff",
-    "rack": "True"
+    "key": "ShadowbeamStaff"
   },
   {
     "id": 1445,
@@ -12369,8 +12128,7 @@
     "isRackable": true,
     "rarity": "Yellow",
     "name": "Inferno Fork",
-    "key": "InfernoFork",
-    "rack": "True"
+    "key": "InfernoFork"
   },
   {
     "id": 1446,
@@ -12379,8 +12137,7 @@
     "isRackable": true,
     "rarity": "Yellow",
     "name": "Spectre Staff",
-    "key": "SpectreStaff",
-    "rack": "True"
+    "key": "SpectreStaff"
   },
   {
     "id": 1447,
@@ -12865,8 +12622,7 @@
     "isRackable": true,
     "rarity": "Yellow",
     "name": "Spectre Pickaxe",
-    "key": "SpectrePickaxe",
-    "rack": "True"
+    "key": "SpectrePickaxe"
   },
   {
     "id": 1507,
@@ -12875,8 +12631,7 @@
     "isRackable": true,
     "rarity": "Yellow",
     "name": "Spectre Hamaxe",
-    "key": "SpectreHamaxe",
-    "rack": "True"
+    "key": "SpectreHamaxe"
   },
   {
     "id": 1508,
@@ -12925,8 +12680,7 @@
     "isRackable": true,
     "rarity": "Yellow",
     "name": "Paladin\u0027s Hammer",
-    "key": "PaladinsHammer",
-    "rack": "True"
+    "key": "PaladinsHammer"
   },
   {
     "id": 1514,
@@ -13253,8 +13007,7 @@
     "isRackable": true,
     "rarity": "Red",
     "name": "S.D.M.G.",
-    "key": "SDMG",
-    "rack": "True"
+    "key": "SDMG"
   },
   {
     "id": 1554,
@@ -13399,8 +13152,7 @@
     "isRackable": true,
     "rarity": "Yellow",
     "name": "Vampire Knives",
-    "key": "VampireKnives",
-    "rack": "True"
+    "key": "VampireKnives"
   },
   {
     "id": 1570,
@@ -13417,8 +13169,7 @@
     "isRackable": true,
     "rarity": "Yellow",
     "name": "Scourge of the Corruptor",
-    "key": "ScourgeoftheCorruptor",
-    "rack": "True"
+    "key": "ScourgeoftheCorruptor"
   },
   {
     "id": 1572,
@@ -13427,8 +13178,7 @@
     "isRackable": true,
     "rarity": "Yellow",
     "name": "Staff of the Frost Hydra",
-    "key": "StaffoftheFrostHydra",
-    "rack": "True"
+    "key": "StaffoftheFrostHydra"
   },
   {
     "id": 1573,
@@ -15341,8 +15091,7 @@
     "isRackable": true,
     "rarity": "Yellow",
     "name": "Candy Corn Rifle",
-    "key": "CandyCornRifle",
-    "rack": "True"
+    "key": "CandyCornRifle"
   },
   {
     "id": 1783,
@@ -15358,8 +15107,7 @@
     "isRackable": true,
     "rarity": "Yellow",
     "name": "Jack \u0027O Lantern Launcher",
-    "key": "JackOLanternLauncher",
-    "rack": "True"
+    "key": "JackOLanternLauncher"
   },
   {
     "id": 1785,
@@ -15374,8 +15122,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Sickle",
-    "key": "Sickle",
-    "rack": "True"
+    "key": "Sickle"
   },
   {
     "id": 1787,
@@ -15500,8 +15247,7 @@
     "isRackable": true,
     "rarity": "Yellow",
     "name": "Bat Scepter",
-    "key": "BatScepter",
-    "rack": "True"
+    "key": "BatScepter"
   },
   {
     "id": 1802,
@@ -15510,8 +15256,7 @@
     "isRackable": true,
     "rarity": "Yellow",
     "name": "Raven Staff",
-    "key": "RavenStaff",
-    "rack": "True"
+    "key": "RavenStaff"
   },
   {
     "id": 1803,
@@ -15567,8 +15312,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Rotten Egg",
-    "key": "RottenEgg",
-    "rack": "True"
+    "key": "RottenEgg"
   },
   {
     "id": 1810,
@@ -15698,8 +15442,7 @@
     "isRackable": true,
     "rarity": "Green",
     "name": "Bloody Machete",
-    "key": "BloodyMachete",
-    "rack": "True"
+    "key": "BloodyMachete"
   },
   {
     "id": 1826,
@@ -15708,8 +15451,7 @@
     "isRackable": true,
     "rarity": "Yellow",
     "name": "The Horseman\u0027s Blade",
-    "key": "TheHorsemansBlade",
-    "rack": "True"
+    "key": "TheHorsemansBlade"
   },
   {
     "id": 1827,
@@ -15718,8 +15460,7 @@
     "isRackable": true,
     "rarity": "Green",
     "name": "Bladed Glove",
-    "key": "BladedGlove",
-    "rack": "True"
+    "key": "BladedGlove"
   },
   {
     "id": 1828,
@@ -15789,8 +15530,7 @@
     "isRackable": true,
     "rarity": "Yellow",
     "name": "Stake Launcher",
-    "key": "StakeLauncher",
-    "rack": "True"
+    "key": "StakeLauncher"
   },
   {
     "id": 1836,
@@ -16088,8 +15828,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Red Ryder",
-    "key": "RedRyder",
-    "rack": "True"
+    "key": "RedRyder"
   },
   {
     "id": 1871,
@@ -16374,8 +16113,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Candy Cane Sword",
-    "key": "CandyCaneSword",
-    "rack": "True"
+    "key": "CandyCaneSword"
   },
   {
     "id": 1910,
@@ -16384,8 +16122,7 @@
     "isRackable": true,
     "rarity": "Yellow",
     "name": "Elf Melter",
-    "key": "ElfMelter",
-    "rack": "True"
+    "key": "ElfMelter"
   },
   {
     "id": 1911,
@@ -16410,8 +16147,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Star Anise",
-    "key": "StarAnise",
-    "rack": "True"
+    "key": "StarAnise"
   },
   {
     "id": 1914,
@@ -16444,8 +16180,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Candy Cane Pickaxe",
-    "key": "CnadyCanePickaxe",
-    "rack": "True"
+    "key": "CnadyCanePickaxe"
   },
   {
     "id": 1918,
@@ -16454,8 +16189,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Fruitcake Chakram",
-    "key": "FruitcakeChakram",
-    "rack": "True"
+    "key": "FruitcakeChakram"
   },
   {
     "id": 1919,
@@ -16541,8 +16275,7 @@
     "isRackable": true,
     "rarity": "Yellow",
     "name": "Christmas Tree Sword",
-    "key": "ChristmasTreeSword",
-    "rack": "True"
+    "key": "ChristmasTreeSword"
   },
   {
     "id": 1929,
@@ -16551,8 +16284,7 @@
     "isRackable": true,
     "rarity": "Yellow",
     "name": "Chain Gun",
-    "key": "ChainGun",
-    "rack": "True"
+    "key": "ChainGun"
   },
   {
     "id": 1930,
@@ -16561,8 +16293,7 @@
     "isRackable": true,
     "rarity": "Yellow",
     "name": "Razorpine",
-    "key": "Razorpine",
-    "rack": "True"
+    "key": "Razorpine"
   },
   {
     "id": 1931,
@@ -16571,8 +16302,7 @@
     "isRackable": true,
     "rarity": "Yellow",
     "name": "Blizzard Staff",
-    "key": "BlizzardStaff",
-    "rack": "True"
+    "key": "BlizzardStaff"
   },
   {
     "id": 1932,
@@ -16695,8 +16425,7 @@
     "isRackable": true,
     "rarity": "Yellow",
     "name": "Snowman Cannon",
-    "key": "SnowmanCannon",
-    "rack": "True"
+    "key": "SnowmanCannon"
   },
   {
     "id": 1947,
@@ -16705,8 +16434,7 @@
     "isRackable": true,
     "rarity": "Lime",
     "name": "North Pole",
-    "key": "NorthPole",
-    "rack": "True"
+    "key": "NorthPole"
   },
   {
     "id": 1948,
@@ -18591,8 +18319,7 @@
     "isRackable": true,
     "rarity": "Yellow",
     "name": "Shroomite Digging Claw",
-    "key": "ShroomiteDiggingClaw",
-    "rack": "True"
+    "key": "ShroomiteDiggingClaw"
   },
   {
     "id": 2177,
@@ -18690,8 +18417,7 @@
     "isRackable": true,
     "rarity": "Lime",
     "name": "Venom Staff",
-    "key": "VenomStaff",
-    "rack": "True"
+    "key": "VenomStaff"
   },
   {
     "id": 2189,
@@ -18987,8 +18713,7 @@
     "isRackable": true,
     "rarity": "Yellow",
     "name": "Pulse Bow",
-    "key": "PulseBow",
-    "rack": "True"
+    "key": "PulseBow"
   },
   {
     "id": 2224,
@@ -19360,8 +19085,7 @@
     "isRackable": true,
     "rarity": "Green",
     "name": "Revolver",
-    "key": "Revolver",
-    "rack": "True"
+    "key": "Revolver"
   },
   {
     "id": 2270,
@@ -19370,8 +19094,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Gatligator",
-    "key": "Gatligator",
-    "rack": "True"
+    "key": "Gatligator"
   },
   {
     "id": 2271,
@@ -19387,8 +19110,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Water Gun",
-    "key": "WaterGun",
-    "rack": "True"
+    "key": "WaterGun"
   },
   {
     "id": 2273,
@@ -19397,8 +19119,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Katana",
-    "key": "Katana",
-    "rack": "True"
+    "key": "Katana"
   },
   {
     "id": 2274,
@@ -19546,8 +19267,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Wood Fishing Pole",
-    "key": "WoodFishingPole",
-    "rack": "True"
+    "key": "WoodFishingPole"
   },
   {
     "id": 2290,
@@ -19555,8 +19275,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Bass",
-    "key": "Bass",
-    "rack": "True"
+    "key": "Bass"
   },
   {
     "id": 2291,
@@ -19564,8 +19283,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Reinforced Fishing Pole",
-    "key": "ReinforcedFishingPole",
-    "rack": "True"
+    "key": "ReinforcedFishingPole"
   },
   {
     "id": 2292,
@@ -19574,8 +19292,7 @@
     "isRackable": true,
     "rarity": "Green",
     "name": "Fiberglass Fishing Pole",
-    "key": "FiberglassFishingPole",
-    "rack": "True"
+    "key": "FiberglassFishingPole"
   },
   {
     "id": 2293,
@@ -19584,8 +19301,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Fisher of Souls",
-    "key": "FisherofSouls",
-    "rack": "True"
+    "key": "FisherofSouls"
   },
   {
     "id": 2294,
@@ -19594,8 +19310,7 @@
     "isRackable": true,
     "rarity": "Orange",
     "name": "Golden Fishing Rod",
-    "key": "GoldenFishingRod",
-    "rack": "True"
+    "key": "GoldenFishingRod"
   },
   {
     "id": 2295,
@@ -19604,8 +19319,7 @@
     "isRackable": true,
     "rarity": "Green",
     "name": "Mechanic\u0027s Rod",
-    "key": "MechanicsRod",
-    "rack": "True"
+    "key": "MechanicsRod"
   },
   {
     "id": 2296,
@@ -19614,8 +19328,7 @@
     "isRackable": true,
     "rarity": "Green",
     "name": "Sitting Duck\u0027s Fishing Pole",
-    "key": "SittingDucksFishingRod",
-    "rack": "True"
+    "key": "SittingDucksFishingRod"
   },
   {
     "id": 2297,
@@ -19623,8 +19336,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Trout",
-    "key": "Trout",
-    "rack": "True"
+    "key": "Trout"
   },
   {
     "id": 2298,
@@ -19632,8 +19344,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Salmon",
-    "key": "Salmon",
-    "rack": "True"
+    "key": "Salmon"
   },
   {
     "id": 2299,
@@ -19641,8 +19352,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Atlantic Cod",
-    "key": "AtlanticCod",
-    "rack": "True"
+    "key": "AtlanticCod"
   },
   {
     "id": 2300,
@@ -19650,8 +19360,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Tuna",
-    "key": "Tuna",
-    "rack": "True"
+    "key": "Tuna"
   },
   {
     "id": 2301,
@@ -19659,8 +19368,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Red Snapper",
-    "key": "RedSnapper",
-    "rack": "True"
+    "key": "RedSnapper"
   },
   {
     "id": 2302,
@@ -19668,8 +19376,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Neon Tetra",
-    "key": "NeonTetra",
-    "rack": "True"
+    "key": "NeonTetra"
   },
   {
     "id": 2303,
@@ -19678,8 +19385,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Armored Cavefish",
-    "key": "ArmoredCavefish",
-    "rack": "True"
+    "key": "ArmoredCavefish"
   },
   {
     "id": 2304,
@@ -19688,8 +19394,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Damselfish",
-    "key": "Damselfish",
-    "rack": "True"
+    "key": "Damselfish"
   },
   {
     "id": 2305,
@@ -19698,8 +19403,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Crimson Tigerfish",
-    "key": "CrimsonTigerfish",
-    "rack": "True"
+    "key": "CrimsonTigerfish"
   },
   {
     "id": 2306,
@@ -19708,8 +19412,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Frost Minnow",
-    "key": "FrostMinnow",
-    "rack": "True"
+    "key": "FrostMinnow"
   },
   {
     "id": 2307,
@@ -19718,8 +19421,7 @@
     "isRackable": true,
     "rarity": "Green",
     "name": "Princess Fish",
-    "key": "PrincessFish",
-    "rack": "True"
+    "key": "PrincessFish"
   },
   {
     "id": 2308,
@@ -19728,8 +19430,7 @@
     "isRackable": true,
     "rarity": "Orange",
     "name": "Golden Carp",
-    "key": "GoldenCarp",
-    "rack": "True"
+    "key": "GoldenCarp"
   },
   {
     "id": 2309,
@@ -19738,8 +19439,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Specular Fish",
-    "key": "SpecularFish",
-    "rack": "True"
+    "key": "SpecularFish"
   },
   {
     "id": 2310,
@@ -19748,8 +19448,7 @@
     "isRackable": true,
     "rarity": "Orange",
     "name": "Prismite",
-    "key": "Prismite",
-    "rack": "True"
+    "key": "Prismite"
   },
   {
     "id": 2311,
@@ -19758,8 +19457,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Variegated Lardfish",
-    "key": "VariegatedLardfish",
-    "rack": "True"
+    "key": "VariegatedLardfish"
   },
   {
     "id": 2312,
@@ -19768,8 +19466,7 @@
     "isRackable": true,
     "rarity": "Green",
     "name": "Flarefin Koi",
-    "key": "FlarefinKoi",
-    "rack": "True"
+    "key": "FlarefinKoi"
   },
   {
     "id": 2313,
@@ -19778,8 +19475,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Double Cod",
-    "key": "DoubleCod",
-    "rack": "True"
+    "key": "DoubleCod"
   },
   {
     "id": 2314,
@@ -19788,8 +19484,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Honeyfin",
-    "key": "Honeyfin",
-    "rack": "True"
+    "key": "Honeyfin"
   },
   {
     "id": 2315,
@@ -19798,8 +19493,7 @@
     "isRackable": true,
     "rarity": "Green",
     "name": "Obsidifish",
-    "key": "Obsidifish",
-    "rack": "True"
+    "key": "Obsidifish"
   },
   {
     "id": 2316,
@@ -19807,8 +19501,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Shrimp",
-    "key": "Shrimp",
-    "rack": "True"
+    "key": "Shrimp"
   },
   {
     "id": 2317,
@@ -19817,8 +19510,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Chaos Fish",
-    "key": "ChaosFish",
-    "rack": "True"
+    "key": "ChaosFish"
   },
   {
     "id": 2318,
@@ -19827,8 +19519,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Ebonkoi",
-    "key": "Ebonkoi",
-    "rack": "True"
+    "key": "Ebonkoi"
   },
   {
     "id": 2319,
@@ -19837,8 +19528,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Hemopiranha",
-    "key": "Hemopiranha",
-    "rack": "True"
+    "key": "Hemopiranha"
   },
   {
     "id": 2320,
@@ -19847,8 +19537,7 @@
     "isRackable": true,
     "rarity": "Orange",
     "name": "Rockfish",
-    "key": "Rockfish",
-    "rack": "True"
+    "key": "Rockfish"
   },
   {
     "id": 2321,
@@ -19857,8 +19546,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Stinkfish",
-    "key": "Stinkfish",
-    "rack": "True"
+    "key": "Stinkfish"
   },
   {
     "id": 2322,
@@ -19931,8 +19619,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Purple Clubberfish",
-    "key": "PurpleClubberfish",
-    "rack": "True"
+    "key": "PurpleClubberfish"
   },
   {
     "id": 2331,
@@ -19941,8 +19628,7 @@
     "isRackable": true,
     "rarity": "Lime",
     "name": "Obsidian Swordfish",
-    "key": "ObsidianSwordfish",
-    "rack": "True"
+    "key": "ObsidianSwordfish"
   },
   {
     "id": 2332,
@@ -19951,8 +19637,7 @@
     "isRackable": true,
     "rarity": "Green",
     "name": "Swordfish",
-    "key": "Swordfish",
-    "rack": "True"
+    "key": "Swordfish"
   },
   {
     "id": 2333,
@@ -20028,8 +19713,7 @@
     "isRackable": true,
     "rarity": "Orange",
     "name": "Reaver Shark",
-    "key": "ReaverShark",
-    "rack": "True"
+    "key": "ReaverShark"
   },
   {
     "id": 2342,
@@ -20038,8 +19722,7 @@
     "isRackable": true,
     "rarity": "Orange",
     "name": "Sawtooth Shark",
-    "key": "SawtoothShark",
-    "rack": "True"
+    "key": "SawtoothShark"
   },
   {
     "id": 2343,
@@ -20217,8 +19900,7 @@
     "isRackable": true,
     "rarity": "Orange",
     "name": "Hornet Staff",
-    "key": "HornetStaff",
-    "rack": "True"
+    "key": "HornetStaff"
   },
   {
     "id": 2365,
@@ -20227,8 +19909,7 @@
     "isRackable": true,
     "rarity": "Orange",
     "name": "Imp Staff",
-    "key": "ImpStaff",
-    "rack": "True"
+    "key": "ImpStaff"
   },
   {
     "id": 2366,
@@ -20237,8 +19918,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Queen Spider Staff",
-    "key": "QueenSpiderStaff",
-    "rack": "True"
+    "key": "QueenSpiderStaff"
   },
   {
     "id": 2367,
@@ -20682,8 +20362,7 @@
     "isRackable": true,
     "rarity": "Orange",
     "name": "Zephyr Fish",
-    "key": "ZephyrFish",
-    "rack": "True"
+    "key": "ZephyrFish"
   },
   {
     "id": 2421,
@@ -20692,8 +20371,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Fleshcatcher",
-    "key": "Fleshcatcher",
-    "rack": "True"
+    "key": "Fleshcatcher"
   },
   {
     "id": 2422,
@@ -20702,8 +20380,7 @@
     "isRackable": true,
     "rarity": "Orange",
     "name": "Hotline Fishing Hook",
-    "key": "HotlineFishingHook",
-    "rack": "True"
+    "key": "HotlineFishingHook"
   },
   {
     "id": 2423,
@@ -20722,8 +20399,7 @@
     "isRackable": true,
     "rarity": "Orange",
     "name": "Anchor",
-    "key": "Anchor",
-    "rack": "True"
+    "key": "Anchor"
   },
   {
     "id": 2425,
@@ -20825,8 +20501,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Blue Jellyfish",
-    "key": "BlueJellyfish",
-    "rack": "True"
+    "key": "BlueJellyfish"
   },
   {
     "id": 2437,
@@ -20835,8 +20510,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Green Jellyfish",
-    "key": "GreenJellyfish",
-    "rack": "True"
+    "key": "GreenJellyfish"
   },
   {
     "id": 2438,
@@ -20845,8 +20519,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Pink Jellyfish",
-    "key": "PinkJellyfish",
-    "rack": "True"
+    "key": "PinkJellyfish"
   },
   {
     "id": 2439,
@@ -20943,8 +20616,7 @@
     "isRackable": true,
     "rarity": "Quest",
     "name": "Batfish",
-    "key": "Batfish",
-    "rack": "True"
+    "key": "Batfish"
   },
   {
     "id": 2451,
@@ -20953,8 +20625,7 @@
     "isRackable": true,
     "rarity": "Quest",
     "name": "Bumblebee Tuna",
-    "key": "BumblebeeTuna",
-    "rack": "True"
+    "key": "BumblebeeTuna"
   },
   {
     "id": 2452,
@@ -20963,8 +20634,7 @@
     "isRackable": true,
     "rarity": "Quest",
     "name": "Catfish",
-    "key": "Catfish",
-    "rack": "True"
+    "key": "Catfish"
   },
   {
     "id": 2453,
@@ -20973,8 +20643,7 @@
     "isRackable": true,
     "rarity": "Quest",
     "name": "Cloudfish",
-    "key": "Cloudfish",
-    "rack": "True"
+    "key": "Cloudfish"
   },
   {
     "id": 2454,
@@ -20983,8 +20652,7 @@
     "isRackable": true,
     "rarity": "Quest",
     "name": "Cursedfish",
-    "key": "Cursedfish",
-    "rack": "True"
+    "key": "Cursedfish"
   },
   {
     "id": 2455,
@@ -20993,8 +20661,7 @@
     "isRackable": true,
     "rarity": "Quest",
     "name": "Dirtfish",
-    "key": "Dirtfish",
-    "rack": "True"
+    "key": "Dirtfish"
   },
   {
     "id": 2456,
@@ -21003,8 +20670,7 @@
     "isRackable": true,
     "rarity": "Quest",
     "name": "Dynamite Fish",
-    "key": "DynamiteFish",
-    "rack": "True"
+    "key": "DynamiteFish"
   },
   {
     "id": 2457,
@@ -21013,8 +20679,7 @@
     "isRackable": true,
     "rarity": "Quest",
     "name": "Eater of Plankton",
-    "key": "EaterofPlankton",
-    "rack": "True"
+    "key": "EaterofPlankton"
   },
   {
     "id": 2458,
@@ -21023,8 +20688,7 @@
     "isRackable": true,
     "rarity": "Quest",
     "name": "Fallen Starfish",
-    "key": "FallenStarfish",
-    "rack": "True"
+    "key": "FallenStarfish"
   },
   {
     "id": 2459,
@@ -21033,8 +20697,7 @@
     "isRackable": true,
     "rarity": "Quest",
     "name": "The Fish of Cthulhu",
-    "key": "TheFishofCthulu",
-    "rack": "True"
+    "key": "TheFishofCthulu"
   },
   {
     "id": 2460,
@@ -21043,8 +20706,7 @@
     "isRackable": true,
     "rarity": "Quest",
     "name": "Fishotron",
-    "key": "Fishotron",
-    "rack": "True"
+    "key": "Fishotron"
   },
   {
     "id": 2461,
@@ -21053,8 +20715,7 @@
     "isRackable": true,
     "rarity": "Quest",
     "name": "Harpyfish",
-    "key": "Harpyfish",
-    "rack": "True"
+    "key": "Harpyfish"
   },
   {
     "id": 2462,
@@ -21063,8 +20724,7 @@
     "isRackable": true,
     "rarity": "Quest",
     "name": "Hungerfish",
-    "key": "Hungerfish",
-    "rack": "True"
+    "key": "Hungerfish"
   },
   {
     "id": 2463,
@@ -21073,8 +20733,7 @@
     "isRackable": true,
     "rarity": "Quest",
     "name": "Ichorfish",
-    "key": "Ichorfish",
-    "rack": "True"
+    "key": "Ichorfish"
   },
   {
     "id": 2464,
@@ -21083,8 +20742,7 @@
     "isRackable": true,
     "rarity": "Quest",
     "name": "Jewelfish",
-    "key": "Jewelfish",
-    "rack": "True"
+    "key": "Jewelfish"
   },
   {
     "id": 2465,
@@ -21093,8 +20751,7 @@
     "isRackable": true,
     "rarity": "Quest",
     "name": "Mirage Fish",
-    "key": "MirageFish",
-    "rack": "True"
+    "key": "MirageFish"
   },
   {
     "id": 2466,
@@ -21103,8 +20760,7 @@
     "isRackable": true,
     "rarity": "Quest",
     "name": "Mutant Flinxfin",
-    "key": "MutantFlinxfin",
-    "rack": "True"
+    "key": "MutantFlinxfin"
   },
   {
     "id": 2467,
@@ -21113,8 +20769,7 @@
     "isRackable": true,
     "rarity": "Quest",
     "name": "Pengfish",
-    "key": "Pengfish",
-    "rack": "True"
+    "key": "Pengfish"
   },
   {
     "id": 2468,
@@ -21123,8 +20778,7 @@
     "isRackable": true,
     "rarity": "Quest",
     "name": "Pixiefish",
-    "key": "Pixiefish",
-    "rack": "True"
+    "key": "Pixiefish"
   },
   {
     "id": 2469,
@@ -21133,8 +20787,7 @@
     "isRackable": true,
     "rarity": "Quest",
     "name": "Spiderfish",
-    "key": "Spiderfish",
-    "rack": "True"
+    "key": "Spiderfish"
   },
   {
     "id": 2470,
@@ -21143,8 +20796,7 @@
     "isRackable": true,
     "rarity": "Quest",
     "name": "Tundra Trout",
-    "key": "TundraTrout",
-    "rack": "True"
+    "key": "TundraTrout"
   },
   {
     "id": 2471,
@@ -21153,8 +20805,7 @@
     "isRackable": true,
     "rarity": "Quest",
     "name": "Unicorn Fish",
-    "key": "UnicornFish",
-    "rack": "True"
+    "key": "UnicornFish"
   },
   {
     "id": 2472,
@@ -21163,8 +20814,7 @@
     "isRackable": true,
     "rarity": "Quest",
     "name": "Guide Voodoo Fish",
-    "key": "GuideVoodooFish",
-    "rack": "True"
+    "key": "GuideVoodooFish"
   },
   {
     "id": 2473,
@@ -21173,8 +20823,7 @@
     "isRackable": true,
     "rarity": "Quest",
     "name": "Wyverntail",
-    "key": "Wyverntail",
-    "rack": "True"
+    "key": "Wyverntail"
   },
   {
     "id": 2474,
@@ -21183,8 +20832,7 @@
     "isRackable": true,
     "rarity": "Quest",
     "name": "Zombie Fish",
-    "key": "ZombieFish",
-    "rack": "True"
+    "key": "ZombieFish"
   },
   {
     "id": 2475,
@@ -21193,8 +20841,7 @@
     "isRackable": true,
     "rarity": "Quest",
     "name": "Amanita Fungifin",
-    "key": "AmanitaFungifin",
-    "rack": "True"
+    "key": "AmanitaFungifin"
   },
   {
     "id": 2476,
@@ -21203,8 +20850,7 @@
     "isRackable": true,
     "rarity": "Quest",
     "name": "Angelfish",
-    "key": "Angelfish",
-    "rack": "True"
+    "key": "Angelfish"
   },
   {
     "id": 2477,
@@ -21213,8 +20859,7 @@
     "isRackable": true,
     "rarity": "Quest",
     "name": "Bloody Manowar",
-    "key": "BloodyManowar",
-    "rack": "True"
+    "key": "BloodyManowar"
   },
   {
     "id": 2478,
@@ -21223,8 +20868,7 @@
     "isRackable": true,
     "rarity": "Quest",
     "name": "Bonefish",
-    "key": "Bonefish",
-    "rack": "True"
+    "key": "Bonefish"
   },
   {
     "id": 2479,
@@ -21233,8 +20877,7 @@
     "isRackable": true,
     "rarity": "Quest",
     "name": "Bunnyfish",
-    "key": "Bunnyfish",
-    "rack": "True"
+    "key": "Bunnyfish"
   },
   {
     "id": 2480,
@@ -21243,8 +20886,7 @@
     "isRackable": true,
     "rarity": "Quest",
     "name": "Cap\u0027n Tunabeard",
-    "key": "CapnTunabeard",
-    "rack": "True"
+    "key": "CapnTunabeard"
   },
   {
     "id": 2481,
@@ -21253,8 +20895,7 @@
     "isRackable": true,
     "rarity": "Quest",
     "name": "Clownfish",
-    "key": "Clownfish",
-    "rack": "True"
+    "key": "Clownfish"
   },
   {
     "id": 2482,
@@ -21263,8 +20904,7 @@
     "isRackable": true,
     "rarity": "Quest",
     "name": "Demonic Hellfish",
-    "key": "DemonicHellfish",
-    "rack": "True"
+    "key": "DemonicHellfish"
   },
   {
     "id": 2483,
@@ -21273,8 +20913,7 @@
     "isRackable": true,
     "rarity": "Quest",
     "name": "Derpfish",
-    "key": "Derpfish",
-    "rack": "True"
+    "key": "Derpfish"
   },
   {
     "id": 2484,
@@ -21283,8 +20922,7 @@
     "isRackable": true,
     "rarity": "Quest",
     "name": "Fishron",
-    "key": "Fishron",
-    "rack": "True"
+    "key": "Fishron"
   },
   {
     "id": 2485,
@@ -21293,8 +20931,7 @@
     "isRackable": true,
     "rarity": "Quest",
     "name": "Infected Scabbardfish",
-    "key": "InfectedScabbardfish",
-    "rack": "True"
+    "key": "InfectedScabbardfish"
   },
   {
     "id": 2486,
@@ -21303,8 +20940,7 @@
     "isRackable": true,
     "rarity": "Quest",
     "name": "Mudfish",
-    "key": "Mudfish",
-    "rack": "True"
+    "key": "Mudfish"
   },
   {
     "id": 2487,
@@ -21313,8 +20949,7 @@
     "isRackable": true,
     "rarity": "Quest",
     "name": "Slimefish",
-    "key": "Slimefish",
-    "rack": "True"
+    "key": "Slimefish"
   },
   {
     "id": 2488,
@@ -21323,8 +20958,7 @@
     "isRackable": true,
     "rarity": "Quest",
     "name": "Tropical Barracuda",
-    "key": "TropicalBarracuda",
-    "rack": "True"
+    "key": "TropicalBarracuda"
   },
   {
     "id": 2489,
@@ -21547,8 +21181,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Palm Wood Bow",
-    "key": "PalmWoodBow",
-    "rack": "True"
+    "key": "PalmWoodBow"
   },
   {
     "id": 2516,
@@ -21556,8 +21189,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Palm Wood Hammer",
-    "key": "PalmWoodHammer",
-    "rack": "True"
+    "key": "PalmWoodHammer"
   },
   {
     "id": 2517,
@@ -21565,8 +21197,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Palm Wood Sword",
-    "key": "PalmWoodSword",
-    "rack": "True"
+    "key": "PalmWoodSword"
   },
   {
     "id": 2518,
@@ -21711,8 +21342,7 @@
     "isRackable": true,
     "rarity": "Pink",
     "name": "Optic Staff",
-    "key": "OpticStaff",
-    "rack": "True"
+    "key": "OpticStaff"
   },
   {
     "id": 2536,
@@ -21841,8 +21471,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Spider Staff",
-    "key": "SpiderStaff",
-    "rack": "True"
+    "key": "SpiderStaff"
   },
   {
     "id": 2552,
@@ -22107,8 +21736,7 @@
     "isRackable": true,
     "rarity": "Pink",
     "name": "Pirate Staff",
-    "key": "PirateStaff",
-    "rack": "True"
+    "key": "PirateStaff"
   },
   {
     "id": 2585,
@@ -22124,8 +21752,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Sticky Grenade",
-    "key": "StickyGrenade",
-    "rack": "True"
+    "key": "StickyGrenade"
   },
   {
     "id": 2587,
@@ -22160,8 +21787,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Molotov Cocktail",
-    "key": "MolotovCocktail",
-    "rack": "True"
+    "key": "MolotovCocktail"
   },
   {
     "id": 2591,
@@ -22306,8 +21932,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Falcon Blade",
-    "key": "FalconBlade",
-    "rack": "True"
+    "key": "FalconBlade"
   },
   {
     "id": 2609,
@@ -22325,8 +21950,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Slime Gun",
-    "key": "SlimeGun",
-    "rack": "True"
+    "key": "SlimeGun"
   },
   {
     "id": 2611,
@@ -22335,8 +21959,7 @@
     "isRackable": true,
     "rarity": "Yellow",
     "name": "Flairoon",
-    "key": "Flairon",
-    "rack": "True"
+    "key": "Flairon"
   },
   {
     "id": 2612,
@@ -22417,8 +22040,7 @@
     "isRackable": true,
     "rarity": "Yellow",
     "name": "Tempest Staff",
-    "key": "TempestStaff",
-    "rack": "True"
+    "key": "TempestStaff"
   },
   {
     "id": 2622,
@@ -22427,8 +22049,7 @@
     "isRackable": true,
     "rarity": "Yellow",
     "name": "Razorblade Typhoon",
-    "key": "RazorbladeTyphoon",
-    "rack": "True"
+    "key": "RazorbladeTyphoon"
   },
   {
     "id": 2623,
@@ -22437,8 +22058,7 @@
     "isRackable": true,
     "rarity": "Yellow",
     "name": "Bubble Gun",
-    "key": "BubbleGun",
-    "rack": "True"
+    "key": "BubbleGun"
   },
   {
     "id": 2624,
@@ -22447,8 +22067,7 @@
     "isRackable": true,
     "rarity": "Yellow",
     "name": "Tsunami",
-    "key": "Tsunami",
-    "rack": "True"
+    "key": "Tsunami"
   },
   {
     "id": 2625,
@@ -23421,8 +23040,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Boreal Wood Sword",
-    "key": "BorealWoodSword",
-    "rack": "True"
+    "key": "BorealWoodSword"
   },
   {
     "id": 2746,
@@ -23430,8 +23048,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Boreal Wood Hammer",
-    "key": "BorealWoodHammer",
-    "rack": "True"
+    "key": "BorealWoodHammer"
   },
   {
     "id": 2747,
@@ -23439,8 +23056,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Boreal Wood Bow",
-    "key": "BorealWoodBow",
-    "rack": "True"
+    "key": "BorealWoodBow"
   },
   {
     "id": 2748,
@@ -23457,8 +23073,7 @@
     "isRackable": true,
     "rarity": "Yellow",
     "name": "Xeno Staff",
-    "key": "XenoStaff",
-    "rack": "True"
+    "key": "XenoStaff"
   },
   {
     "id": 2750,
@@ -23467,8 +23082,7 @@
     "isRackable": true,
     "rarity": "Pink",
     "name": "Meteor Staff",
-    "key": "MeteorStaff",
-    "rack": "True"
+    "key": "MeteorStaff"
   },
   {
     "id": 2751,
@@ -23659,8 +23273,7 @@
     "isRackable": true,
     "rarity": "Red",
     "name": "Vortex Drill",
-    "key": "VortexDrill",
-    "rack": "True"
+    "key": "VortexDrill"
   },
   {
     "id": 2776,
@@ -23669,8 +23282,7 @@
     "isRackable": true,
     "rarity": "Red",
     "name": "Vortex Pickaxe",
-    "key": "VortexPickaxe",
-    "rack": "True"
+    "key": "VortexPickaxe"
   },
   {
     "id": 2779,
@@ -23679,8 +23291,7 @@
     "isRackable": true,
     "rarity": "Red",
     "name": "Nebula Drill",
-    "key": "NebulaDrill",
-    "rack": "True"
+    "key": "NebulaDrill"
   },
   {
     "id": 2781,
@@ -23689,8 +23300,7 @@
     "isRackable": true,
     "rarity": "Red",
     "name": "Nebula Pickaxe",
-    "key": "NebulaPickaxe",
-    "rack": "True"
+    "key": "NebulaPickaxe"
   },
   {
     "id": 2784,
@@ -23699,8 +23309,7 @@
     "isRackable": true,
     "rarity": "Red",
     "name": "Solar Flare Drill",
-    "key": "SolarFlareDrill",
-    "rack": "True"
+    "key": "SolarFlareDrill"
   },
   {
     "id": 2786,
@@ -23709,8 +23318,7 @@
     "isRackable": true,
     "rarity": "Red",
     "name": "Solar Flare Pickaxe",
-    "key": "SolarFlarePickaxe",
-    "rack": "True"
+    "key": "SolarFlarePickaxe"
   },
   {
     "id": 2787,
@@ -23783,8 +23391,7 @@
     "isRackable": true,
     "rarity": "Yellow",
     "name": "Laser Machinegun",
-    "key": "LaserMachinegun",
-    "rack": "True"
+    "key": "LaserMachinegun"
   },
   {
     "id": 2796,
@@ -23793,8 +23400,7 @@
     "isRackable": true,
     "rarity": "Yellow",
     "name": "Electrosphere Launcher",
-    "key": "ElectrosphereLauncher",
-    "rack": "True"
+    "key": "ElectrosphereLauncher"
   },
   {
     "id": 2797,
@@ -23803,8 +23409,7 @@
     "isRackable": true,
     "rarity": "Yellow",
     "name": "Xenopopper",
-    "key": "Xenopopper",
-    "rack": "True"
+    "key": "Xenopopper"
   },
   {
     "id": 2798,
@@ -23813,8 +23418,7 @@
     "isRackable": true,
     "rarity": "Yellow",
     "name": "Laser Drill",
-    "key": "LaserDrill",
-    "rack": "True"
+    "key": "LaserDrill"
   },
   {
     "id": 2799,
@@ -24480,8 +24084,7 @@
     "isRackable": true,
     "rarity": "Yellow",
     "name": "Influx Waver",
-    "key": "InfluxWaver",
-    "rack": "True"
+    "key": "InfluxWaver"
   },
   {
     "id": 2882,
@@ -24490,8 +24093,7 @@
     "isRackable": true,
     "rarity": "Yellow",
     "name": "Charged Blaster Cannon",
-    "key": "ChargedBlasterCannon",
-    "rack": "True"
+    "key": "ChargedBlasterCannon"
   },
   {
     "id": 2883,
@@ -24538,8 +24140,7 @@
     "isRackable": true,
     "rarity": "Orange",
     "name": "The Bee\u0027s Knees",
-    "key": "BeesKnees",
-    "rack": "True"
+    "key": "BeesKnees"
   },
   {
     "id": 2889,
@@ -24618,8 +24219,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Sticky Dynamite",
-    "key": "StickyDynamite",
-    "rack": "True"
+    "key": "StickyDynamite"
   },
   {
     "id": 2897,
@@ -25697,8 +25297,7 @@
     "isRackable": true,
     "rarity": "Pink",
     "name": "Life Drain",
-    "key": "SoulDrain",
-    "rack": "True"
+    "key": "SoulDrain"
   },
   {
     "id": 3007,
@@ -25707,8 +25306,7 @@
     "isRackable": true,
     "rarity": "Pink",
     "name": "Dart Pistol",
-    "key": "DartPistol",
-    "rack": "True"
+    "key": "DartPistol"
   },
   {
     "id": 3008,
@@ -25717,8 +25315,7 @@
     "isRackable": true,
     "rarity": "Pink",
     "name": "Dart Rifle",
-    "key": "DartRifle",
-    "rack": "True"
+    "key": "DartRifle"
   },
   {
     "id": 3009,
@@ -25751,8 +25348,7 @@
     "isRackable": true,
     "rarity": "Pink",
     "name": "Chain Guillotines",
-    "key": "ChainGuillotines",
-    "rack": "True"
+    "key": "ChainGuillotines"
   },
   {
     "id": 3013,
@@ -25761,8 +25357,7 @@
     "isRackable": true,
     "rarity": "Pink",
     "name": "Fetid Baghnakhs",
-    "key": "FetidBaghnakhs",
-    "rack": "True"
+    "key": "FetidBaghnakhs"
   },
   {
     "id": 3014,
@@ -25771,8 +25366,7 @@
     "isRackable": true,
     "rarity": "Pink",
     "name": "Clinger Staff",
-    "key": "ClingerStaff",
-    "rack": "True"
+    "key": "ClingerStaff"
   },
   {
     "id": 3015,
@@ -25809,8 +25403,7 @@
     "isRackable": true,
     "rarity": "Pink",
     "name": "Seedler",
-    "key": "Seedler",
-    "rack": "True"
+    "key": "Seedler"
   },
   {
     "id": 3019,
@@ -25819,8 +25412,7 @@
     "isRackable": true,
     "rarity": "Orange",
     "name": "Hellwing Bow",
-    "key": "HellwingBow",
-    "rack": "True"
+    "key": "HellwingBow"
   },
   {
     "id": 3020,
@@ -25901,8 +25493,7 @@
     "isRackable": true,
     "rarity": "LightPurple",
     "name": "Daedalus Stormbow",
-    "key": "DaedalusStormbow",
-    "rack": "True"
+    "key": "DaedalusStormbow"
   },
   {
     "id": 3030,
@@ -25911,8 +25502,7 @@
     "isRackable": true,
     "rarity": "LightPurple",
     "name": "Flying Knife",
-    "key": "FlyingKnife",
-    "rack": "True"
+    "key": "FlyingKnife"
   },
   {
     "id": 3031,
@@ -26089,8 +25679,7 @@
     "isRackable": true,
     "rarity": "Pink",
     "name": "Crystal Vile Shard",
-    "key": "CrystalVileShard",
-    "rack": "True"
+    "key": "CrystalVileShard"
   },
   {
     "id": 3052,
@@ -26099,8 +25688,7 @@
     "isRackable": true,
     "rarity": "Pink",
     "name": "Shadowflame Bow",
-    "key": "ShadowFlameBow",
-    "rack": "True"
+    "key": "ShadowFlameBow"
   },
   {
     "id": 3053,
@@ -26109,8 +25697,7 @@
     "isRackable": true,
     "rarity": "Pink",
     "name": "Shadowflame Hex Doll",
-    "key": "ShadowFlameHexDoll",
-    "rack": "True"
+    "key": "ShadowFlameHexDoll"
   },
   {
     "id": 3054,
@@ -26119,8 +25706,7 @@
     "isRackable": true,
     "rarity": "Pink",
     "name": "Shadowflame Knife",
-    "key": "ShadowFlameKnife",
-    "rack": "True"
+    "key": "ShadowFlameKnife"
   },
   {
     "id": 3055,
@@ -26195,8 +25781,7 @@
     "isRackable": true,
     "rarity": "Red",
     "name": "Meowmere",
-    "key": "Meowmere",
-    "rack": "True"
+    "key": "Meowmere"
   },
   {
     "id": 3064,
@@ -26214,8 +25799,7 @@
     "isRackable": true,
     "rarity": "Red",
     "name": "Star Wrath",
-    "key": "StarWrath",
-    "rack": "True"
+    "key": "StarWrath"
   },
   {
     "id": 3066,
@@ -26249,8 +25833,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Wand of Sparking",
-    "key": "WandofSparking",
-    "rack": "True"
+    "key": "WandofSparking"
   },
   {
     "id": 3070,
@@ -26455,8 +26038,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Javelin",
-    "key": "Javelin",
-    "rack": "True"
+    "key": "Javelin"
   },
   {
     "id": 3095,
@@ -26493,8 +26075,7 @@
     "isRackable": true,
     "rarity": "Yellow",
     "name": "Butcher\u0027s Chainsaw",
-    "key": "ButchersChainsaw",
-    "rack": "True"
+    "key": "ButchersChainsaw"
   },
   {
     "id": 3099,
@@ -26553,8 +26134,7 @@
     "isRackable": true,
     "rarity": "Yellow",
     "name": "Toxic Flask",
-    "key": "ToxicFlask",
-    "rack": "True"
+    "key": "ToxicFlask"
   },
   {
     "id": 3106,
@@ -26563,8 +26143,7 @@
     "isRackable": true,
     "rarity": "Yellow",
     "name": "Psycho Knife",
-    "key": "PsychoKnife",
-    "rack": "True"
+    "key": "PsychoKnife"
   },
   {
     "id": 3107,
@@ -26573,8 +26152,7 @@
     "isRackable": true,
     "rarity": "Yellow",
     "name": "Nail Gun",
-    "key": "NailGun",
-    "rack": "True"
+    "key": "NailGun"
   },
   {
     "id": 3108,
@@ -26638,8 +26216,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Bouncy Bomb",
-    "key": "BouncyBomb",
-    "rack": "True"
+    "key": "BouncyBomb"
   },
   {
     "id": 3116,
@@ -26647,8 +26224,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Bouncy Grenade",
-    "key": "BouncyGrenade",
-    "rack": "True"
+    "key": "BouncyGrenade"
   },
   {
     "id": 3117,
@@ -27304,8 +26880,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Bomb Fish",
-    "key": "BombFish",
-    "rack": "True"
+    "key": "BombFish"
   },
   {
     "id": 3197,
@@ -27314,8 +26889,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Frost Daggerfish",
-    "key": "FrostDaggerfish",
-    "rack": "True"
+    "key": "FrostDaggerfish"
   },
   {
     "id": 3198,
@@ -27424,8 +26998,7 @@
     "isRackable": true,
     "rarity": "Pink",
     "name": "Crystal Serpent",
-    "key": "CrystalSerpent",
-    "rack": "True"
+    "key": "CrystalSerpent"
   },
   {
     "id": 3210,
@@ -27434,8 +27007,7 @@
     "isRackable": true,
     "rarity": "Pink",
     "name": "Toxikarp",
-    "key": "Toxikarp",
-    "rack": "True"
+    "key": "Toxikarp"
   },
   {
     "id": 3211,
@@ -27444,8 +27016,7 @@
     "isRackable": true,
     "rarity": "Pink",
     "name": "Bladetongue",
-    "key": "Bladetongue",
-    "rack": "True"
+    "key": "Bladetongue"
   },
   {
     "id": 3212,
@@ -27565,7 +27136,6 @@
     "name": "Balloon Pufferfish",
     "key": "BalloonPufferfish",
     "isAccessory": true,
-    "rack": "True",
     "balloonSlot": 11
   },
   {
@@ -27776,8 +27346,7 @@
     "isRackable": true,
     "rarity": "Yellow",
     "name": "Deadly Sphere Staff",
-    "key": "DeadlySphereStaff",
-    "rack": "True"
+    "key": "DeadlySphereStaff"
   },
   {
     "id": 3250,
@@ -27857,8 +27426,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Slap Hand",
-    "key": "SlapHand",
-    "rack": "True"
+    "key": "SlapHand"
   },
   {
     "id": 3259,
@@ -27893,8 +27461,7 @@
     "isRackable": true,
     "rarity": "Green",
     "name": "Code 1",
-    "key": "Code1",
-    "rack": "True"
+    "key": "Code1"
   },
   {
     "id": 3263,
@@ -27955,8 +27522,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Medusa Head",
-    "key": "MedusaHead",
-    "rack": "True"
+    "key": "MedusaHead"
   },
   {
     "id": 3270,
@@ -28028,8 +27594,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Wooden Yoyo",
-    "key": "WoodYoyo",
-    "rack": "True"
+    "key": "WoodYoyo"
   },
   {
     "id": 3279,
@@ -28038,8 +27603,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Malaise",
-    "key": "CorruptYoyo",
-    "rack": "True"
+    "key": "CorruptYoyo"
   },
   {
     "id": 3280,
@@ -28048,8 +27612,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Artery",
-    "key": "CrimsonYoyo",
-    "rack": "True"
+    "key": "CrimsonYoyo"
   },
   {
     "id": 3281,
@@ -28058,8 +27621,7 @@
     "isRackable": true,
     "rarity": "Orange",
     "name": "Amazon",
-    "key": "JungleYoyo",
-    "rack": "True"
+    "key": "JungleYoyo"
   },
   {
     "id": 3282,
@@ -28068,8 +27630,7 @@
     "isRackable": true,
     "rarity": "Orange",
     "name": "Cascade",
-    "key": "Cascade",
-    "rack": "True"
+    "key": "Cascade"
   },
   {
     "id": 3283,
@@ -28078,8 +27639,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Chik",
-    "key": "Chik",
-    "rack": "True"
+    "key": "Chik"
   },
   {
     "id": 3284,
@@ -28088,8 +27648,7 @@
     "isRackable": true,
     "rarity": "Pink",
     "name": "Code 2",
-    "key": "Code2",
-    "rack": "True"
+    "key": "Code2"
   },
   {
     "id": 3285,
@@ -28098,8 +27657,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Rally",
-    "key": "Rally",
-    "rack": "True"
+    "key": "Rally"
   },
   {
     "id": 3286,
@@ -28108,8 +27666,7 @@
     "isRackable": true,
     "rarity": "Lime",
     "name": "Yelets",
-    "key": "Yelets",
-    "rack": "True"
+    "key": "Yelets"
   },
   {
     "id": 3287,
@@ -28118,8 +27675,7 @@
     "isRackable": true,
     "rarity": "Cyan",
     "name": "Red\u0027s Throw",
-    "key": "RedsYoyo",
-    "rack": "True"
+    "key": "RedsYoyo"
   },
   {
     "id": 3288,
@@ -28128,8 +27684,7 @@
     "isRackable": true,
     "rarity": "Cyan",
     "name": "Valkyrie Yoyo",
-    "key": "ValkyrieYoyo",
-    "rack": "True"
+    "key": "ValkyrieYoyo"
   },
   {
     "id": 3289,
@@ -28138,8 +27693,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Amarok",
-    "key": "Amarok",
-    "rack": "True"
+    "key": "Amarok"
   },
   {
     "id": 3290,
@@ -28148,8 +27702,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Hel-Fire",
-    "key": "HelFire",
-    "rack": "True"
+    "key": "HelFire"
   },
   {
     "id": 3291,
@@ -28158,8 +27711,7 @@
     "isRackable": true,
     "rarity": "Yellow",
     "name": "Kraken",
-    "key": "Kraken",
-    "rack": "True"
+    "key": "Kraken"
   },
   {
     "id": 3292,
@@ -28168,8 +27720,7 @@
     "isRackable": true,
     "rarity": "Yellow",
     "name": "The Eye of Cthulhu",
-    "key": "TheEyeOfCthulhu",
-    "rack": "True"
+    "key": "TheEyeOfCthulhu"
   },
   {
     "id": 3293,
@@ -28376,8 +27927,7 @@
     "isRackable": true,
     "rarity": "Orange",
     "name": "Format:C",
-    "key": "FormatC",
-    "rack": "True"
+    "key": "FormatC"
   },
   {
     "id": 3316,
@@ -28386,8 +27936,7 @@
     "isRackable": true,
     "rarity": "Orange",
     "name": "Gradient",
-    "key": "Gradient",
-    "rack": "True"
+    "key": "Gradient"
   },
   {
     "id": 3317,
@@ -28396,8 +27945,7 @@
     "isRackable": true,
     "rarity": "Orange",
     "name": "Valor",
-    "key": "Valor",
-    "rack": "True"
+    "key": "Valor"
   },
   {
     "id": 3318,
@@ -28661,8 +28209,7 @@
     "isRackable": true,
     "rarity": "Green",
     "name": "Exotic Scimitar",
-    "key": "DyeTradersScimitar",
-    "rack": "True"
+    "key": "DyeTradersScimitar"
   },
   {
     "id": 3350,
@@ -28671,8 +28218,7 @@
     "isRackable": true,
     "rarity": "Green",
     "name": "Paintball Gun",
-    "key": "PainterPaintballGun",
-    "rack": "True"
+    "key": "PainterPaintballGun"
   },
   {
     "id": 3351,
@@ -28681,8 +28227,7 @@
     "isRackable": true,
     "rarity": "Orange",
     "name": "Classy Cane",
-    "key": "TaxCollectorsStickOfDoom",
-    "rack": "True"
+    "key": "TaxCollectorsStickOfDoom"
   },
   {
     "id": 3352,
@@ -28691,8 +28236,7 @@
     "isRackable": true,
     "rarity": "Green",
     "name": "Stylish Scissors",
-    "key": "StylistKilLaKillScissorsIWish",
-    "rack": "True"
+    "key": "StylistKilLaKillScissorsIWish"
   },
   {
     "id": 3353,
@@ -28833,8 +28377,7 @@
     "isRackable": true,
     "rarity": "Cyan",
     "name": "Arkhalis",
-    "key": "Arkhalis",
-    "rack": "True"
+    "key": "Arkhalis"
   },
   {
     "id": 3369,
@@ -28917,8 +28460,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Amber Staff",
-    "key": "AmberStaff",
-    "rack": "True"
+    "key": "AmberStaff"
   },
   {
     "id": 3378,
@@ -28927,8 +28469,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Bone Javelin",
-    "key": "BoneJavelin",
-    "rack": "True"
+    "key": "BoneJavelin"
   },
   {
     "id": 3379,
@@ -28937,8 +28478,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Bone Throwing Knife",
-    "key": "BoneDagger",
-    "rack": "True"
+    "key": "BoneDagger"
   },
   {
     "id": 3380,
@@ -28983,8 +28523,7 @@
     "isRackable": true,
     "rarity": "Yellow",
     "name": "Portal Gun",
-    "key": "PortalGun",
-    "rack": "True"
+    "key": "PortalGun"
   },
   {
     "id": 3385,
@@ -29029,8 +28568,7 @@
     "isRackable": true,
     "rarity": "Red",
     "name": "Terrarian",
-    "key": "Terrarian",
-    "rack": "True"
+    "key": "Terrarian"
   },
   {
     "id": 3390,
@@ -29740,8 +29278,7 @@
     "isRackable": true,
     "rarity": "Red",
     "name": "Stardust Drill",
-    "key": "StardustDrill",
-    "rack": "True"
+    "key": "StardustDrill"
   },
   {
     "id": 3466,
@@ -29750,8 +29287,7 @@
     "isRackable": true,
     "rarity": "Red",
     "name": "Stardust Pickaxe",
-    "key": "StardustPickaxe",
-    "rack": "True"
+    "key": "StardustPickaxe"
   },
   {
     "id": 3467,
@@ -29818,8 +29354,7 @@
     "isRackable": true,
     "rarity": "Red",
     "name": "Solar Eruption",
-    "key": "SolarEruption",
-    "rack": "True"
+    "key": "SolarEruption"
   },
   {
     "id": 3474,
@@ -29828,8 +29363,7 @@
     "isRackable": true,
     "rarity": "Red",
     "name": "Stardust Cell Staff",
-    "key": "StardustCellStaff",
-    "rack": "True"
+    "key": "StardustCellStaff"
   },
   {
     "id": 3475,
@@ -29838,8 +29372,7 @@
     "isRackable": true,
     "rarity": "Red",
     "name": "Vortex Beater",
-    "key": "VortexBeater",
-    "rack": "True"
+    "key": "VortexBeater"
   },
   {
     "id": 3476,
@@ -29848,8 +29381,7 @@
     "isRackable": true,
     "rarity": "Red",
     "name": "Nebula Arcanum",
-    "key": "NebulaArcanum",
-    "rack": "True"
+    "key": "NebulaArcanum"
   },
   {
     "id": 3477,
@@ -29858,8 +29390,7 @@
     "isRackable": true,
     "rarity": "Orange",
     "name": "Blood Water",
-    "key": "BloodWater",
-    "rack": "True"
+    "key": "BloodWater"
   },
   {
     "id": 3478,
@@ -29884,8 +29415,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Platinum Bow",
-    "key": "PlatinumBow",
-    "rack": "True"
+    "key": "PlatinumBow"
   },
   {
     "id": 3481,
@@ -29893,8 +29423,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Platinum Hammer",
-    "key": "PlatinumHammer",
-    "rack": "True"
+    "key": "PlatinumHammer"
   },
   {
     "id": 3482,
@@ -29902,8 +29431,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Platinum Axe",
-    "key": "PlatinumAxe",
-    "rack": "True"
+    "key": "PlatinumAxe"
   },
   {
     "id": 3483,
@@ -29911,8 +29439,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Platinum Shortsword",
-    "key": "PlatinumShortsword",
-    "rack": "True"
+    "key": "PlatinumShortsword"
   },
   {
     "id": 3484,
@@ -29920,8 +29447,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Platinum Broadsword",
-    "key": "PlatinumBroadsword",
-    "rack": "True"
+    "key": "PlatinumBroadsword"
   },
   {
     "id": 3485,
@@ -29929,8 +29455,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Platinum Pickaxe",
-    "key": "PlatinumPickaxe",
-    "rack": "True"
+    "key": "PlatinumPickaxe"
   },
   {
     "id": 3486,
@@ -29938,8 +29463,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Tungsten Bow",
-    "key": "TungstenBow",
-    "rack": "True"
+    "key": "TungstenBow"
   },
   {
     "id": 3487,
@@ -29947,8 +29471,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Tungsten Hammer",
-    "key": "TungstenHammer",
-    "rack": "True"
+    "key": "TungstenHammer"
   },
   {
     "id": 3488,
@@ -29956,8 +29479,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Tungsten Axe",
-    "key": "TungstenAxe",
-    "rack": "True"
+    "key": "TungstenAxe"
   },
   {
     "id": 3489,
@@ -29965,8 +29487,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Tungsten Shortsword",
-    "key": "TungstenShortsword",
-    "rack": "True"
+    "key": "TungstenShortsword"
   },
   {
     "id": 3490,
@@ -29974,8 +29495,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Tungsten Broadsword",
-    "key": "TungstenBroadsword",
-    "rack": "True"
+    "key": "TungstenBroadsword"
   },
   {
     "id": 3491,
@@ -29983,8 +29503,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Tungsten Pickaxe",
-    "key": "TungstenPickaxe",
-    "rack": "True"
+    "key": "TungstenPickaxe"
   },
   {
     "id": 3492,
@@ -29992,8 +29511,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Lead Bow",
-    "key": "LeadBow",
-    "rack": "True"
+    "key": "LeadBow"
   },
   {
     "id": 3493,
@@ -30001,8 +29519,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Lead Hammer",
-    "key": "LeadHammer",
-    "rack": "True"
+    "key": "LeadHammer"
   },
   {
     "id": 3494,
@@ -30010,8 +29527,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Lead Axe",
-    "key": "LeadAxe",
-    "rack": "True"
+    "key": "LeadAxe"
   },
   {
     "id": 3495,
@@ -30019,8 +29535,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Lead Shortsword",
-    "key": "LeadShortsword",
-    "rack": "True"
+    "key": "LeadShortsword"
   },
   {
     "id": 3496,
@@ -30028,8 +29543,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Lead Broadsword",
-    "key": "LeadBroadsword",
-    "rack": "True"
+    "key": "LeadBroadsword"
   },
   {
     "id": 3497,
@@ -30037,8 +29551,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Lead Pickaxe",
-    "key": "LeadPickaxe",
-    "rack": "True"
+    "key": "LeadPickaxe"
   },
   {
     "id": 3498,
@@ -30046,8 +29559,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Tin Bow",
-    "key": "TinBow",
-    "rack": "True"
+    "key": "TinBow"
   },
   {
     "id": 3499,
@@ -30055,8 +29567,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Tin Hammer",
-    "key": "TinHammer",
-    "rack": "True"
+    "key": "TinHammer"
   },
   {
     "id": 3500,
@@ -30064,8 +29575,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Tin Axe",
-    "key": "TinAxe",
-    "rack": "True"
+    "key": "TinAxe"
   },
   {
     "id": 3501,
@@ -30073,8 +29583,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Tin Shortsword",
-    "key": "TinShortsword",
-    "rack": "True"
+    "key": "TinShortsword"
   },
   {
     "id": 3502,
@@ -30082,8 +29591,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Tin Broadsword",
-    "key": "TinBroadsword",
-    "rack": "True"
+    "key": "TinBroadsword"
   },
   {
     "id": 3503,
@@ -30091,8 +29599,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Tin Pickaxe",
-    "key": "TinPickaxe",
-    "rack": "True"
+    "key": "TinPickaxe"
   },
   {
     "id": 3504,
@@ -30100,8 +29607,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Copper Bow",
-    "key": "CopperBow",
-    "rack": "True"
+    "key": "CopperBow"
   },
   {
     "id": 3505,
@@ -30109,8 +29615,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Copper Hammer",
-    "key": "CopperHammer",
-    "rack": "True"
+    "key": "CopperHammer"
   },
   {
     "id": 3506,
@@ -30118,8 +29623,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Copper Axe",
-    "key": "CopperAxe",
-    "rack": "True"
+    "key": "CopperAxe"
   },
   {
     "id": 3507,
@@ -30127,8 +29631,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Copper Shortsword",
-    "key": "CopperShortsword",
-    "rack": "True"
+    "key": "CopperShortsword"
   },
   {
     "id": 3508,
@@ -30136,8 +29639,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Copper Broadsword",
-    "key": "CopperBroadsword",
-    "rack": "True"
+    "key": "CopperBroadsword"
   },
   {
     "id": 3509,
@@ -30145,8 +29647,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Copper Pickaxe",
-    "key": "CopperPickaxe",
-    "rack": "True"
+    "key": "CopperPickaxe"
   },
   {
     "id": 3510,
@@ -30154,8 +29655,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Silver Bow",
-    "key": "SilverBow",
-    "rack": "True"
+    "key": "SilverBow"
   },
   {
     "id": 3511,
@@ -30163,8 +29663,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Silver Hammer",
-    "key": "SilverHammer",
-    "rack": "True"
+    "key": "SilverHammer"
   },
   {
     "id": 3512,
@@ -30172,8 +29671,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Silver Axe",
-    "key": "SilverAxe",
-    "rack": "True"
+    "key": "SilverAxe"
   },
   {
     "id": 3513,
@@ -30181,8 +29679,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Silver Shortsword",
-    "key": "SilverShortsword",
-    "rack": "True"
+    "key": "SilverShortsword"
   },
   {
     "id": 3514,
@@ -30190,8 +29687,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Silver Broadsword",
-    "key": "SilverBroadsword",
-    "rack": "True"
+    "key": "SilverBroadsword"
   },
   {
     "id": 3515,
@@ -30199,8 +29695,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Silver Pickaxe",
-    "key": "SilverPickaxe",
-    "rack": "True"
+    "key": "SilverPickaxe"
   },
   {
     "id": 3516,
@@ -30208,8 +29703,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Gold Bow",
-    "key": "GoldBow",
-    "rack": "True"
+    "key": "GoldBow"
   },
   {
     "id": 3517,
@@ -30217,8 +29711,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Gold Hammer",
-    "key": "GoldHammer",
-    "rack": "True"
+    "key": "GoldHammer"
   },
   {
     "id": 3518,
@@ -30226,8 +29719,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Gold Axe",
-    "key": "GoldAxe",
-    "rack": "True"
+    "key": "GoldAxe"
   },
   {
     "id": 3519,
@@ -30235,8 +29727,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Gold Shortsword",
-    "key": "GoldShortsword",
-    "rack": "True"
+    "key": "GoldShortsword"
   },
   {
     "id": 3520,
@@ -30244,8 +29735,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Gold Broadsword",
-    "key": "GoldBroadsword",
-    "rack": "True"
+    "key": "GoldBroadsword"
   },
   {
     "id": 3521,
@@ -30253,8 +29743,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Gold Pickaxe",
-    "key": "GoldPickaxe",
-    "rack": "True"
+    "key": "GoldPickaxe"
   },
   {
     "id": 3522,
@@ -30263,8 +29752,7 @@
     "isRackable": true,
     "rarity": "Red",
     "name": "Solar Flare Hamaxe",
-    "key": "LunarHamaxeSolar",
-    "rack": "True"
+    "key": "LunarHamaxeSolar"
   },
   {
     "id": 3523,
@@ -30273,8 +29761,7 @@
     "isRackable": true,
     "rarity": "Red",
     "name": "Vortex Hamaxe",
-    "key": "LunarHamaxeVortex",
-    "rack": "True"
+    "key": "LunarHamaxeVortex"
   },
   {
     "id": 3524,
@@ -30283,8 +29770,7 @@
     "isRackable": true,
     "rarity": "Red",
     "name": "Nebula Hamaxe",
-    "key": "LunarHamaxeNebula",
-    "rack": "True"
+    "key": "LunarHamaxeNebula"
   },
   {
     "id": 3525,
@@ -30293,8 +29779,7 @@
     "isRackable": true,
     "rarity": "Red",
     "name": "Stardust Hamaxe",
-    "key": "LunarHamaxeStardust",
-    "rack": "True"
+    "key": "LunarHamaxeStardust"
   },
   {
     "id": 3526,
@@ -30343,8 +29828,7 @@
     "isRackable": true,
     "rarity": "Red",
     "name": "Stardust Dragon Staff",
-    "key": "StardustDragonStaff",
-    "rack": "True"
+    "key": "StardustDragonStaff"
   },
   {
     "id": 3532,
@@ -30426,8 +29910,7 @@
     "isRackable": true,
     "rarity": "Red",
     "name": "Phantasm",
-    "key": "Phantasm",
-    "rack": "True"
+    "key": "Phantasm"
   },
   {
     "id": 3541,
@@ -30436,8 +29919,7 @@
     "isRackable": true,
     "rarity": "Red",
     "name": "Last Prism",
-    "key": "LastPrism",
-    "rack": "True"
+    "key": "LastPrism"
   },
   {
     "id": 3542,
@@ -30446,8 +29928,7 @@
     "isRackable": true,
     "rarity": "Red",
     "name": "Nebula Blaze",
-    "key": "NebulaBlaze",
-    "rack": "True"
+    "key": "NebulaBlaze"
   },
   {
     "id": 3543,
@@ -30456,8 +29937,7 @@
     "isRackable": true,
     "rarity": "Red",
     "name": "Daybreak",
-    "key": "DayBreak",
-    "rack": "True"
+    "key": "DayBreak"
   },
   {
     "id": 3544,
@@ -30483,8 +29963,7 @@
     "isRackable": true,
     "rarity": "Yellow",
     "name": "Celebration",
-    "key": "FireworksLauncher",
-    "rack": "True"
+    "key": "FireworksLauncher"
   },
   {
     "id": 3547,
@@ -30493,8 +29972,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Bouncy Dynamite",
-    "key": "BouncyDynamite",
-    "rack": "True"
+    "key": "BouncyDynamite"
   },
   {
     "id": 3548,
@@ -30503,8 +29981,7 @@
     "isRackable": true,
     "rarity": "Green",
     "name": "Happy Grenade",
-    "key": "PartyGirlGrenade",
-    "rack": "True"
+    "key": "PartyGirlGrenade"
   },
   {
     "id": 3549,
@@ -30678,8 +30155,7 @@
     "isRackable": true,
     "rarity": "Red",
     "name": "Lunar Portal Staff",
-    "key": "MoonlordTurretStaff",
-    "rack": "True"
+    "key": "MoonlordTurretStaff"
   },
   {
     "id": 3570,
@@ -30688,8 +30164,7 @@
     "isRackable": true,
     "rarity": "Red",
     "name": "Lunar Flare",
-    "key": "LunarFlareBook",
-    "rack": "True"
+    "key": "LunarFlareBook"
   },
   {
     "id": 3571,
@@ -30698,8 +30173,7 @@
     "isRackable": true,
     "rarity": "Red",
     "name": "Rainbow Crystal Staff",
-    "key": "RainbowCrystalStaff",
-    "rack": "True"
+    "key": "RainbowCrystalStaff"
   },
   {
     "id": 3572,
@@ -32366,8 +31840,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Blue Phasesaber",
-    "key": "BluePhasesaber",
-    "rack": "True"
+    "key": "BluePhasesaber"
   },
   {
     "id": 3765,
@@ -32376,8 +31849,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Red Phasesaber",
-    "key": "RedPhasesaber",
-    "rack": "True"
+    "key": "RedPhasesaber"
   },
   {
     "id": 3766,
@@ -32386,8 +31858,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Green Phasesaber",
-    "key": "GreenPhasesaber",
-    "rack": "True"
+    "key": "GreenPhasesaber"
   },
   {
     "id": 3767,
@@ -32396,8 +31867,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Purple Phasesaber",
-    "key": "PurplePhasesaber",
-    "rack": "True"
+    "key": "PurplePhasesaber"
   },
   {
     "id": 3768,
@@ -32406,8 +31876,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "White Phasesaber",
-    "key": "WhitePhasesaber",
-    "rack": "True"
+    "key": "WhitePhasesaber"
   },
   {
     "id": 3769,
@@ -32416,8 +31885,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Yellow Phasesaber",
-    "key": "YellowPhasesaber",
-    "rack": "True"
+    "key": "YellowPhasesaber"
   },
   {
     "id": 3770,
@@ -32444,8 +31912,7 @@
     "isRackable": true,
     "rarity": "Green",
     "name": "Mandible Blade",
-    "key": "AntlionClaw",
-    "rack": "True"
+    "key": "AntlionClaw"
   },
   {
     "id": 3773,
@@ -32508,8 +31975,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Spirit Flame",
-    "key": "SpiritFlame",
-    "rack": "True"
+    "key": "SpiritFlame"
   },
   {
     "id": 3780,
@@ -32580,8 +32046,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Sky Fracture",
-    "key": "SkyFracture",
-    "rack": "True"
+    "key": "SkyFracture"
   },
   {
     "id": 3788,
@@ -32590,8 +32055,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Onyx Blaster",
-    "key": "OnyxBlaster",
-    "rack": "True"
+    "key": "OnyxBlaster"
   },
   {
     "id": 3789,
@@ -32869,8 +32333,7 @@
     "isRackable": true,
     "rarity": "Orange",
     "name": "Flameburst Rod",
-    "key": "DD2FlameburstTowerT1Popper",
-    "rack": "True"
+    "key": "DD2FlameburstTowerT1Popper"
   },
   {
     "id": 3819,
@@ -32879,8 +32342,7 @@
     "isRackable": true,
     "rarity": "Pink",
     "name": "Flameburst Cane",
-    "key": "DD2FlameburstTowerT2Popper",
-    "rack": "True"
+    "key": "DD2FlameburstTowerT2Popper"
   },
   {
     "id": 3820,
@@ -32889,8 +32351,7 @@
     "isRackable": true,
     "rarity": "Yellow",
     "name": "Flameburst Staff",
-    "key": "DD2FlameburstTowerT3Popper",
-    "rack": "True"
+    "key": "DD2FlameburstTowerT3Popper"
   },
   {
     "id": 3821,
@@ -32899,8 +32360,7 @@
     "isRackable": true,
     "rarity": "Green",
     "name": "Ale Tosser",
-    "key": "AleThrowingGlove",
-    "rack": "True"
+    "key": "AleThrowingGlove"
   },
   {
     "id": 3822,
@@ -32916,8 +32376,7 @@
     "isRackable": true,
     "rarity": "Pink",
     "name": "Brand of the Inferno",
-    "key": "DD2SquireDemonSword",
-    "rack": "True"
+    "key": "DD2SquireDemonSword"
   },
   {
     "id": 3824,
@@ -32926,8 +32385,7 @@
     "isRackable": true,
     "rarity": "Orange",
     "name": "Ballista Rod",
-    "key": "DD2BallistraTowerT1Popper",
-    "rack": "True"
+    "key": "DD2BallistraTowerT1Popper"
   },
   {
     "id": 3825,
@@ -32936,8 +32394,7 @@
     "isRackable": true,
     "rarity": "Pink",
     "name": "Ballista Cane",
-    "key": "DD2BallistraTowerT2Popper",
-    "rack": "True"
+    "key": "DD2BallistraTowerT2Popper"
   },
   {
     "id": 3826,
@@ -32946,8 +32403,7 @@
     "isRackable": true,
     "rarity": "Yellow",
     "name": "Ballista Staff",
-    "key": "DD2BallistraTowerT3Popper",
-    "rack": "True"
+    "key": "DD2BallistraTowerT3Popper"
   },
   {
     "id": 3827,
@@ -32956,8 +32412,7 @@
     "isRackable": true,
     "rarity": "Yellow",
     "name": "Flying Dragon",
-    "key": "DD2SquireBetsySword",
-    "rack": "True"
+    "key": "DD2SquireBetsySword"
   },
   {
     "id": 3828,
@@ -32974,8 +32429,7 @@
     "isRackable": true,
     "rarity": "Orange",
     "name": "Lightning Aura Rod",
-    "key": "DD2LightningAuraT1Popper",
-    "rack": "True"
+    "key": "DD2LightningAuraT1Popper"
   },
   {
     "id": 3830,
@@ -32984,8 +32438,7 @@
     "isRackable": true,
     "rarity": "Pink",
     "name": "Lightning Aura Cane",
-    "key": "DD2LightningAuraT2Popper",
-    "rack": "True"
+    "key": "DD2LightningAuraT2Popper"
   },
   {
     "id": 3831,
@@ -32994,8 +32447,7 @@
     "isRackable": true,
     "rarity": "Yellow",
     "name": "Lightning Aura Staff",
-    "key": "DD2LightningAuraT3Popper",
-    "rack": "True"
+    "key": "DD2LightningAuraT3Popper"
   },
   {
     "id": 3832,
@@ -33004,8 +32456,7 @@
     "isRackable": true,
     "rarity": "Orange",
     "name": "Explosive Trap Rod",
-    "key": "DD2ExplosiveTrapT1Popper",
-    "rack": "True"
+    "key": "DD2ExplosiveTrapT1Popper"
   },
   {
     "id": 3833,
@@ -33014,8 +32465,7 @@
     "isRackable": true,
     "rarity": "Pink",
     "name": "Explosive Trap Cane",
-    "key": "DD2ExplosiveTrapT2Popper",
-    "rack": "True"
+    "key": "DD2ExplosiveTrapT2Popper"
   },
   {
     "id": 3834,
@@ -33024,8 +32474,7 @@
     "isRackable": true,
     "rarity": "Yellow",
     "name": "Explosive Trap Staff",
-    "key": "DD2ExplosiveTrapT3Popper",
-    "rack": "True"
+    "key": "DD2ExplosiveTrapT3Popper"
   },
   {
     "id": 3835,
@@ -33034,8 +32483,7 @@
     "isRackable": true,
     "rarity": "Pink",
     "name": "Sleepy Octopod",
-    "key": "MonkStaffT1",
-    "rack": "True"
+    "key": "MonkStaffT1"
   },
   {
     "id": 3836,
@@ -33044,8 +32492,7 @@
     "isRackable": true,
     "rarity": "Pink",
     "name": "Ghastly Glaive",
-    "key": "MonkStaffT2",
-    "rack": "True"
+    "key": "MonkStaffT2"
   },
   {
     "id": 3837,
@@ -33154,8 +32601,7 @@
     "isRackable": true,
     "rarity": "Pink",
     "name": "Tome of Infinite Wisdom",
-    "key": "BookStaff",
-    "rack": "True"
+    "key": "BookStaff"
   },
   {
     "id": 3853,
@@ -33171,8 +32617,7 @@
     "isRackable": true,
     "rarity": "Pink",
     "name": "Phantom Phoenix",
-    "key": "DD2PhoenixBow",
-    "rack": "True"
+    "key": "DD2PhoenixBow"
   },
   {
     "id": 3855,
@@ -33205,8 +32650,7 @@
     "isRackable": true,
     "rarity": "Yellow",
     "name": "Sky Dragon\u0027s Fury",
-    "key": "MonkStaffT3",
-    "rack": "True"
+    "key": "MonkStaffT3"
   },
   {
     "id": 3859,
@@ -33215,8 +32659,7 @@
     "isRackable": true,
     "rarity": "Yellow",
     "name": "Aerial Bane",
-    "key": "DD2BetsyBow",
-    "rack": "True"
+    "key": "DD2BetsyBow"
   },
   {
     "id": 3860,
@@ -33297,8 +32740,7 @@
     "isRackable": true,
     "rarity": "Yellow",
     "name": "Betsy\u0027s Wrath",
-    "key": "ApprenticeStaffT3",
-    "rack": "True"
+    "key": "ApprenticeStaffT3"
   },
   {
     "id": 3871,
@@ -33805,8 +33247,7 @@
     "isRackable": true,
     "rarity": "Red",
     "name": "Celebration Mk2",
-    "key": "Celeb2",
-    "rack": "True"
+    "key": "Celeb2"
   },
   {
     "id": 3931,
@@ -34744,8 +34185,7 @@
     "isRackable": true,
     "rarity": "Green",
     "name": "Golf Club (Iron)",
-    "key": "GolfClubIron",
-    "rack": "True"
+    "key": "GolfClubIron"
   },
   {
     "id": 4040,
@@ -34904,8 +34344,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Fossil Pickaxe",
-    "key": "FossilPickaxe",
-    "rack": "True"
+    "key": "FossilPickaxe"
   },
   {
     "id": 4060,
@@ -34914,8 +34353,7 @@
     "isRackable": true,
     "rarity": "Orange",
     "name": "Super Star Shooter",
-    "key": "SuperStarCannon",
-    "rack": "True"
+    "key": "SuperStarCannon"
   },
   {
     "id": 4061,
@@ -34924,8 +34362,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Storm Spear",
-    "key": "ThunderSpear",
-    "rack": "True"
+    "key": "ThunderSpear"
   },
   {
     "id": 4062,
@@ -34934,8 +34371,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Thunder Zapper",
-    "key": "ThunderStaff",
-    "rack": "True"
+    "key": "ThunderStaff"
   },
   {
     "id": 4063,
@@ -35203,8 +34639,7 @@
     "isRackable": true,
     "rarity": "Green",
     "name": "Golf Club (Putter)",
-    "key": "GolfClubPutter",
-    "rack": "True"
+    "key": "GolfClubPutter"
   },
   {
     "id": 4093,
@@ -35213,8 +34648,7 @@
     "isRackable": true,
     "rarity": "Green",
     "name": "Golf Club (Wedge)",
-    "key": "GolfClubWedge",
-    "rack": "True"
+    "key": "GolfClubWedge"
   },
   {
     "id": 4094,
@@ -35223,8 +34657,7 @@
     "isRackable": true,
     "rarity": "Green",
     "name": "Golf Club (Driver)",
-    "key": "GolfClubDriver",
-    "rack": "True"
+    "key": "GolfClubDriver"
   },
   {
     "id": 4095,
@@ -35631,8 +35064,7 @@
     "isRackable": true,
     "rarity": "Green",
     "name": "Terragrim",
-    "key": "Terragrim",
-    "rack": "True"
+    "key": "Terragrim"
   },
   {
     "id": 4145,
@@ -36562,8 +35994,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Orange Phaseblade",
-    "key": "OrangePhaseblade",
-    "rack": "True"
+    "key": "OrangePhaseblade"
   },
   {
     "id": 4259,
@@ -36572,8 +36003,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Orange Phasesaber",
-    "key": "OrangePhasesaber",
-    "rack": "True"
+    "key": "OrangePhasesaber"
   },
   {
     "id": 4260,
@@ -36655,8 +36085,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Sanguine Staff",
-    "key": "SanguineStaff",
-    "rack": "True"
+    "key": "SanguineStaff"
   },
   {
     "id": 4270,
@@ -36665,8 +36094,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Blood Thorn",
-    "key": "SharpTears",
-    "rack": "True"
+    "key": "SharpTears"
   },
   {
     "id": 4271,
@@ -36683,8 +36111,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Drippler Crippler",
-    "key": "DripplerFlail",
-    "rack": "True"
+    "key": "DripplerFlail"
   },
   {
     "id": 4273,
@@ -36693,8 +36120,7 @@
     "isRackable": true,
     "rarity": "Orange",
     "name": "Vampire Frog Staff",
-    "key": "VampireFrogStaff",
-    "rack": "True"
+    "key": "VampireFrogStaff"
   },
   {
     "id": 4274,
@@ -36764,8 +36190,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Finch Staff",
-    "key": "BabyBirdStaff",
-    "rack": "True"
+    "key": "BabyBirdStaff"
   },
   {
     "id": 4282,
@@ -37070,8 +36495,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Haemorrhaxe",
-    "key": "BloodHamaxe",
-    "rack": "True"
+    "key": "BloodHamaxe"
   },
   {
     "id": 4318,
@@ -37143,8 +36567,7 @@
     "isRackable": true,
     "rarity": "Green",
     "name": "Chum Caster",
-    "key": "BloodFishingRod",
-    "rack": "True"
+    "key": "BloodFishingRod"
   },
   {
     "id": 4326,
@@ -37304,8 +36727,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Paper Airplane",
-    "key": "PaperAirplaneA",
-    "rack": "True"
+    "key": "PaperAirplaneA"
   },
   {
     "id": 4344,
@@ -37313,8 +36735,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "White Paper Airplane",
-    "key": "PaperAirplaneB",
-    "rack": "True"
+    "key": "PaperAirplaneB"
   },
   {
     "id": 4345,
@@ -37339,8 +36760,7 @@
     "isRackable": true,
     "rarity": "Green",
     "name": "Gray Zapinator",
-    "key": "ZapinatorGray",
-    "rack": "True"
+    "key": "ZapinatorGray"
   },
   {
     "id": 4348,
@@ -37349,8 +36769,7 @@
     "isRackable": true,
     "rarity": "Pink",
     "name": "Orange Zapinator",
-    "key": "ZapinatorOrange",
-    "rack": "True"
+    "key": "ZapinatorOrange"
   },
   {
     "id": 4349,
@@ -37646,8 +37065,7 @@
     "isRackable": true,
     "rarity": "Orange",
     "name": "Blood Rain Bow",
-    "key": "BloodRainBow",
-    "rack": "True"
+    "key": "BloodRainBow"
   },
   {
     "id": 4382,
@@ -37746,8 +37164,7 @@
     "isRackable": true,
     "rarity": "Quest",
     "name": "Scarab Fish",
-    "key": "ScarabFish",
-    "rack": "True"
+    "key": "ScarabFish"
   },
   {
     "id": 4394,
@@ -37756,8 +37173,7 @@
     "isRackable": true,
     "rarity": "Quest",
     "name": "Scorpio Fish",
-    "key": "ScorpioFish",
-    "rack": "True"
+    "key": "ScorpioFish"
   },
   {
     "id": 4395,
@@ -37815,8 +37231,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Flounder",
-    "key": "Flounder",
-    "rack": "True"
+    "key": "Flounder"
   },
   {
     "id": 4402,
@@ -37824,8 +37239,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Rock Lobster",
-    "key": "RockLobster",
-    "rack": "True"
+    "key": "RockLobster"
   },
   {
     "id": 4403,
@@ -38009,8 +37423,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Scarab Bomb",
-    "key": "ScarabBomb",
-    "rack": "True"
+    "key": "ScarabBomb"
   },
   {
     "id": 4424,
@@ -38179,8 +37592,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Scarab Fishing Rod",
-    "key": "ScarabFishingRod",
-    "rack": "True"
+    "key": "ScarabFishingRod"
   },
   {
     "id": 4443,
@@ -38351,8 +37763,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Gladius",
-    "key": "Gladius",
-    "rack": "True"
+    "key": "Gladius"
   },
   {
     "id": 4464,
@@ -39386,8 +38797,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Worn Golf Club (Iron)",
-    "key": "GolfClubStoneIron",
-    "rack": "True"
+    "key": "GolfClubStoneIron"
   },
   {
     "id": 4588,
@@ -39396,8 +38806,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Worn Golf Club (Putter)",
-    "key": "GolfClubRustyPutter",
-    "rack": "True"
+    "key": "GolfClubRustyPutter"
   },
   {
     "id": 4589,
@@ -39406,8 +38815,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Worn Golf Club (Wedge)",
-    "key": "GolfClubBronzeWedge",
-    "rack": "True"
+    "key": "GolfClubBronzeWedge"
   },
   {
     "id": 4590,
@@ -39416,8 +38824,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Worn Golf Club (Driver)",
-    "key": "GolfClubWoodDriver",
-    "rack": "True"
+    "key": "GolfClubWoodDriver"
   },
   {
     "id": 4591,
@@ -39426,8 +38833,7 @@
     "isRackable": true,
     "rarity": "Orange",
     "name": "Fancy Golf Club (Iron)",
-    "key": "GolfClubMythrilIron",
-    "rack": "True"
+    "key": "GolfClubMythrilIron"
   },
   {
     "id": 4592,
@@ -39436,8 +38842,7 @@
     "isRackable": true,
     "rarity": "Orange",
     "name": "Fancy Golf Club (Putter)",
-    "key": "GolfClubLeadPutter",
-    "rack": "True"
+    "key": "GolfClubLeadPutter"
   },
   {
     "id": 4593,
@@ -39446,8 +38851,7 @@
     "isRackable": true,
     "rarity": "Orange",
     "name": "Fancy Golf Club (Wedge)",
-    "key": "GolfClubGoldWedge",
-    "rack": "True"
+    "key": "GolfClubGoldWedge"
   },
   {
     "id": 4594,
@@ -39456,8 +38860,7 @@
     "isRackable": true,
     "rarity": "Orange",
     "name": "Fancy Golf Club (Driver)",
-    "key": "GolfClubPearlwoodDriver",
-    "rack": "True"
+    "key": "GolfClubPearlwoodDriver"
   },
   {
     "id": 4595,
@@ -39466,8 +38869,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Premium Golf Club (Iron)",
-    "key": "GolfClubTitaniumIron",
-    "rack": "True"
+    "key": "GolfClubTitaniumIron"
   },
   {
     "id": 4596,
@@ -39476,8 +38878,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Premium Golf Club (Putter)",
-    "key": "GolfClubShroomitePutter",
-    "rack": "True"
+    "key": "GolfClubShroomitePutter"
   },
   {
     "id": 4597,
@@ -39486,8 +38887,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Premium Golf Club (Wedge)",
-    "key": "GolfClubDiamondWedge",
-    "rack": "True"
+    "key": "GolfClubDiamondWedge"
   },
   {
     "id": 4598,
@@ -39496,8 +38896,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Premium Golf Club (Driver)",
-    "key": "GolfClubChlorophyteDriver",
-    "rack": "True"
+    "key": "GolfClubChlorophyteDriver"
   },
   {
     "id": 4599,
@@ -39577,8 +38976,7 @@
     "isRackable": true,
     "rarity": "Yellow",
     "name": "Desert Tiger Staff",
-    "key": "StormTigerStaff",
-    "rack": "True"
+    "key": "StormTigerStaff"
   },
   {
     "id": 4608,
@@ -40141,8 +39539,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Leather Whip",
-    "key": "BlandWhip",
-    "rack": "True"
+    "key": "BlandWhip"
   },
   {
     "id": 4673,
@@ -40198,8 +39595,7 @@
     "isRackable": true,
     "rarity": "Pink",
     "name": "Durendal",
-    "key": "SwordWhip",
-    "rack": "True"
+    "key": "SwordWhip"
   },
   {
     "id": 4679,
@@ -40208,8 +39604,7 @@
     "isRackable": true,
     "rarity": "Yellow",
     "name": "Morning Star",
-    "key": "MaceWhip",
-    "rack": "True"
+    "key": "MaceWhip"
   },
   {
     "id": 4680,
@@ -40218,8 +39613,7 @@
     "isRackable": true,
     "rarity": "Yellow",
     "name": "Dark Harvest",
-    "key": "ScytheWhip",
-    "rack": "True"
+    "key": "ScytheWhip"
   },
   {
     "id": 4681,
@@ -40413,8 +39807,7 @@
     "isRackable": true,
     "rarity": "Orange",
     "name": "Quad-Barrel Shotgun",
-    "key": "QuadBarrelShotgun",
-    "rack": "True"
+    "key": "QuadBarrelShotgun"
   },
   {
     "id": 4704,
@@ -40448,8 +39841,7 @@
     "isRackable": true,
     "rarity": "Green",
     "name": "Tragic Umbrella",
-    "key": "TragicUmbrella",
-    "rack": "True"
+    "key": "TragicUmbrella"
   },
   {
     "id": 4708,
@@ -40483,8 +39875,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Gravedigger\u0027s Shovel",
-    "key": "GravediggerShovel",
-    "rack": "True"
+    "key": "GravediggerShovel"
   },
   {
     "id": 4712,
@@ -40518,8 +39909,7 @@
     "isRackable": true,
     "rarity": "Pink",
     "name": "Stellar Tune",
-    "key": "SparkleGuitar",
-    "rack": "True"
+    "key": "SparkleGuitar"
   },
   {
     "id": 4716,
@@ -40888,8 +40278,7 @@
     "isRackable": true,
     "rarity": "Pink",
     "name": "Blade Staff",
-    "key": "Smolstar",
-    "rack": "True"
+    "key": "Smolstar"
   },
   {
     "id": 4759,
@@ -40906,8 +40295,7 @@
     "isRackable": true,
     "rarity": "Pink",
     "name": "Sergeant United Shield",
-    "key": "BouncingShield",
-    "rack": "True"
+    "key": "BouncingShield"
   },
   {
     "id": 4761,
@@ -40944,8 +40332,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Shroomerang",
-    "key": "Shroomerang",
-    "rack": "True"
+    "key": "Shroomerang"
   },
   {
     "id": 4765,
@@ -41162,8 +40549,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Jousting Lance",
-    "key": "JoustingLance",
-    "rack": "True"
+    "key": "JoustingLance"
   },
   {
     "id": 4789,
@@ -41172,8 +40558,7 @@
     "isRackable": true,
     "rarity": "Yellow",
     "name": "Shadow Jousting Lance",
-    "key": "ShadowJoustingLance",
-    "rack": "True"
+    "key": "ShadowJoustingLance"
   },
   {
     "id": 4790,
@@ -41182,8 +40567,7 @@
     "isRackable": true,
     "rarity": "Pink",
     "name": "Hallowed Jousting Lance",
-    "key": "HallowJoustingLance",
-    "rack": "True"
+    "key": "HallowJoustingLance"
   },
   {
     "id": 4791,
@@ -41414,8 +40798,7 @@
     "isRackable": true,
     "rarity": "Green",
     "name": "Combat Wrench",
-    "key": "CombatWrench",
-    "rack": "True"
+    "key": "CombatWrench"
   },
   {
     "id": 4819,
@@ -41468,8 +40851,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Wet Bomb",
-    "key": "WetBomb",
-    "rack": "True"
+    "key": "WetBomb"
   },
   {
     "id": 4825,
@@ -41478,8 +40860,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Lava Bomb",
-    "key": "LavaBomb",
-    "rack": "True"
+    "key": "LavaBomb"
   },
   {
     "id": 4826,
@@ -41488,8 +40869,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Honey Bomb",
-    "key": "HoneyBomb",
-    "rack": "True"
+    "key": "HoneyBomb"
   },
   {
     "id": 4827,
@@ -41498,8 +40878,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Dry Bomb",
-    "key": "DryBomb",
-    "rack": "True"
+    "key": "DryBomb"
   },
   {
     "id": 4828,
@@ -42190,8 +41569,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Dirt Bomb",
-    "key": "DirtBomb",
-    "rack": "True"
+    "key": "DirtBomb"
   },
   {
     "id": 4909,
@@ -42200,8 +41578,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Sticky Dirt Bomb",
-    "key": "DirtStickyBomb",
-    "rack": "True"
+    "key": "DirtStickyBomb"
   },
   {
     "id": 4910,
@@ -42218,8 +41595,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Cool Whip",
-    "key": "CoolWhip",
-    "rack": "True"
+    "key": "CoolWhip"
   },
   {
     "id": 4912,
@@ -42228,8 +41604,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Firecracker",
-    "key": "FireWhip",
-    "rack": "True"
+    "key": "FireWhip"
   },
   {
     "id": 4913,
@@ -42238,8 +41613,7 @@
     "isRackable": true,
     "rarity": "Orange",
     "name": "Snapthorn",
-    "key": "ThornWhip",
-    "rack": "True"
+    "key": "ThornWhip"
   },
   {
     "id": 4914,
@@ -42248,8 +41622,7 @@
     "isRackable": true,
     "rarity": "Yellow",
     "name": "Kaleidoscope",
-    "key": "RainbowWhip",
-    "rack": "True"
+    "key": "RainbowWhip"
   },
   {
     "id": 4915,
@@ -42328,8 +41701,7 @@
     "isRackable": true,
     "rarity": "Yellow",
     "name": "Starlight",
-    "key": "PiercingStarlight",
-    "rack": "True"
+    "key": "PiercingStarlight"
   },
   {
     "id": 4924,
@@ -42590,8 +41962,7 @@
     "isRackable": true,
     "rarity": "Yellow",
     "name": "Nightglow",
-    "key": "FairyQueenMagicItem",
-    "rack": "True"
+    "key": "FairyQueenMagicItem"
   },
   {
     "id": 4953,
@@ -42600,8 +41971,7 @@
     "isRackable": true,
     "rarity": "Yellow",
     "name": "Eventide",
-    "key": "FairyQueenRangedItem",
-    "rack": "True"
+    "key": "FairyQueenRangedItem"
   },
   {
     "id": 4954,
@@ -42629,8 +41999,7 @@
     "isRackable": true,
     "rarity": "Red",
     "name": "Zenith",
-    "key": "Zenith",
-    "rack": "True"
+    "key": "Zenith"
   },
   {
     "id": 4957,
@@ -43086,8 +42455,7 @@
     "isRackable": true,
     "rarity": "Pink",
     "name": "Terraprisma",
-    "key": "EmpressBlade",
-    "rack": "True"
+    "key": "EmpressBlade"
   },
   {
     "id": 5006,
@@ -43143,8 +42511,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Mace",
-    "key": "Mace",
-    "rack": "True"
+    "key": "Mace"
   },
   {
     "id": 5012,
@@ -43153,8 +42520,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Flaming Mace",
-    "key": "FlamingMace",
-    "rack": "True"
+    "key": "FlamingMace"
   },
   {
     "id": 5013,
@@ -43658,8 +43024,7 @@
     "isRackable": true,
     "rarity": "Pink",
     "name": "Resonance Scepter",
-    "key": "PrincessWeapon",
-    "rack": "True"
+    "key": "PrincessWeapon"
   },
   {
     "id": 5066,
@@ -43693,8 +43058,7 @@
     "isRackable": true,
     "rarity": "Orange",
     "name": "Flinx Staff",
-    "key": "FlinxStaff",
-    "rack": "True"
+    "key": "FlinxStaff"
   },
   {
     "id": 5070,
@@ -43739,8 +43103,7 @@
     "isRackable": true,
     "rarity": "Green",
     "name": "Spinal Tap",
-    "key": "BoneWhip",
-    "rack": "True"
+    "key": "BoneWhip"
   },
   {
     "id": 5075,
@@ -43917,8 +43280,7 @@
     "isRackable": true,
     "rarity": "Green",
     "name": "Tentacle Spike",
-    "key": "TentacleSpike",
-    "rack": "True"
+    "key": "TentacleSpike"
   },
   {
     "id": 5095,
@@ -43927,8 +43289,7 @@
     "isRackable": true,
     "rarity": "Green",
     "name": "Lucy the Axe",
-    "key": "LucyTheAxe",
-    "rack": "True"
+    "key": "LucyTheAxe"
   },
   {
     "id": 5096,
@@ -43937,8 +43298,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Ham Bat",
-    "key": "HamBat",
-    "rack": "True"
+    "key": "HamBat"
   },
   {
     "id": 5097,
@@ -43947,8 +43307,7 @@
     "isRackable": true,
     "rarity": "Green",
     "name": "Bat Bat",
-    "key": "BatBat",
-    "rack": "True"
+    "key": "BatBat"
   },
   {
     "id": 5098,
@@ -44105,8 +43464,7 @@
     "isRackable": true,
     "rarity": "Orange",
     "name": "Abigail\u0027s Flower",
-    "key": "AbigailsFlower",
-    "rack": "True"
+    "key": "AbigailsFlower"
   },
   {
     "id": 5115,
@@ -44133,8 +43491,7 @@
     "isRackable": true,
     "rarity": "Green",
     "name": "Pew-matic Horn",
-    "key": "PewMaticHorn",
-    "rack": "True"
+    "key": "PewMaticHorn"
   },
   {
     "id": 5118,
@@ -44143,8 +43500,7 @@
     "isRackable": true,
     "rarity": "Green",
     "name": "Weather Pain",
-    "key": "WeatherPain",
-    "rack": "True"
+    "key": "WeatherPain"
   },
   {
     "id": 5119,
@@ -44153,8 +43509,7 @@
     "isRackable": true,
     "rarity": "Green",
     "name": "Houndius Shootius",
-    "key": "HoundiusShootius",
-    "rack": "True"
+    "key": "HoundiusShootius"
   },
   {
     "id": 5120,
@@ -44242,8 +43597,7 @@
     "isRackable": true,
     "rarity": "Green",
     "name": "Flymeal",
-    "key": "Flymeal",
-    "rack": "True"
+    "key": "Flymeal"
   },
   {
     "id": 5130,
@@ -44403,8 +43757,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Wand of Frosting",
-    "key": "WandofFrosting",
-    "rack": "True"
+    "key": "WandofFrosting"
   },
   {
     "id": 5148,
@@ -45490,8 +44843,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Ash Wood Bow",
-    "key": "AshWoodBow",
-    "rack": "True"
+    "key": "AshWoodBow"
   },
   {
     "id": 5283,
@@ -45499,8 +44851,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Ash Wood Hammer",
-    "key": "AshWoodHammer",
-    "rack": "True"
+    "key": "AshWoodHammer"
   },
   {
     "id": 5284,
@@ -45508,8 +44859,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Ash Wood Sword",
-    "key": "AshWoodSword",
-    "rack": "True"
+    "key": "AshWoodSword"
   },
   {
     "id": 5285,
@@ -45597,8 +44947,7 @@
     "isRackable": true,
     "rarity": "Orange",
     "name": "Hive-Five",
-    "key": "HiveFive",
-    "rack": "True"
+    "key": "HiveFive"
   },
   {
     "id": 5295,
@@ -45608,7 +44957,6 @@
     "rarity": "LightRed",
     "name": "Axe of Regrowth",
     "key": "AcornAxe",
-    "rack": "True",
     "createTile": 2
   },
   {
@@ -45635,8 +44983,7 @@
     "isRackable": true,
     "rarity": "Orange",
     "name": "Trimarang",
-    "key": "Trimarang",
-    "rack": "True"
+    "key": "Trimarang"
   },
   {
     "id": 5299,
@@ -45945,8 +45292,7 @@
     "isRackable": true,
     "rarity": "Red",
     "name": "Rod of Harmony",
-    "key": "RodOfHarmony",
-    "rack": "True"
+    "key": "RodOfHarmony"
   },
   {
     "id": 5336,
@@ -46336,8 +45682,7 @@
     "isRackable": true,
     "rarity": "Pink",
     "name": "Waffle\u0027s Iron",
-    "key": "WaffleIron",
-    "rack": "True"
+    "key": "WaffleIron"
   },
   {
     "id": 5383,
@@ -46956,8 +46301,7 @@
     "isRackable": true,
     "rarity": "Green",
     "name": "Mushroom Staff",
-    "key": "DeadCellsMushroomBoiSummonItem",
-    "rack": "True"
+    "key": "DeadCellsMushroomBoiSummonItem"
   },
   {
     "id": 5457,
@@ -46993,8 +46337,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Barrel Launcher",
-    "key": "DeadCellsBarrelLauncher",
-    "rack": "True"
+    "key": "DeadCellsBarrelLauncher"
   },
   {
     "id": 5461,
@@ -47003,8 +46346,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Killing Deck",
-    "key": "DeadCellsKillingDeck",
-    "rack": "True"
+    "key": "DeadCellsKillingDeck"
   },
   {
     "id": 5462,
@@ -47013,8 +46355,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Flint",
-    "key": "DeadCellsFlint",
-    "rack": "True"
+    "key": "DeadCellsFlint"
   },
   {
     "id": 5463,
@@ -47023,8 +46364,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Barnacle Staff",
-    "key": "DeadCellsBarnacleSummonItem",
-    "rack": "True"
+    "key": "DeadCellsBarnacleSummonItem"
   },
   {
     "id": 5464,
@@ -47111,8 +46451,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Cobwhip",
-    "key": "CobWhip",
-    "rack": "True"
+    "key": "CobWhip"
   },
   {
     "id": 5474,
@@ -47121,8 +46460,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Soulscourge",
-    "key": "CorruptWhip",
-    "rack": "True"
+    "key": "CorruptWhip"
   },
   {
     "id": 5475,
@@ -47131,8 +46469,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Vasculash",
-    "key": "CrimsonWhip",
-    "rack": "True"
+    "key": "CrimsonWhip"
   },
   {
     "id": 5476,
@@ -47141,8 +46478,7 @@
     "isRackable": true,
     "rarity": "Green",
     "name": "Starcrash",
-    "key": "MeteorWhip",
-    "rack": "True"
+    "key": "MeteorWhip"
   },
   {
     "id": 5477,
@@ -47151,8 +46487,7 @@
     "isRackable": true,
     "rarity": "Lime",
     "name": "Vulgar Display of Flower",
-    "key": "FlowerWhip",
-    "rack": "True"
+    "key": "FlowerWhip"
   },
   {
     "id": 5478,
@@ -47161,8 +46496,7 @@
     "isRackable": true,
     "rarity": "Yellow",
     "name": "Electric Eel",
-    "key": "EelWhip",
-    "rack": "True"
+    "key": "EelWhip"
   },
   {
     "id": 5479,
@@ -47171,8 +46505,7 @@
     "isRackable": true,
     "rarity": "Red",
     "name": "Constellation",
-    "key": "ConstellationWhip",
-    "rack": "True"
+    "key": "ConstellationWhip"
   },
   {
     "id": 5480,
@@ -47181,8 +46514,7 @@
     "isRackable": true,
     "rarity": "Red",
     "name": "Possession",
-    "key": "MoonLordWhip",
-    "rack": "True"
+    "key": "MoonLordWhip"
   },
   {
     "id": 5481,
@@ -47307,8 +46639,7 @@
     "isRackable": true,
     "rarity": "Pink",
     "name": "Shimmer Gun",
-    "key": "ShimmerGun",
-    "rack": "True"
+    "key": "ShimmerGun"
   },
   {
     "id": 5496,
@@ -47515,8 +46846,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Axearang",
-    "key": "Axearang",
-    "rack": "True"
+    "key": "Axearang"
   },
   {
     "id": 5520,
@@ -47575,8 +46905,7 @@
     "isRackable": true,
     "rarity": "Yellow",
     "name": "Flairon",
-    "key": "FlaironFlail",
-    "rack": "True"
+    "key": "FlaironFlail"
   },
   {
     "id": 5527,
@@ -47652,8 +46981,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Pink Phaseblade",
-    "key": "PinkPhaseblade",
-    "rack": "True"
+    "key": "PinkPhaseblade"
   },
   {
     "id": 5536,
@@ -47662,8 +46990,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Pink Phasesaber",
-    "key": "PinkPhasesaber",
-    "rack": "True"
+    "key": "PinkPhasesaber"
   },
   {
     "id": 5537,
@@ -47961,8 +47288,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Mud Ball",
-    "key": "MudBallPlayer",
-    "rack": "True"
+    "key": "MudBallPlayer"
   },
   {
     "id": 5573,
@@ -48003,8 +47329,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Pretty Mirror",
-    "key": "PrettyMirror",
-    "rack": "True"
+    "key": "PrettyMirror"
   },
   {
     "id": 5578,
@@ -48165,8 +47490,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Power Bomb",
-    "key": "SuperBomb",
-    "rack": "True"
+    "key": "SuperBomb"
   },
   {
     "id": 5595,
@@ -48175,8 +47499,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Sticky Power Bomb",
-    "key": "SuperStickyBomb",
-    "rack": "True"
+    "key": "SuperStickyBomb"
   },
   {
     "id": 5596,
@@ -48467,8 +47790,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Acorn Slingshot",
-    "key": "AcornSlingshot",
-    "rack": "True"
+    "key": "AcornSlingshot"
   },
   {
     "id": 5630,
@@ -48770,8 +48092,7 @@
     "isRackable": true,
     "rarity": "Pink",
     "name": "Cattiva",
-    "key": "PalworldMinionCattiva",
-    "rack": "True"
+    "key": "PalworldMinionCattiva"
   },
   {
     "id": 5664,
@@ -48780,8 +48101,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Foxparks",
-    "key": "PalworldMinionFoxsparks",
-    "rack": "True"
+    "key": "PalworldMinionFoxsparks"
   },
   {
     "id": 5665,
@@ -48823,8 +48143,7 @@
     "isRackable": true,
     "rarity": "Red",
     "name": "True Copper Shortsword",
-    "key": "TrueCopperShortsword",
-    "rack": "True"
+    "key": "TrueCopperShortsword"
   },
   {
     "id": 5670,
@@ -48833,8 +48152,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Rainbow Phaseblade",
-    "key": "RainbowPhaseblade",
-    "rack": "True"
+    "key": "RainbowPhaseblade"
   },
   {
     "id": 5671,
@@ -48843,8 +48161,7 @@
     "isRackable": true,
     "rarity": "LightRed",
     "name": "Rainbow Phasesaber",
-    "key": "RainbowPhasesaber",
-    "rack": "True"
+    "key": "RainbowPhasesaber"
   },
   {
     "id": 5672,
@@ -48991,8 +48308,7 @@
     "maxStackSize": 9999,
     "isRackable": true,
     "name": "Slime Spear",
-    "key": "SlimeSpear",
-    "rack": "True"
+    "key": "SlimeSpear"
   },
   {
     "id": 5688,
@@ -49001,8 +48317,7 @@
     "isRackable": true,
     "rarity": "Blue",
     "name": "Slime Whip",
-    "key": "SlimeWhip",
-    "rack": "True"
+    "key": "SlimeWhip"
   },
   {
     "id": 5689,

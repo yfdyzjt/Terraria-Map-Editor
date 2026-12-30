@@ -1,5 +1,3 @@
-using System.Text.Json.Serialization;
-
 namespace TEdit.Refactor.Terraria.DataModel;
 
 public readonly record struct AnglerQuestData

@@ -1,3 +1,4 @@
+using System.Collections.Frozen;
 using System.Collections.Immutable;
 
 namespace TEdit.Refactor.Terraria.DataModel;
@@ -24,4 +25,11 @@ internal sealed class MorphGroupVariantData
     public short? FrameWidth { get; init; }
     public short? FrameHeight { get; init; }
     public bool Delete { get; init; }
+}
+
+internal sealed class MorphModeData
+{
+    public required ImmutableArray<KeyValuePair<string, MorphBiomeData>> Biomes { get; init; }
+    public required ImmutableArray<KeyValuePair<string, TileType>> MossTypes { get; init; }
+    public required FrozenDictionary<TileType, int> MossColumnByTile { get; init; }
 }

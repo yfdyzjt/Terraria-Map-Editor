@@ -8,4 +8,9 @@
   <ItemGroup>
     <ProjectReference Include="..\TEdit.Common\TEdit.Common.csproj" />
   </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Data\*.json" />
+    <EmbeddedResource Include="Data\Localization\*.json" WithCulture="false" />
+  </ItemGroup>
 </Project>
